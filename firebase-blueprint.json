@@ -1,0 +1,105 @@
+{
+  "entities": {
+    "settings": {
+      "title": "Settings",
+      "description": "General settings and dynamic configurations of the wedding app.",
+      "type": "object",
+      "properties": {
+        "eventDate": { "type": "string", "description": "Date description of the event" },
+        "eventTime": { "type": "string", "description": "Exact hour of the celebration" },
+        "eventLocation": { "type": "string", "description": "Name of the venue" },
+        "eventAddress": { "type": "string", "description": "Full street address of the venue" },
+        "eventMapsLink": { "type": "string", "description": "Google Maps embedded iframe link" },
+        "infinitePayLink": { "type": "string", "description": "Infinity Pay link to pay pix/credit" },
+        "pixKey": { "type": "string", "description": "Pix key for manual copias/pastes" },
+        "pixName": { "type": "string", "description": "Name of the receiver of the Pix key" },
+        "heroImage": { "type": "string", "description": "URL to a custom hero background photography" },
+        "coverLetterTitle": { "type": "string", "description": "Custom title for the open letter" },
+        "coverLetterContent": { "type": "string", "description": "Custom text block of the open letter" },
+        "coverLetterMediaUrl": { "type": "string", "description": "URL to a video or photo for the open letter" },
+        "useWhitelist": { "type": "boolean", "description": "Whether to restrict RSVP to whitelisted guests" }
+      },
+      "required": ["eventDate", "eventTime", "eventLocation"]
+    },
+    "gifts": {
+      "title": "Gifts",
+      "description": "Digital gifts list item representation",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "description": "Title of the gift" },
+        "value": { "type": "number", "description": "Monetary value tag" },
+        "coverUrl": { "type": "string", "description": "Cover illustration image URL" },
+        "link": { "type": "string", "description": "Direct payment link for this gift" },
+        "qrCode": { "type": "string", "description": "URL to a custom QR Code for this gift" },
+        "paymentMessage": { "type": "string", "description": "Custom instruction or gratitude message for this gift" }
+      },
+      "required": ["title", "value", "coverUrl"]
+    },
+    "songs": {
+      "title": "Songs",
+      "description": "Suggested collaborative playlist entries",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "description": "Track title name" },
+        "artist": { "type": "string", "description": "Artist of the track" },
+        "spotifyUri": { "type": "string", "description": "Spotify track identifier string" },
+        "coverUrl": { "type": "string", "description": "Track cover image artwork URL" }
+      },
+      "required": ["title", "artist", "spotifyUri"]
+    },
+    "rsvps": {
+      "title": "RSVPs",
+      "description": "RSVP responses submitted by invited guests",
+      "type": "object",
+      "properties": {
+        "nome": { "type": "string", "description": "Guest name" },
+        "ira": { "type": "string", "enum": ["SIM", "NÃO"], "description": "Attendance choice" },
+        "adultos": { "type": "number", "description": "Count of adult guests attending" },
+        "criancas": { "type": "number", "description": "Count of kids attending" },
+        "telefone": { "type": "string", "description": "WhatsApp contact number" },
+        "observacoes": { "type": "string", "description": "Message note to the couple" },
+        "submittedAt": { "type": "string", "description": "Timestamp ISO" }
+      },
+      "required": ["nome", "ira", "telefone"]
+    },
+    "messages": {
+      "title": "Messages",
+      "description": "Sent guestbook cards",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "description": "Sender name" },
+        "content": { "type": "string", "description": "Message block" },
+        "adminReply": { "type": "string", "description": "Response from the host/admin" },
+        "createdAt": { "type": "string", "description": "Creation timestamp ISO" },
+        "approved": { "type": "boolean", "description": "Has been reviewed/approved by host" }
+      },
+      "required": ["name", "content", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/settings/general": {
+      "schema": "settings",
+      "description": "Main static application settings"
+    },
+    "/settings/whitelist_names": {
+      "schema": { "$ref": "#/definitions/whitelist_names_fallback" },
+      "description": "Names subset of whitelisted entries"
+    },
+    "/gifts/{giftId}": {
+      "schema": "gifts",
+      "description": "Gifts database"
+    },
+    "/songs/{songId}": {
+      "schema": "songs",
+      "description": "Suggested tracks playlist"
+    },
+    "/rsvps/{rsvpId}": {
+      "schema": "rsvps",
+      "description": "RSVP list collection"
+    },
+    "/messages/{messageId}": {
+      "schema": "messages",
+      "description": "Guest messages collection"
+    }
+  }
+}

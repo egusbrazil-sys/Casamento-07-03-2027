@@ -1,0 +1,66 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Catch-all safety net: deny everything by default
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Helper functions
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && 
+             request.auth.token.email == 'laiannylealmelo@gmail.com' && 
+             request.auth.token.email_verified == true;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    // Settings Collection Rules
+    match /settings/{docId} {
+      // Allow reading general settings and whitelist config to standard users
+      allow read: if docId == 'general' || docId == 'whitelist_names';
+      // Only admins can write settings
+      allow write: if isAdmin();
+    }
+
+    // Gifts Collection Rules
+    match /gifts/{giftId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Songs Collection Rules
+    match /songs/{songId} {
+      allow read: if true;
+      // Allow guests to submit songs, allow admins full writes
+      allow create: if true;
+      allow update, delete: if isAdmin();
+    }
+
+    // Messages (Guestbook) Collection Rules
+    match /messages/{msgId} {
+      // Anyone can see messages
+      allow read: if true;
+      // Anyone can submit a message
+      allow create: if true; 
+      // Only admin can update approvals or delete messages
+      allow update, delete: if isAdmin();
+    }
+
+    // Direct RSVPs collection - contains PII
+    match /rsvps/{rsvpId} {
+      // Anyone can submit RSVP
+      allow create: if true;
+      // ONLY Admin can list or get detailed RSVP logs to safeguard PII!
+      allow read: if isAdmin();
+      allow update, delete: if isAdmin();
+    }
+  }
+}
