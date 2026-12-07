@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:01:29.381Z",
+  "updatedAt": "2026-12-07T20:01:31.319Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -245,9 +245,24 @@
       "description": ""
     },
     {
+      "id": "gift-1796496501016",
+      "availableShares": 0,
+      "qrCode": "",
+      "coverUrl": "/gifts/massagem.jpg",
+      "pixLink": "",
+      "quantity": 10,
+      "order": 11,
+      "description": "",
+      "title": "Massagem relaxante depois de ver a conta do casamento ",
+      "paymentMessage": "",
+      "value": 120,
+      "totalShares": 0,
+      "link": ""
+    },
+    {
       "id": "gift-1796495903021",
       "pixLink": "",
-      "order": 11,
+      "order": 12,
       "totalShares": 0,
       "quantity": 1,
       "title": "Travesseiro ",
@@ -258,21 +273,6 @@
       "paymentMessage": "",
       "link": "",
       "availableShares": 0
-    },
-    {
-      "id": "gift-1796496501016",
-      "coverUrl": "/gifts/massagem.jpg",
-      "availableShares": 0,
-      "qrCode": "",
-      "quantity": 10,
-      "description": "",
-      "pixLink": "",
-      "order": 12,
-      "totalShares": 0,
-      "title": "Massagem relaxante depois de ver a conta do casamento ",
-      "value": 120,
-      "paymentMessage": "",
-      "link": ""
     },
     {
       "id": "gift-1796495944726",
@@ -291,18 +291,18 @@
     },
     {
       "id": "gift-1796495981330",
-      "quantity": 1,
-      "totalShares": 0,
-      "coverUrl": "/gifts/abajur.jpg",
-      "title": "Abajur",
-      "link": "",
-      "value": 70,
-      "paymentMessage": "",
       "pixLink": "",
+      "description": "",
       "order": 14,
       "availableShares": 0,
-      "description": "",
-      "qrCode": ""
+      "title": "Abajur",
+      "coverUrl": "/gifts/abajur.jpg",
+      "qrCode": "",
+      "value": 70,
+      "quantity": 1,
+      "link": "",
+      "totalShares": 0,
+      "paymentMessage": ""
     },
     {
       "id": "gift-1796496050811",
