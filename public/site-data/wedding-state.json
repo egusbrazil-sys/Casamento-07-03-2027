@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:12:45.673Z",
+  "updatedAt": "2026-12-07T22:12:47.505Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -455,34 +455,34 @@
       "totalShares": 0
     },
     {
+      "id": "f14",
+      "qrCode": "",
+      "paymentMessage": "",
+      "pixLink": "",
+      "order": 25,
+      "quantity": 1,
+      "description": "",
+      "title": "Primeira ida ao supermercado juntos",
+      "availableShares": 0,
+      "link": "",
+      "totalShares": 0,
+      "value": 624.28,
+      "coverUrl": "/uploads/admin_media-1796681398753-9bb446bf-0708-4f01-a1ab-bc219ecd7665.jpg"
+    },
+    {
       "id": "gift-1796495981330",
       "pixLink": "",
       "availableShares": 0,
       "title": "Abajur",
       "description": "",
       "paymentMessage": "",
-      "order": 25,
+      "order": 26,
       "quantity": 1,
       "link": "",
       "qrCode": "",
       "value": 70,
       "totalShares": 0,
       "coverUrl": "/gifts/abajur.jpg"
-    },
-    {
-      "id": "f14",
-      "quantity": 1,
-      "qrCode": "",
-      "totalShares": 0,
-      "order": 26,
-      "pixLink": "",
-      "title": "Primeira ida ao supermercado juntos",
-      "coverUrl": "/uploads/admin_media-1796681398753-9bb446bf-0708-4f01-a1ab-bc219ecd7665.jpg",
-      "link": "",
-      "paymentMessage": "",
-      "availableShares": 0,
-      "value": 624.28,
-      "description": ""
     },
     {
       "id": "gift-1796496050811",
@@ -501,18 +501,18 @@
     },
     {
       "id": "gift-1796496095259",
-      "value": 300,
-      "totalShares": 0,
-      "quantity": 1,
-      "link": "",
+      "coverUrl": "/gifts/penteadeira.webp",
       "availableShares": 0,
-      "title": "Penteadeira ",
-      "description": "",
-      "order": 28,
+      "totalShares": 0,
+      "value": 300,
       "pixLink": "",
-      "paymentMessage": "",
       "qrCode": "",
-      "coverUrl": "/gifts/penteadeira.webp"
+      "description": "",
+      "quantity": 1,
+      "paymentMessage": "",
+      "title": "Penteadeira ",
+      "link": "",
+      "order": 28
     },
     {
       "id": "gift-1796495494966",
