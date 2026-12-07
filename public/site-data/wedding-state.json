@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T21:59:39.429Z",
+  "updatedAt": "2026-12-07T21:59:55.966Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -215,10 +215,25 @@
       "quantity": 1
     },
     {
+      "id": "f7",
+      "value": 8300,
+      "link": "",
+      "coverUrl": "/gifts/so-nao-dei-nada.jpg",
+      "pixLink": "",
+      "description": "",
+      "paymentMessage": "",
+      "order": 9,
+      "totalShares": 100,
+      "quantity": 1,
+      "title": "Só para não dizer que não dei nada",
+      "qrCode": "",
+      "availableShares": 100
+    },
+    {
       "id": "gift-1796497094877",
       "pixLink": "",
       "availableShares": 5,
-      "order": 9,
+      "order": 10,
       "quantity": 1,
       "link": "",
       "title": "Ajuda no aluguel ",
@@ -228,21 +243,6 @@
       "value": 1000,
       "description": "",
       "coverUrl": "https://aventurasnahistoria.com.br/wp-content/uploads/entretenimento/chaves_1.jpg"
-    },
-    {
-      "id": "f7",
-      "value": 8300,
-      "link": "",
-      "coverUrl": "/gifts/so-nao-dei-nada.jpg",
-      "pixLink": "",
-      "description": "",
-      "paymentMessage": "",
-      "order": 10,
-      "totalShares": 100,
-      "quantity": 1,
-      "title": "Só para não dizer que não dei nada",
-      "qrCode": "",
-      "availableShares": 100
     },
     {
       "id": "gift-1796495592203",
