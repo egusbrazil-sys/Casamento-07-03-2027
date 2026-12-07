@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:01:31.319Z",
+  "updatedAt": "2026-12-07T20:01:33.571Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -230,9 +230,24 @@
       "link": ""
     },
     {
+      "id": "gift-1796496501016",
+      "quantity": 10,
+      "order": 10,
+      "coverUrl": "/gifts/massagem.jpg",
+      "description": "",
+      "paymentMessage": "",
+      "link": "",
+      "pixLink": "",
+      "totalShares": 0,
+      "qrCode": "",
+      "availableShares": 0,
+      "title": "Massagem relaxante depois de ver a conta do casamento ",
+      "value": 120
+    },
+    {
       "id": "gift-1796495856673",
       "totalShares": 0,
-      "order": 10,
+      "order": 11,
       "link": "",
       "value": 100,
       "coverUrl": "/gifts/utensilios-banheiro.jpg",
@@ -243,21 +258,6 @@
       "paymentMessage": "",
       "availableShares": 0,
       "description": ""
-    },
-    {
-      "id": "gift-1796496501016",
-      "availableShares": 0,
-      "qrCode": "",
-      "coverUrl": "/gifts/massagem.jpg",
-      "pixLink": "",
-      "quantity": 10,
-      "order": 11,
-      "description": "",
-      "title": "Massagem relaxante depois de ver a conta do casamento ",
-      "paymentMessage": "",
-      "value": 120,
-      "totalShares": 0,
-      "link": ""
     },
     {
       "id": "gift-1796495903021",
@@ -276,18 +276,18 @@
     },
     {
       "id": "gift-1796495944726",
-      "title": "Edredom",
-      "value": 140,
-      "availableShares": 0,
-      "description": "",
+      "order": 13,
+      "link": "",
       "coverUrl": "/IMG_0510.jpeg",
       "quantity": 1,
-      "totalShares": 0,
-      "pixLink": "",
-      "paymentMessage": "",
-      "link": "",
       "qrCode": "",
-      "order": 13
+      "availableShares": 0,
+      "pixLink": "",
+      "description": "",
+      "paymentMessage": "",
+      "totalShares": 0,
+      "value": 140,
+      "title": "Edredom"
     },
     {
       "id": "gift-1796495981330",
