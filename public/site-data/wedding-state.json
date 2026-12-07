@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:18:17.472Z",
+  "updatedAt": "2026-12-07T22:18:19.661Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -455,9 +455,24 @@
       "description": ""
     },
     {
+      "id": "gift-1796495944726",
+      "paymentMessage": "",
+      "description": "",
+      "order": 25,
+      "quantity": 1,
+      "title": "Edredom",
+      "totalShares": 0,
+      "pixLink": "",
+      "link": "",
+      "qrCode": "",
+      "availableShares": 0,
+      "value": 140,
+      "coverUrl": "/IMG_0510.jpeg"
+    },
+    {
       "id": "gift-1796495903021",
       "link": "",
-      "order": 25,
+      "order": 26,
       "qrCode": "",
       "coverUrl": "/gifts/travesseiro.jpg",
       "title": "Travesseiro ",
@@ -468,21 +483,6 @@
       "quantity": 1,
       "paymentMessage": "",
       "totalShares": 0
-    },
-    {
-      "id": "gift-1796495944726",
-      "link": "",
-      "order": 26,
-      "qrCode": "",
-      "title": "Edredom",
-      "availableShares": 0,
-      "totalShares": 0,
-      "coverUrl": "/IMG_0510.jpeg",
-      "value": 140,
-      "description": "",
-      "quantity": 1,
-      "pixLink": "",
-      "paymentMessage": ""
     },
     {
       "id": "f14",
