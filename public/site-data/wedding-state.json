@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:01:44.692Z",
+  "updatedAt": "2026-12-07T20:01:46.735Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -170,10 +170,25 @@
       "link": ""
     },
     {
+      "id": "gift-1796496501016",
+      "totalShares": 0,
+      "pixLink": "",
+      "availableShares": 0,
+      "order": 6,
+      "title": "Massagem relaxante depois de ver a conta do casamento ",
+      "qrCode": "",
+      "coverUrl": "/gifts/massagem.jpg",
+      "quantity": 10,
+      "value": 120,
+      "paymentMessage": "",
+      "description": "",
+      "link": ""
+    },
+    {
       "id": "gift-1796495658091",
       "pixLink": "",
       "totalShares": 10,
-      "order": 6,
+      "order": 7,
       "title": "Geladeira",
       "quantity": 1,
       "qrCode": "",
@@ -183,21 +198,6 @@
       "paymentMessage": "",
       "availableShares": 10,
       "link": ""
-    },
-    {
-      "id": "gift-1796496501016",
-      "description": "",
-      "order": 7,
-      "value": 120,
-      "quantity": 10,
-      "qrCode": "",
-      "link": "",
-      "pixLink": "",
-      "title": "Massagem relaxante depois de ver a conta do casamento ",
-      "coverUrl": "/gifts/massagem.jpg",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "availableShares": 0
     },
     {
       "id": "gift-1796495712110",
@@ -216,18 +216,18 @@
     },
     {
       "id": "gift-1796495770427",
-      "quantity": 1,
-      "totalShares": 15,
-      "coverUrl": "/IMG_0522.jpeg",
-      "title": "Máquina de lavar",
-      "link": "",
-      "paymentMessage": "",
+      "description": "",
       "value": 5000,
+      "title": "Máquina de lavar",
+      "quantity": 1,
+      "coverUrl": "/IMG_0522.jpeg",
+      "link": "",
       "pixLink": "",
       "availableShares": 15,
+      "totalShares": 15,
+      "qrCode": "",
       "order": 9,
-      "description": "",
-      "qrCode": ""
+      "paymentMessage": ""
     },
     {
       "id": "gift-1796495815443",
