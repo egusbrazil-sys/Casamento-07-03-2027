@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:15:30.742Z",
+  "updatedAt": "2026-12-07T22:15:34.766Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -905,6 +905,21 @@
       "paymentMessage": ""
     },
     {
+      "id": "f-cozinha-incendio",
+      "qrCode": "",
+      "order": 55,
+      "link": "",
+      "title": "Seguro contra os primeiros experimentos na cozinha",
+      "quantity": 1,
+      "description": "",
+      "value": 180,
+      "coverUrl": "/IMG_0526.jpeg",
+      "availableShares": 0,
+      "totalShares": 0,
+      "pixLink": "",
+      "paymentMessage": ""
+    },
+    {
       "id": "g5",
       "quantity": 1,
       "paymentMessage": "",
@@ -915,7 +930,7 @@
       "availableShares": 0,
       "totalShares": 0,
       "coverUrl": "/IMG_0496.jpeg",
-      "order": 55,
+      "order": 56,
       "title": "Porta tempero",
       "qrCode": ""
     },
@@ -923,7 +938,7 @@
       "id": "rec-massagem",
       "title": "Massagem relaxante para o noivo quando ver a conta do casamento",
       "qrCode": "",
-      "order": 56,
+      "order": 57,
       "description": "",
       "availableShares": 0,
       "coverUrl": "/gifts/massagem.jpg",
@@ -945,7 +960,7 @@
       "title": "Cota dos amigos para sempre",
       "description": "",
       "paymentMessage": "",
-      "order": 57,
+      "order": 58,
       "pixLink": "",
       "quantity": 1
     },
@@ -954,7 +969,7 @@
       "totalShares": 0,
       "pixLink": "",
       "title": "Ajuda no aluguel",
-      "order": 58,
+      "order": 59,
       "coverUrl": "/gifts/aluguel.webp",
       "availableShares": 0,
       "qrCode": "",
@@ -963,21 +978,6 @@
       "description": "",
       "value": 100,
       "paymentMessage": ""
-    },
-    {
-      "id": "f-cozinha-incendio",
-      "quantity": 1,
-      "paymentMessage": "",
-      "totalShares": 0,
-      "availableShares": 0,
-      "value": 180,
-      "pixLink": "",
-      "qrCode": "",
-      "coverUrl": "/IMG_0526.jpeg",
-      "description": "",
-      "title": "Seguro contra os primeiros experimentos na cozinha",
-      "link": "",
-      "order": 59
     },
     {
       "id": "g18",
@@ -996,33 +996,33 @@
     },
     {
       "id": "f-julius",
-      "value": 75,
-      "pixLink": "",
-      "quantity": 1,
-      "totalShares": 0,
-      "link": "",
-      "availableShares": 0,
-      "coverUrl": "/IMG_0527.jpeg",
       "title": "Desconto do Julius (se não comprar nada, o desconto é maior)",
-      "paymentMessage": "",
-      "order": 61,
       "qrCode": "",
-      "description": ""
+      "coverUrl": "/IMG_0527.jpeg",
+      "description": "",
+      "order": 61,
+      "pixLink": "",
+      "paymentMessage": "",
+      "link": "",
+      "quantity": 1,
+      "value": 75,
+      "availableShares": 0,
+      "totalShares": 0
     },
     {
       "id": "g20",
+      "availableShares": 0,
+      "description": "",
       "value": 250,
-      "qrCode": "",
+      "coverUrl": "/gifts/jogo-de-cama.jpg",
       "pixLink": "",
+      "qrCode": "",
+      "paymentMessage": "",
+      "title": "Jogo de cama ",
       "quantity": 1,
       "link": "",
-      "paymentMessage": "",
       "totalShares": 0,
-      "title": "Jogo de cama ",
-      "description": "",
-      "order": 62,
-      "coverUrl": "/gifts/jogo-de-cama.jpg",
-      "availableShares": 0
+      "order": 62
     },
     {
       "id": "g26",
