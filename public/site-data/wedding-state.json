@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:01:20.484Z",
+  "updatedAt": "2026-12-07T20:01:22.638Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -305,34 +305,34 @@
       "pixLink": ""
     },
     {
+      "id": "gift-1796496501016",
+      "totalShares": 0,
+      "paymentMessage": "",
+      "order": 15,
+      "title": "Massagem relaxante depois de ver a conta do casamento ",
+      "quantity": 10,
+      "description": "",
+      "pixLink": "",
+      "qrCode": "",
+      "availableShares": 0,
+      "value": 120,
+      "coverUrl": "/gifts/massagem.jpg",
+      "link": ""
+    },
+    {
       "id": "gift-1796496095259",
       "totalShares": 0,
       "pixLink": "",
       "paymentMessage": "",
       "coverUrl": "/gifts/penteadeira.webp",
       "quantity": 1,
-      "order": 15,
+      "order": 16,
       "link": "",
       "availableShares": 0,
       "qrCode": "",
       "title": "Penteadeira ",
       "description": "",
       "value": 300
-    },
-    {
-      "id": "gift-1796496501016",
-      "pixLink": "",
-      "availableShares": 0,
-      "order": 16,
-      "totalShares": 0,
-      "link": "",
-      "quantity": 10,
-      "paymentMessage": "",
-      "coverUrl": "/gifts/massagem.jpg",
-      "qrCode": "",
-      "value": 120,
-      "title": "Massagem relaxante depois de ver a conta do casamento ",
-      "description": ""
     },
     {
       "id": "gift-1796496138574",
@@ -351,18 +351,18 @@
     },
     {
       "id": "gift-1796496180954",
-      "order": 18,
-      "link": "",
-      "qrCode": "",
-      "description": "",
-      "pixLink": "",
-      "coverUrl": "/gifts/tapete.jpg",
-      "quantity": 1,
-      "paymentMessage": "",
-      "value": 140,
       "availableShares": 0,
+      "order": 18,
+      "paymentMessage": "",
+      "description": "",
+      "value": 140,
+      "qrCode": "",
+      "pixLink": "",
+      "link": "",
       "totalShares": 0,
-      "title": "Tapete"
+      "title": "Tapete",
+      "quantity": 1,
+      "coverUrl": "/gifts/tapete.jpg"
     },
     {
       "id": "gift-1796496243954",
