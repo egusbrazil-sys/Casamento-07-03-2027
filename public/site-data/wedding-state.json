@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:20:31.813Z",
+  "updatedAt": "2026-12-07T22:22:09.418Z",
   "reason": "gift_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -456,18 +456,18 @@
     },
     {
       "id": "gift-1796480154471",
-      "title": "Cota para Não Deixar João Cozinhar Sozinho",
-      "description": "",
-      "value": 120,
-      "coverUrl": "https://i.pinimg.com/originals/df/a5/c4/dfa5c40f5c6b42c698d0daaf588d2110.jpg",
-      "link": "",
-      "qrCode": "",
-      "paymentMessage": "Nossa cozinha agradece profundamente o investimento!",
       "totalShares": 0,
+      "qrCode": "",
+      "title": "Cota para Não Deixar João Cozinhar Sozinho",
       "availableShares": 0,
       "quantity": 1,
+      "order": 25,
       "pixLink": "",
-      "order": 25
+      "link": "",
+      "coverUrl": "https://i.pinimg.com/originals/df/a5/c4/dfa5c40f5c6b42c698d0daaf588d2110.jpg",
+      "value": 120,
+      "paymentMessage": "Nossa cozinha agradece profundamente o investimento!",
+      "description": ""
     },
     {
       "id": "gift-1796495903021",
@@ -951,18 +951,18 @@
     },
     {
       "id": "f6",
-      "coverUrl": "/gifts/amigos-sempre.jpg",
+      "title": "Cota dos amigos para sempre",
+      "description": "",
       "value": 728.33,
+      "coverUrl": "https://thumbs.dreamstime.com/b/divertindo-se-com-amigos-ao-ar-livre-excitada-linda-garota-empurrando-namorado-no-skate-enquanto-parque-urbano-247267557.jpg",
       "link": "",
       "qrCode": "",
-      "totalShares": 0,
-      "pixLink": "",
-      "availableShares": 0,
-      "title": "Cota dos amigos para sempre",
       "paymentMessage": "",
-      "order": 58,
+      "totalShares": 0,
+      "availableShares": 0,
       "quantity": 1,
-      "description": ""
+      "pixLink": "",
+      "order": 58
     },
     {
       "id": "rec-aluguel",
