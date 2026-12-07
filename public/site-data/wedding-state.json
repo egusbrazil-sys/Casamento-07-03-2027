@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:01:46.735Z",
+  "updatedAt": "2026-12-07T20:01:48.920Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -155,6 +155,21 @@
       "availableShares": 0
     },
     {
+      "id": "gift-1796496501016",
+      "totalShares": 0,
+      "order": 5,
+      "qrCode": "",
+      "pixLink": "",
+      "coverUrl": "/gifts/massagem.jpg",
+      "link": "",
+      "quantity": 10,
+      "paymentMessage": "",
+      "availableShares": 0,
+      "title": "Massagem relaxante depois de ver a conta do casamento ",
+      "description": "",
+      "value": 120
+    },
+    {
       "id": "gift-1796495592203",
       "qrCode": "",
       "availableShares": 0,
@@ -162,26 +177,11 @@
       "coverUrl": "/gifts/espelho.jpg",
       "description": "",
       "quantity": 1,
-      "order": 5,
+      "order": 6,
       "title": "Espelho",
       "value": 180,
       "totalShares": 0,
       "pixLink": "",
-      "link": ""
-    },
-    {
-      "id": "gift-1796496501016",
-      "totalShares": 0,
-      "pixLink": "",
-      "availableShares": 0,
-      "order": 6,
-      "title": "Massagem relaxante depois de ver a conta do casamento ",
-      "qrCode": "",
-      "coverUrl": "/gifts/massagem.jpg",
-      "quantity": 10,
-      "value": 120,
-      "paymentMessage": "",
-      "description": "",
       "link": ""
     },
     {
@@ -201,18 +201,18 @@
     },
     {
       "id": "gift-1796495712110",
-      "coverUrl": "/gifts/lava-louca.jpg",
       "qrCode": "",
       "quantity": 1,
-      "order": 8,
-      "totalShares": 10,
-      "title": "Lava louça",
-      "availableShares": 10,
-      "value": 4600,
-      "paymentMessage": "",
       "description": "",
-      "link": "",
-      "pixLink": ""
+      "availableShares": 10,
+      "order": 8,
+      "coverUrl": "/gifts/lava-louca.jpg",
+      "title": "Lava louça",
+      "value": 4600,
+      "totalShares": 10,
+      "paymentMessage": "",
+      "pixLink": "",
+      "link": ""
     },
     {
       "id": "gift-1796495770427",
