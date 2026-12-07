@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:12:41.197Z",
+  "updatedAt": "2026-12-07T22:12:42.885Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -485,6 +485,21 @@
       "value": 150
     },
     {
+      "id": "f14",
+      "totalShares": 0,
+      "paymentMessage": "",
+      "coverUrl": "/uploads/admin_media-1796681398753-9bb446bf-0708-4f01-a1ab-bc219ecd7665.jpg",
+      "qrCode": "",
+      "availableShares": 0,
+      "title": "Primeira ida ao supermercado juntos",
+      "pixLink": "",
+      "order": 27,
+      "quantity": 1,
+      "description": "",
+      "link": "",
+      "value": 624.28
+    },
+    {
       "id": "gift-1796496095259",
       "value": 300,
       "totalShares": 0,
@@ -493,26 +508,11 @@
       "availableShares": 0,
       "title": "Penteadeira ",
       "description": "",
-      "order": 27,
+      "order": 28,
       "pixLink": "",
       "paymentMessage": "",
       "qrCode": "",
       "coverUrl": "/gifts/penteadeira.webp"
-    },
-    {
-      "id": "f14",
-      "value": 624.28,
-      "quantity": 1,
-      "availableShares": 0,
-      "paymentMessage": "",
-      "description": "",
-      "link": "",
-      "qrCode": "",
-      "title": "Primeira ida ao supermercado juntos",
-      "totalShares": 0,
-      "coverUrl": "/uploads/admin_media-1796681398753-9bb446bf-0708-4f01-a1ab-bc219ecd7665.jpg",
-      "order": 28,
-      "pixLink": ""
     },
     {
       "id": "gift-1796495494966",
@@ -532,17 +532,17 @@
     {
       "id": "gift-1796496138574",
       "qrCode": "",
-      "order": 30,
-      "quantity": 1,
-      "description": "",
-      "title": "Poltrona",
-      "link": "",
-      "pixLink": "",
-      "value": 280,
-      "coverUrl": "/gifts/poltrona.jpg",
-      "availableShares": 0,
       "paymentMessage": "",
-      "totalShares": 0
+      "totalShares": 0,
+      "order": 30,
+      "link": "",
+      "title": "Poltrona",
+      "availableShares": 0,
+      "quantity": 1,
+      "value": 280,
+      "description": "",
+      "pixLink": "",
+      "coverUrl": "/gifts/poltrona.jpg"
     },
     {
       "id": "gift-1796496180954",
