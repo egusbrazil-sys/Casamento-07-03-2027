@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:03:21.428Z",
+  "updatedAt": "2026-12-07T22:03:21.434Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -440,11 +440,26 @@
       "pixLink": ""
     },
     {
+      "id": "f16",
+      "title": "Cota para João tirar foto",
+      "paymentMessage": "",
+      "pixLink": "",
+      "order": 24,
+      "availableShares": 0,
+      "quantity": 100,
+      "description": "",
+      "link": "",
+      "totalShares": 0,
+      "qrCode": "",
+      "value": 104.05,
+      "coverUrl": "/uploads/admin_media-1796680851668-e1248e3c-7634-46a9-ba27-dd17d39badbf.jpg"
+    },
+    {
       "id": "gift-1796495981330",
       "title": "Abajur",
       "quantity": 1,
       "description": "",
-      "order": 24,
+      "order": 25,
       "availableShares": 0,
       "pixLink": "",
       "totalShares": 0,
@@ -453,21 +468,6 @@
       "link": "",
       "coverUrl": "/gifts/abajur.jpg",
       "value": 70
-    },
-    {
-      "id": "f16",
-      "value": 104.05,
-      "quantity": 100,
-      "description": "",
-      "link": "",
-      "paymentMessage": "",
-      "title": "Cota para João tirar foto",
-      "pixLink": "",
-      "totalShares": 0,
-      "order": 25,
-      "qrCode": "",
-      "coverUrl": "/uploads/admin_media-1796680851668-e1248e3c-7634-46a9-ba27-dd17d39badbf.jpg",
-      "availableShares": 0
     },
     {
       "id": "gift-1796496050811",
@@ -486,18 +486,18 @@
     },
     {
       "id": "gift-1796496095259",
-      "availableShares": 0,
       "paymentMessage": "",
+      "description": "",
       "value": 300,
       "coverUrl": "/gifts/penteadeira.webp",
-      "totalShares": 0,
-      "qrCode": "",
-      "description": "",
       "link": "",
+      "availableShares": 0,
+      "pixLink": "",
+      "totalShares": 0,
       "order": 27,
-      "title": "Penteadeira ",
       "quantity": 1,
-      "pixLink": ""
+      "title": "Penteadeira ",
+      "qrCode": ""
     },
     {
       "id": "gift-1796496138574",
