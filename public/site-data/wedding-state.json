@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:46:52.665Z",
+  "updatedAt": "2026-12-07T20:46:52.725Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -260,25 +260,10 @@
       "link": ""
     },
     {
-      "id": "gift-1796497128604",
-      "link": "",
-      "title": "Toma aqui 50 reais 🎵",
-      "qrCode": "",
-      "availableShares": 0,
-      "description": "",
-      "pixLink": "",
-      "totalShares": 0,
-      "order": 12,
-      "paymentMessage": "",
-      "value": 50,
-      "quantity": 1,
-      "coverUrl": "/gifts/50-reais.jpg"
-    },
-    {
       "id": "gift-1796495770427",
       "pixLink": "",
       "description": "",
-      "order": 13,
+      "order": 12,
       "paymentMessage": "",
       "link": "",
       "availableShares": 15,
@@ -288,6 +273,21 @@
       "totalShares": 15,
       "value": 5000,
       "title": "Máquina de lavar"
+    },
+    {
+      "id": "gift-1796497128604",
+      "link": "",
+      "value": 50,
+      "coverUrl": "/gifts/50-reais.jpg",
+      "totalShares": 0,
+      "quantity": 1,
+      "description": "",
+      "title": "Toma aqui 50 reais 🎵",
+      "paymentMessage": "",
+      "pixLink": "",
+      "availableShares": 0,
+      "qrCode": "",
+      "order": 13
     },
     {
       "id": "gift-1796495815443",
@@ -306,18 +306,18 @@
     },
     {
       "id": "gift-1796495856673",
-      "totalShares": 0,
-      "order": 15,
-      "qrCode": "",
       "description": "",
-      "pixLink": "",
+      "availableShares": 0,
+      "order": 15,
       "title": "Utensílios para banheiro ",
       "paymentMessage": "",
-      "coverUrl": "/gifts/utensilios-banheiro.jpg",
+      "pixLink": "",
+      "qrCode": "",
       "value": 100,
       "quantity": 1,
-      "availableShares": 0,
-      "link": ""
+      "link": "",
+      "totalShares": 0,
+      "coverUrl": "/gifts/utensilios-banheiro.jpg"
     },
     {
       "id": "gift-1796495903021",
