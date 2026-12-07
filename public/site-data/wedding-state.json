@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:26:25.589Z",
+  "updatedAt": "2026-12-07T22:29:56.403Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -500,21 +500,6 @@
       "quantity": 1
     },
     {
-      "id": "f-abraco",
-      "availableShares": 0,
-      "title": "Abraço apertado e bênçãos para a vida a dois",
-      "qrCode": "",
-      "coverUrl": "/IMG_0529.jpeg",
-      "order": 28,
-      "pixLink": "",
-      "totalShares": 0,
-      "link": "",
-      "paymentMessage": "",
-      "quantity": 1,
-      "value": 90,
-      "description": ""
-    },
-    {
       "id": "gift-1796496050811",
       "description": "",
       "availableShares": 0,
@@ -524,10 +509,25 @@
       "link": "",
       "pixLink": "",
       "totalShares": 0,
-      "order": 29,
+      "order": 28,
       "qrCode": "",
       "title": "Mesa de cabeceira ",
       "quantity": 1
+    },
+    {
+      "id": "f-abraco",
+      "availableShares": 0,
+      "title": "Abraço apertado e bênçãos para a vida a dois",
+      "qrCode": "",
+      "coverUrl": "/IMG_0529.jpeg",
+      "order": 29,
+      "pixLink": "",
+      "totalShares": 0,
+      "link": "",
+      "paymentMessage": "",
+      "quantity": 1,
+      "value": 90,
+      "description": ""
     },
     {
       "id": "f1",
