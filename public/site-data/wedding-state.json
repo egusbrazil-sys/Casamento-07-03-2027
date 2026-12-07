@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:06:12.871Z",
+  "updatedAt": "2026-12-07T22:06:14.557Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -485,6 +485,21 @@
       "availableShares": 0
     },
     {
+      "id": "g10",
+      "description": "",
+      "title": "Kit de Panelas ",
+      "availableShares": 0,
+      "order": 27,
+      "paymentMessage": "",
+      "coverUrl": "/IMG_0508.webp",
+      "link": "",
+      "pixLink": "",
+      "qrCode": "",
+      "value": 348,
+      "quantity": 1,
+      "totalShares": 0
+    },
+    {
       "id": "gift-1796496095259",
       "paymentMessage": "",
       "description": "",
@@ -494,25 +509,10 @@
       "availableShares": 0,
       "pixLink": "",
       "totalShares": 0,
-      "order": 27,
+      "order": 28,
       "quantity": 1,
       "title": "Penteadeira ",
       "qrCode": ""
-    },
-    {
-      "id": "g10",
-      "description": "",
-      "value": 348,
-      "qrCode": "",
-      "pixLink": "",
-      "link": "",
-      "quantity": 1,
-      "title": "Kit de Panelas ",
-      "order": 28,
-      "totalShares": 0,
-      "coverUrl": "/IMG_0508.webp",
-      "paymentMessage": "",
-      "availableShares": 0
     },
     {
       "id": "gift-1796496138574",
