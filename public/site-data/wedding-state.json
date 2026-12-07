@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:15:26.047Z",
+  "updatedAt": "2026-12-07T22:15:27.750Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -995,6 +995,21 @@
       "description": ""
     },
     {
+      "id": "f-cozinha-incendio",
+      "availableShares": 0,
+      "description": "",
+      "quantity": 1,
+      "value": 180,
+      "paymentMessage": "",
+      "pixLink": "",
+      "title": "Seguro contra os primeiros experimentos na cozinha",
+      "totalShares": 0,
+      "coverUrl": "/IMG_0526.jpeg",
+      "qrCode": "",
+      "link": "",
+      "order": 61
+    },
+    {
       "id": "g20",
       "value": 250,
       "qrCode": "",
@@ -1005,24 +1020,9 @@
       "totalShares": 0,
       "title": "Jogo de cama ",
       "description": "",
-      "order": 61,
+      "order": 62,
       "coverUrl": "/gifts/jogo-de-cama.jpg",
       "availableShares": 0
-    },
-    {
-      "id": "f-cozinha-incendio",
-      "quantity": 1,
-      "qrCode": "",
-      "description": "",
-      "order": 62,
-      "pixLink": "",
-      "title": "Seguro contra os primeiros experimentos na cozinha",
-      "paymentMessage": "",
-      "link": "",
-      "coverUrl": "/IMG_0526.jpeg",
-      "value": 180,
-      "availableShares": 0,
-      "totalShares": 0
     },
     {
       "id": "g26",
