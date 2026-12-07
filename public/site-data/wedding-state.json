@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:47:41.481Z",
+  "updatedAt": "2026-12-07T20:47:43.366Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -440,23 +440,8 @@
       "value": 100
     },
     {
-      "id": "gift-1796496313855",
-      "pixLink": "",
-      "value": 250,
-      "description": "",
-      "totalShares": 0,
-      "coverUrl": "/gifts/raque-tv.jpg",
-      "order": 24,
-      "quantity": 1,
-      "availableShares": 0,
-      "title": "Raque de televisão ",
-      "link": "",
-      "qrCode": "",
-      "paymentMessage": ""
-    },
-    {
       "id": "g1",
-      "order": 25,
+      "order": 24,
       "description": "",
       "link": "",
       "qrCode": "",
@@ -468,6 +453,21 @@
       "value": 20,
       "totalShares": 0,
       "title": "Caneca personalizada"
+    },
+    {
+      "id": "gift-1796496313855",
+      "pixLink": "",
+      "value": 250,
+      "description": "",
+      "totalShares": 0,
+      "coverUrl": "/gifts/raque-tv.jpg",
+      "order": 25,
+      "quantity": 1,
+      "availableShares": 0,
+      "title": "Raque de televisão ",
+      "link": "",
+      "qrCode": "",
+      "paymentMessage": ""
     },
     {
       "id": "gift-1796496974604",
