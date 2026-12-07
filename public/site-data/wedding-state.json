@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:12:22.231Z",
+  "updatedAt": "2026-12-07T22:12:28.763Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -560,6 +560,21 @@
       "pixLink": ""
     },
     {
+      "id": "f14",
+      "title": "Primeira ida ao supermercado juntos",
+      "order": 32,
+      "quantity": 1,
+      "availableShares": 0,
+      "totalShares": 0,
+      "link": "",
+      "pixLink": "",
+      "description": "",
+      "qrCode": "",
+      "value": 624.28,
+      "paymentMessage": "",
+      "coverUrl": "/uploads/admin_media-1796681398753-9bb446bf-0708-4f01-a1ab-bc219ecd7665.jpg"
+    },
+    {
       "id": "gift-1796496313855",
       "availableShares": 0,
       "coverUrl": "/gifts/raque-tv.jpg",
@@ -570,7 +585,7 @@
       "description": "",
       "quantity": 1,
       "link": "",
-      "order": 32,
+      "order": 33,
       "title": "Raque de televisão ",
       "pixLink": ""
     },
@@ -587,52 +602,37 @@
       "title": "Kit copos",
       "link": "",
       "pixLink": "",
-      "order": 33
-    },
-    {
-      "id": "f14",
-      "qrCode": "",
-      "order": 34,
-      "quantity": 1,
-      "paymentMessage": "",
-      "link": "",
-      "title": "Primeira ida ao supermercado juntos",
-      "description": "",
-      "value": 624.28,
-      "coverUrl": "/uploads/admin_media-1796681398753-9bb446bf-0708-4f01-a1ab-bc219ecd7665.jpg",
-      "availableShares": 0,
-      "pixLink": "",
-      "totalShares": 0
+      "order": 34
     },
     {
       "id": "g13",
-      "title": "Pano de mesa ",
-      "pixLink": "",
-      "order": 35,
       "paymentMessage": "",
-      "link": "",
       "totalShares": 0,
+      "coverUrl": "/IMG_0493.jpeg",
+      "value": 100,
+      "availableShares": 0,
+      "pixLink": "",
+      "description": "",
+      "title": "Pano de mesa ",
       "quantity": 1,
       "qrCode": "",
-      "description": "",
-      "availableShares": 0,
-      "value": 100,
-      "coverUrl": "/IMG_0493.jpeg"
+      "link": "",
+      "order": 35
     },
     {
       "id": "g2",
       "quantity": 1,
+      "value": 25,
+      "totalShares": 0,
+      "pixLink": "",
+      "qrCode": "",
+      "paymentMessage": "",
+      "description": "",
+      "coverUrl": "https://i.pinimg.com/originals/07/51/b7/0751b7ad57c175528c60326ce4886de6.jpg",
+      "title": "Pano de prato bordado",
       "link": "",
       "order": 36,
-      "pixLink": "",
-      "availableShares": 0,
-      "description": "",
-      "title": "Pano de prato bordado",
-      "paymentMessage": "",
-      "value": 25,
-      "qrCode": "",
-      "coverUrl": "https://i.pinimg.com/originals/07/51/b7/0751b7ad57c175528c60326ce4886de6.jpg",
-      "totalShares": 0
+      "availableShares": 0
     },
     {
       "id": "g27",
