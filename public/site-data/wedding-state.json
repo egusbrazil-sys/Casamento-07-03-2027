@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:23:19.983Z",
+  "updatedAt": "2026-12-07T22:23:19.986Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -650,12 +650,27 @@
       "order": 37
     },
     {
+      "id": "f-abraco",
+      "title": "Abraço apertado e bênçãos para a vida a dois",
+      "pixLink": "",
+      "coverUrl": "/IMG_0529.jpeg",
+      "order": 38,
+      "description": "",
+      "link": "",
+      "availableShares": 0,
+      "totalShares": 0,
+      "qrCode": "",
+      "value": 90,
+      "quantity": 1,
+      "paymentMessage": ""
+    },
+    {
       "id": "g13",
       "pixLink": "",
       "coverUrl": "/IMG_0493.jpeg",
       "title": "Pano de mesa ",
       "description": "",
-      "order": 38,
+      "order": 39,
       "quantity": 1,
       "totalShares": 0,
       "qrCode": "",
@@ -663,21 +678,6 @@
       "availableShares": 0,
       "value": 100,
       "link": ""
-    },
-    {
-      "id": "f-abraco",
-      "order": 39,
-      "qrCode": "",
-      "link": "",
-      "title": "Abraço apertado e bênçãos para a vida a dois",
-      "quantity": 1,
-      "totalShares": 0,
-      "pixLink": "",
-      "value": 90,
-      "coverUrl": "/IMG_0529.jpeg",
-      "paymentMessage": "",
-      "availableShares": 0,
-      "description": ""
     },
     {
       "id": "g2",
@@ -696,18 +696,18 @@
     },
     {
       "id": "g27",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "title": "Micro-ondas",
-      "quantity": 1,
-      "order": 41,
-      "description": "",
       "pixLink": "",
-      "availableShares": 0,
+      "title": "Micro-ondas",
+      "paymentMessage": "",
+      "order": 41,
+      "totalShares": 0,
+      "quantity": 1,
+      "description": "",
       "qrCode": "",
+      "coverUrl": "/gifts/microondas.jpg",
       "link": "",
-      "value": 650,
-      "coverUrl": "/gifts/microondas.jpg"
+      "availableShares": 0,
+      "value": 650
     },
     {
       "id": "g4",
