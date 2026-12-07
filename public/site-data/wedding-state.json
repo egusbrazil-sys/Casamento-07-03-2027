@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:17:19.569Z",
+  "updatedAt": "2026-12-07T22:17:21.044Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -635,21 +635,6 @@
       "availableShares": 0
     },
     {
-      "id": "g3",
-      "value": 30,
-      "link": "",
-      "description": "",
-      "coverUrl": "/IMG_0492.jpeg",
-      "order": 37,
-      "availableShares": 0,
-      "title": "Kit colher de silicone",
-      "pixLink": "",
-      "qrCode": "",
-      "quantity": 1,
-      "paymentMessage": "",
-      "totalShares": 0
-    },
-    {
       "id": "g13",
       "value": 100,
       "link": "",
@@ -657,7 +642,7 @@
       "paymentMessage": "",
       "availableShares": 0,
       "description": "",
-      "order": 38,
+      "order": 37,
       "totalShares": 0,
       "title": "Pano de mesa ",
       "coverUrl": "/IMG_0493.jpeg",
@@ -665,19 +650,34 @@
       "qrCode": ""
     },
     {
-      "id": "g2",
-      "coverUrl": "https://i.pinimg.com/originals/07/51/b7/0751b7ad57c175528c60326ce4886de6.jpg",
-      "description": "",
-      "value": 25,
+      "id": "g3",
+      "totalShares": 0,
+      "paymentMessage": "",
+      "coverUrl": "/IMG_0492.jpeg",
       "qrCode": "",
+      "order": 38,
       "pixLink": "",
+      "title": "Kit colher de silicone",
       "quantity": 1,
       "link": "",
-      "totalShares": 0,
       "availableShares": 0,
-      "paymentMessage": "",
+      "value": 30,
+      "description": ""
+    },
+    {
+      "id": "g2",
+      "value": 25,
+      "quantity": 1,
+      "totalShares": 0,
+      "description": "",
+      "link": "",
+      "pixLink": "",
+      "availableShares": 0,
       "order": 39,
-      "title": "Pano de prato bordado"
+      "coverUrl": "https://i.pinimg.com/originals/07/51/b7/0751b7ad57c175528c60326ce4886de6.jpg",
+      "qrCode": "",
+      "title": "Pano de prato bordado",
+      "paymentMessage": ""
     },
     {
       "id": "g27",
