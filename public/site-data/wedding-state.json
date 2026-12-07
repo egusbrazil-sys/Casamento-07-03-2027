@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:23:05.296Z",
+  "updatedAt": "2026-12-07T22:23:08.895Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -770,10 +770,25 @@
       "paymentMessage": ""
     },
     {
+      "id": "f-abraco",
+      "totalShares": 0,
+      "paymentMessage": "",
+      "value": 90,
+      "availableShares": 0,
+      "quantity": 1,
+      "qrCode": "",
+      "title": "Abraço apertado e bênçãos para a vida a dois",
+      "coverUrl": "/IMG_0529.jpeg",
+      "description": "",
+      "link": "",
+      "order": 46,
+      "pixLink": ""
+    },
+    {
       "id": "g17",
       "quantity": 1,
       "pixLink": "",
-      "order": 46,
+      "order": 47,
       "description": "",
       "title": "Frigideira comum antiaderente ",
       "paymentMessage": "",
@@ -790,7 +805,7 @@
       "coverUrl": "/IMG_0517.jpeg",
       "title": "Conjunto de mesa e cadeira ",
       "description": "",
-      "order": 47,
+      "order": 48,
       "quantity": 1,
       "availableShares": 0,
       "totalShares": 0,
@@ -812,22 +827,7 @@
       "coverUrl": "/IMG_0524.jpeg",
       "link": "",
       "qrCode": "",
-      "order": 48
-    },
-    {
-      "id": "f-abraco",
-      "totalShares": 0,
-      "coverUrl": "/IMG_0529.jpeg",
-      "value": 90,
-      "qrCode": "",
-      "description": "",
-      "link": "",
-      "paymentMessage": "",
-      "availableShares": 0,
-      "order": 49,
-      "title": "Abraço apertado e bênçãos para a vida a dois",
-      "quantity": 1,
-      "pixLink": ""
+      "order": 49
     },
     {
       "id": "g6",
@@ -846,32 +846,32 @@
     },
     {
       "id": "g7",
-      "availableShares": 0,
-      "pixLink": "",
       "value": 50,
       "quantity": 1,
-      "description": "",
-      "paymentMessage": "",
-      "totalShares": 0,
       "link": "",
+      "pixLink": "",
+      "availableShares": 0,
+      "totalShares": 0,
       "order": 51,
+      "title": "Cabides de veludo (kit)",
+      "description": "",
       "coverUrl": "/IMG_0494.jpeg",
       "qrCode": "",
-      "title": "Cabides de veludo (kit)"
+      "paymentMessage": ""
     },
     {
       "id": "g9",
-      "value": 65,
-      "paymentMessage": "",
-      "link": "",
-      "coverUrl": "/gifts/kit-xicaras.jpg",
       "totalShares": 0,
+      "pixLink": "",
+      "value": 65,
+      "coverUrl": "/gifts/kit-xicaras.jpg",
+      "link": "",
+      "paymentMessage": "",
       "order": 52,
       "description": "",
-      "pixLink": "",
       "title": "Kit de xícaras",
-      "qrCode": "",
       "quantity": 1,
+      "qrCode": "",
       "availableShares": 0
     },
     {
