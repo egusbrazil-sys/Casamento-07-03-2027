@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:04:03.280Z",
+  "updatedAt": "2026-12-07T20:04:05.310Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -320,6 +320,21 @@
       "paymentMessage": ""
     },
     {
+      "id": "gift-1796496563396",
+      "description": "",
+      "availableShares": 0,
+      "order": 16,
+      "value": 100,
+      "quantity": 5,
+      "qrCode": "",
+      "link": "",
+      "paymentMessage": "",
+      "pixLink": "",
+      "title": "Curso de não deixar toalha na cama pro noivo",
+      "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg",
+      "totalShares": 0
+    },
+    {
       "id": "gift-1796496095259",
       "title": "Penteadeira ",
       "value": 300,
@@ -331,23 +346,8 @@
       "description": "",
       "availableShares": 0,
       "qrCode": "",
-      "order": 16,
-      "link": ""
-    },
-    {
-      "id": "gift-1796496563396",
-      "totalShares": 0,
-      "link": "",
-      "pixLink": "",
-      "value": 100,
-      "quantity": 5,
-      "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg",
-      "title": "Curso de não deixar toalha na cama pro noivo",
-      "paymentMessage": "",
       "order": 17,
-      "description": "",
-      "availableShares": 0,
-      "qrCode": ""
+      "link": ""
     },
     {
       "id": "gift-1796496138574",
@@ -366,18 +366,18 @@
     },
     {
       "id": "gift-1796496180954",
-      "availableShares": 0,
-      "order": 19,
-      "paymentMessage": "",
-      "description": "",
       "value": 140,
-      "qrCode": "",
-      "pixLink": "",
-      "link": "",
       "totalShares": 0,
       "title": "Tapete",
+      "coverUrl": "/gifts/tapete.jpg",
       "quantity": 1,
-      "coverUrl": "/gifts/tapete.jpg"
+      "link": "",
+      "pixLink": "",
+      "qrCode": "",
+      "order": 19,
+      "description": "",
+      "availableShares": 0,
+      "paymentMessage": ""
     },
     {
       "id": "gift-1796496243954",
