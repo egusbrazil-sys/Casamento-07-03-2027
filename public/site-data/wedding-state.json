@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:22:24.641Z",
+  "updatedAt": "2026-12-07T22:22:26.234Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -951,18 +951,18 @@
     },
     {
       "id": "f6",
-      "title": "Cota dos amigos para sempre",
-      "description": "",
-      "value": 728.33,
-      "coverUrl": "https://thumbs.dreamstime.com/b/divertindo-se-com-amigos-ao-ar-livre-excitada-linda-garota-empurrando-namorado-no-skate-enquanto-parque-urbano-247267557.jpg",
-      "link": "",
-      "qrCode": "",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "availableShares": 0,
       "quantity": 1,
+      "availableShares": 0,
+      "qrCode": "",
+      "title": "Cota dos amigos para sempre",
       "pixLink": "",
-      "order": 58
+      "totalShares": 0,
+      "order": 58,
+      "coverUrl": "https://thumbs.dreamstime.com/b/divertindo-se-com-amigos-ao-ar-livre-excitada-linda-garota-empurrando-namorado-no-skate-enquanto-parque-urbano-247267557.jpg",
+      "paymentMessage": "",
+      "description": "",
+      "link": "",
+      "value": 728.33
     },
     {
       "id": "rec-aluguel",
@@ -1085,8 +1085,23 @@
       "title": "Jogo de Panelas de ceramica"
     },
     {
-      "id": "f-carinho-gato",
+      "id": "f-abraco",
+      "value": 90,
+      "quantity": 1,
+      "link": "",
+      "totalShares": 0,
+      "pixLink": "",
+      "availableShares": 0,
       "order": 67,
+      "title": "Abraço apertado e bênçãos para a vida a dois",
+      "coverUrl": "/IMG_0529.jpeg",
+      "qrCode": "",
+      "paymentMessage": "",
+      "description": ""
+    },
+    {
+      "id": "f-carinho-gato",
+      "order": 68,
       "link": "",
       "title": "Carinho extra e boa sorte para os noivos",
       "availableShares": 0,
@@ -1098,21 +1113,6 @@
       "value": 60,
       "totalShares": 0,
       "coverUrl": "/IMG_0528.jpeg"
-    },
-    {
-      "id": "f-abraco",
-      "value": 90,
-      "quantity": 1,
-      "link": "",
-      "totalShares": 0,
-      "pixLink": "",
-      "availableShares": 0,
-      "order": 68,
-      "title": "Abraço apertado e bênçãos para a vida a dois",
-      "coverUrl": "/IMG_0529.jpeg",
-      "qrCode": "",
-      "paymentMessage": "",
-      "description": ""
     },
     {
       "id": "g24",
