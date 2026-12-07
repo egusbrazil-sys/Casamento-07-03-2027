@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:05:32.253Z",
+  "updatedAt": "2026-12-07T20:05:37.352Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -290,6 +290,21 @@
       "quantity": 1
     },
     {
+      "id": "gift-1796497094877",
+      "quantity": 1,
+      "coverUrl": "/gifts/aluguel.webp",
+      "paymentMessage": "",
+      "pixLink": "",
+      "description": "",
+      "title": "Ajuda no aluguel ",
+      "link": "",
+      "value": 1000,
+      "order": 14,
+      "availableShares": 5,
+      "totalShares": 5,
+      "qrCode": ""
+    },
+    {
       "id": "gift-1796495944726",
       "title": "Edredom",
       "value": 140,
@@ -302,22 +317,7 @@
       "availableShares": 0,
       "qrCode": "",
       "link": "",
-      "order": 14
-    },
-    {
-      "id": "gift-1796497094877",
-      "description": "",
-      "link": "",
-      "availableShares": 5,
-      "value": 1000,
-      "title": "Ajuda no aluguel ",
-      "order": 15,
-      "quantity": 1,
-      "coverUrl": "/gifts/aluguel.webp",
-      "paymentMessage": "",
-      "pixLink": "",
-      "totalShares": 5,
-      "qrCode": ""
+      "order": 15
     },
     {
       "id": "gift-1796495981330",
@@ -336,18 +336,18 @@
     },
     {
       "id": "gift-1796496050811",
-      "link": "",
-      "paymentMessage": "",
-      "value": 150,
       "description": "",
-      "coverUrl": "/gifts/mesa-cabeceira.jpg",
-      "availableShares": 0,
-      "quantity": 1,
-      "qrCode": "",
+      "pixLink": "",
       "title": "Mesa de cabeceira ",
-      "totalShares": 0,
+      "link": "",
+      "value": 150,
+      "availableShares": 0,
       "order": 17,
-      "pixLink": ""
+      "totalShares": 0,
+      "quantity": 1,
+      "coverUrl": "/gifts/mesa-cabeceira.jpg",
+      "paymentMessage": "",
+      "qrCode": ""
     },
     {
       "id": "gift-1796496095259",
