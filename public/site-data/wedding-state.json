@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:03:29.950Z",
-  "reason": "gift_save",
+  "updatedAt": "2026-12-07T20:03:56.880Z",
+  "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -380,8 +380,23 @@
       "quantity": 1
     },
     {
-      "id": "gift-1796496313855",
+      "id": "gift-1796496563396",
+      "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg",
       "order": 20,
+      "quantity": 5,
+      "link": "",
+      "paymentMessage": "",
+      "qrCode": "",
+      "availableShares": 0,
+      "pixLink": "",
+      "totalShares": 0,
+      "description": "",
+      "value": 100,
+      "title": "Curso de não deixar toalha na cama pro noivo"
+    },
+    {
+      "id": "gift-1796496313855",
+      "order": 21,
       "description": "",
       "paymentMessage": "",
       "qrCode": "",
@@ -393,21 +408,6 @@
       "quantity": 1,
       "coverUrl": "/gifts/raque-tv.jpg",
       "availableShares": 0
-    },
-    {
-      "id": "gift-1796496563396",
-      "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg",
-      "order": 21,
-      "quantity": 5,
-      "link": "",
-      "paymentMessage": "",
-      "qrCode": "",
-      "availableShares": 0,
-      "pixLink": "",
-      "totalShares": 0,
-      "description": "",
-      "value": 100,
-      "title": "Curso de não deixar toalha na cama pro noivo"
     },
     {
       "id": "gift-1796496974604",
