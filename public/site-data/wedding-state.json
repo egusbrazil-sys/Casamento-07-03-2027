@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:03:12.655Z",
+  "updatedAt": "2026-12-07T22:03:15.422Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -500,6 +500,21 @@
       "qrCode": ""
     },
     {
+      "id": "f16",
+      "availableShares": 0,
+      "pixLink": "",
+      "value": 104.05,
+      "description": "",
+      "quantity": 100,
+      "link": "",
+      "paymentMessage": "",
+      "totalShares": 0,
+      "title": "Cota para João tirar foto",
+      "order": 28,
+      "coverUrl": "/uploads/admin_media-1796680851668-e1248e3c-7634-46a9-ba27-dd17d39badbf.jpg",
+      "qrCode": ""
+    },
+    {
       "id": "gift-1796496180954",
       "availableShares": 0,
       "quantity": 1,
@@ -509,25 +524,10 @@
       "totalShares": 0,
       "coverUrl": "/gifts/tapete.jpg",
       "link": "",
-      "order": 28,
+      "order": 29,
       "qrCode": "",
       "title": "Tapete",
       "paymentMessage": ""
-    },
-    {
-      "id": "f16",
-      "title": "Cota para João tirar foto",
-      "qrCode": "",
-      "order": 29,
-      "availableShares": 0,
-      "link": "",
-      "pixLink": "",
-      "totalShares": 0,
-      "quantity": 100,
-      "paymentMessage": "",
-      "description": "",
-      "value": 104.05,
-      "coverUrl": "/uploads/admin_media-1796680851668-e1248e3c-7634-46a9-ba27-dd17d39badbf.jpg"
     },
     {
       "id": "gift-1796496243954",
