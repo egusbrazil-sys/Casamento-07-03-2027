@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:13:31.042Z",
+  "updatedAt": "2026-12-07T22:13:32.709Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -455,11 +455,26 @@
       "totalShares": 0
     },
     {
+      "id": "f1",
+      "title": "Cota para ser o parente favorito",
+      "qrCode": "",
+      "totalShares": 0,
+      "quantity": 1,
+      "order": 25,
+      "pixLink": "",
+      "paymentMessage": "",
+      "link": "",
+      "availableShares": 0,
+      "coverUrl": "/uploads/admin_media-1796681362451-d3b74184-c940-428c-95e6-a0bfd69e8060.jpg",
+      "value": 832.38,
+      "description": ""
+    },
+    {
       "id": "gift-1796495944726",
       "totalShares": 0,
       "qrCode": "",
       "quantity": 1,
-      "order": 25,
+      "order": 26,
       "title": "Edredom",
       "link": "",
       "availableShares": 0,
@@ -468,21 +483,6 @@
       "pixLink": "",
       "paymentMessage": "",
       "coverUrl": "/IMG_0510.jpeg"
-    },
-    {
-      "id": "f1",
-      "order": 26,
-      "qrCode": "",
-      "coverUrl": "/uploads/admin_media-1796681362451-d3b74184-c940-428c-95e6-a0bfd69e8060.jpg",
-      "link": "",
-      "title": "Cota para ser o parente favorito",
-      "totalShares": 0,
-      "value": 832.38,
-      "description": "",
-      "quantity": 1,
-      "availableShares": 0,
-      "pixLink": "",
-      "paymentMessage": ""
     },
     {
       "id": "gift-1796495981330",
