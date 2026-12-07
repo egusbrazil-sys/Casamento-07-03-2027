@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T23:57:17.525Z",
-  "reason": "gift_save",
+  "updatedAt": "2026-12-07T23:57:33.452Z",
+  "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -1235,21 +1235,6 @@
       "coverUrl": "/gifts/gasolina.jpg"
     },
     {
-      "id": "g-cama-box",
-      "order": 77,
-      "description": "",
-      "paymentMessage": "",
-      "coverUrl": "/IMG_0516.jpeg",
-      "pixLink": "",
-      "qrCode": "",
-      "link": "",
-      "quantity": 1,
-      "availableShares": 0,
-      "value": 1600,
-      "title": "Cama box casal com colchão",
-      "totalShares": 0
-    },
-    {
       "id": "g-cama-bege",
       "title": "Ar condicionado para João não morrer voltando pra Barreiras ",
       "description": "",
@@ -1262,7 +1247,22 @@
       "availableShares": 0,
       "quantity": 1,
       "pixLink": "",
-      "order": 78
+      "order": 77
+    },
+    {
+      "id": "g-cama-box",
+      "order": 78,
+      "description": "",
+      "paymentMessage": "",
+      "coverUrl": "/IMG_0516.jpeg",
+      "pixLink": "",
+      "qrCode": "",
+      "link": "",
+      "quantity": 1,
+      "availableShares": 0,
+      "value": 1600,
+      "title": "Cama box casal com colchão",
+      "totalShares": 0
     },
     {
       "id": "g-geladeira",
