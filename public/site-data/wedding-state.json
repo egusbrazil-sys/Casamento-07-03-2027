@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:13:17.709Z",
+  "updatedAt": "2026-12-07T22:13:23.196Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -560,6 +560,21 @@
       "coverUrl": "/gifts/tapete.jpg"
     },
     {
+      "id": "f1",
+      "qrCode": "",
+      "order": 32,
+      "coverUrl": "/uploads/admin_media-1796681362451-d3b74184-c940-428c-95e6-a0bfd69e8060.jpg",
+      "link": "",
+      "title": "Cota para ser o parente favorito",
+      "pixLink": "",
+      "description": "",
+      "value": 832.38,
+      "totalShares": 0,
+      "quantity": 1,
+      "paymentMessage": "",
+      "availableShares": 0
+    },
+    {
       "id": "gift-1796496243954",
       "coverUrl": "/gifts/mesa-centro.jpg",
       "pixLink": "",
@@ -570,7 +585,7 @@
       "title": "Mesa de centro",
       "quantity": 1,
       "paymentMessage": "",
-      "order": 32,
+      "order": 33,
       "availableShares": 0,
       "qrCode": ""
     },
@@ -579,7 +594,7 @@
       "coverUrl": "/gifts/raque-tv.jpg",
       "qrCode": "",
       "availableShares": 0,
-      "order": 33,
+      "order": 34,
       "description": "",
       "title": "Raque de televisão ",
       "link": "",
@@ -595,7 +610,7 @@
       "description": "",
       "coverUrl": "/gifts/kit-copos.jpg",
       "qrCode": "",
-      "order": 34,
+      "order": 35,
       "title": "Kit copos",
       "availableShares": 0,
       "quantity": 1,
@@ -617,7 +632,7 @@
       "quantity": 1,
       "qrCode": "",
       "link": "",
-      "order": 35
+      "order": 36
     },
     {
       "id": "g2",
@@ -631,7 +646,7 @@
       "coverUrl": "https://i.pinimg.com/originals/07/51/b7/0751b7ad57c175528c60326ce4886de6.jpg",
       "title": "Pano de prato bordado",
       "link": "",
-      "order": 36,
+      "order": 37,
       "availableShares": 0
     },
     {
@@ -639,7 +654,7 @@
       "title": "Micro-ondas",
       "paymentMessage": "",
       "qrCode": "",
-      "order": 37,
+      "order": 38,
       "coverUrl": "/gifts/microondas.jpg",
       "pixLink": "",
       "description": "",
@@ -654,7 +669,7 @@
       "quantity": 1,
       "pixLink": "",
       "totalShares": 0,
-      "order": 38,
+      "order": 39,
       "title": "Kit colher de silicone",
       "availableShares": 0,
       "description": "",
@@ -669,7 +684,7 @@
       "title": "Potes ",
       "qrCode": "",
       "totalShares": 0,
-      "order": 39,
+      "order": 40,
       "coverUrl": "/IMG_0498.jpeg",
       "link": "",
       "availableShares": 0,
@@ -678,21 +693,6 @@
       "pixLink": "",
       "quantity": 1,
       "description": ""
-    },
-    {
-      "id": "f1",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "value": 832.38,
-      "quantity": 1,
-      "description": "",
-      "availableShares": 0,
-      "pixLink": "",
-      "title": "Cota para ser o parente favorito",
-      "link": "",
-      "coverUrl": "/uploads/admin_media-1796681362451-d3b74184-c940-428c-95e6-a0bfd69e8060.jpg",
-      "order": 40,
-      "qrCode": ""
     },
     {
       "id": "g8",
@@ -711,18 +711,18 @@
     },
     {
       "id": "rec-penteadeira",
-      "paymentMessage": "",
-      "quantity": 1,
-      "order": 42,
-      "availableShares": 0,
-      "title": "Penteadeira",
-      "description": "",
-      "pixLink": "",
-      "totalShares": 0,
-      "qrCode": "",
-      "link": "",
       "value": 350,
-      "coverUrl": "/gifts/penteadeira.webp"
+      "link": "",
+      "totalShares": 0,
+      "coverUrl": "/gifts/penteadeira.webp",
+      "order": 42,
+      "quantity": 1,
+      "title": "Penteadeira",
+      "pixLink": "",
+      "description": "",
+      "paymentMessage": "",
+      "qrCode": "",
+      "availableShares": 0
     },
     {
       "id": "g11",
