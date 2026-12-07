@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:18:38.712Z",
+  "updatedAt": "2026-12-07T22:18:40.176Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -230,6 +230,21 @@
       "order": 9
     },
     {
+      "id": "gift-1796495944726",
+      "value": 140,
+      "link": "",
+      "totalShares": 0,
+      "paymentMessage": "",
+      "quantity": 1,
+      "qrCode": "",
+      "coverUrl": "/IMG_0510.jpeg",
+      "order": 10,
+      "title": "Edredom",
+      "availableShares": 0,
+      "pixLink": "",
+      "description": ""
+    },
+    {
       "id": "f7",
       "totalShares": 100,
       "quantity": 1,
@@ -238,26 +253,11 @@
       "paymentMessage": "",
       "link": "",
       "title": "Só para não dizer que não dei nada",
-      "order": 10,
+      "order": 11,
       "coverUrl": "/gifts/so-nao-dei-nada.jpg",
       "description": "",
       "qrCode": "",
       "availableShares": 100
-    },
-    {
-      "id": "gift-1796495944726",
-      "paymentMessage": "",
-      "quantity": 1,
-      "qrCode": "",
-      "title": "Edredom",
-      "pixLink": "",
-      "totalShares": 0,
-      "order": 11,
-      "coverUrl": "/IMG_0510.jpeg",
-      "description": "",
-      "availableShares": 0,
-      "link": "",
-      "value": 140
     },
     {
       "id": "f2",
