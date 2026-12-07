@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:06:01.363Z",
+  "updatedAt": "2026-12-07T20:06:03.979Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -425,6 +425,21 @@
       "title": "Raque de televisão "
     },
     {
+      "id": "gift-1796497014188",
+      "link": "",
+      "pixLink": "",
+      "description": "",
+      "value": 110,
+      "quantity": 100,
+      "coverUrl": "/gifts/culinaria-noiva.jpg",
+      "title": "Curso de culinária para a noiva",
+      "order": 23,
+      "paymentMessage": "",
+      "qrCode": "",
+      "totalShares": 0,
+      "availableShares": 0
+    },
+    {
       "id": "gift-1796496974604",
       "link": "",
       "availableShares": 0,
@@ -433,26 +448,11 @@
       "value": 450,
       "title": "Cota para perguntar quando vem os filhos",
       "qrCode": "",
-      "order": 23,
+      "order": 24,
       "coverUrl": "/gifts/filhos.jpg",
       "pixLink": "",
       "totalShares": 0,
       "quantity": 10
-    },
-    {
-      "id": "gift-1796497014188",
-      "qrCode": "",
-      "paymentMessage": "",
-      "coverUrl": "/gifts/culinaria-noiva.jpg",
-      "quantity": 100,
-      "order": 24,
-      "description": "",
-      "link": "",
-      "value": 110,
-      "totalShares": 0,
-      "title": "Curso de culinária para a noiva",
-      "availableShares": 0,
-      "pixLink": ""
     },
     {
       "id": "gift-1796497128604",
@@ -471,18 +471,18 @@
     },
     {
       "id": "gift-1796497069631",
-      "order": 26,
-      "totalShares": 0,
-      "link": "",
-      "paymentMessage": "",
-      "quantity": 100,
-      "coverUrl": "/gifts/eu-sou-rica.jpg",
-      "pixLink": "",
       "qrCode": "",
-      "availableShares": 0,
+      "totalShares": 0,
+      "paymentMessage": "",
+      "order": 26,
       "value": 1500,
-      "description": "",
-      "title": "EU SOU RICA"
+      "title": "EU SOU RICA",
+      "link": "",
+      "availableShares": 0,
+      "pixLink": "",
+      "coverUrl": "/gifts/eu-sou-rica.jpg",
+      "quantity": 100,
+      "description": ""
     },
     {
       "id": "g1",
