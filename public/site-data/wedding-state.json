@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:47:50.765Z",
+  "updatedAt": "2026-12-07T20:47:50.780Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -380,6 +380,21 @@
       "link": ""
     },
     {
+      "id": "g1",
+      "link": "",
+      "value": 20,
+      "quantity": 1,
+      "qrCode": "",
+      "coverUrl": "/gifts/caneca.jpg",
+      "paymentMessage": "",
+      "availableShares": 0,
+      "description": "",
+      "title": "Caneca personalizada",
+      "totalShares": 0,
+      "order": 20,
+      "pixLink": ""
+    },
+    {
       "id": "gift-1796496095259",
       "title": "Penteadeira ",
       "description": "",
@@ -388,26 +403,11 @@
       "paymentMessage": "",
       "coverUrl": "/gifts/penteadeira.webp",
       "availableShares": 0,
-      "order": 20,
+      "order": 21,
       "quantity": 1,
       "pixLink": "",
       "qrCode": "",
       "value": 300
-    },
-    {
-      "id": "g1",
-      "title": "Caneca personalizada",
-      "qrCode": "",
-      "availableShares": 0,
-      "link": "",
-      "quantity": 1,
-      "order": 21,
-      "coverUrl": "/gifts/caneca.jpg",
-      "description": "",
-      "totalShares": 0,
-      "value": 20,
-      "pixLink": "",
-      "paymentMessage": ""
     },
     {
       "id": "gift-1796496138574",
@@ -426,17 +426,17 @@
     },
     {
       "id": "gift-1796496180954",
-      "qrCode": "",
-      "order": 23,
-      "paymentMessage": "",
-      "title": "Tapete",
-      "description": "",
-      "totalShares": 0,
-      "value": 140,
       "link": "",
+      "value": 140,
       "quantity": 1,
-      "availableShares": 0,
+      "qrCode": "",
       "coverUrl": "/gifts/tapete.jpg",
+      "paymentMessage": "",
+      "availableShares": 0,
+      "description": "",
+      "title": "Tapete",
+      "totalShares": 0,
+      "order": 23,
       "pixLink": ""
     },
     {
