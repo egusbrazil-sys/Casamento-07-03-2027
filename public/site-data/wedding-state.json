@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:07:18.311Z",
+  "updatedAt": "2026-12-07T22:07:27.471Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -337,17 +337,17 @@
     {
       "id": "gift-1796495770427",
       "paymentMessage": "",
-      "description": "",
       "value": 5000,
-      "qrCode": "",
-      "quantity": 1,
-      "link": "",
-      "order": 17,
-      "coverUrl": "/IMG_0522.jpeg",
       "totalShares": 15,
-      "title": "Máquina de lavar",
       "availableShares": 15,
-      "pixLink": ""
+      "link": "",
+      "coverUrl": "/IMG_0522.jpeg",
+      "title": "Máquina de lavar",
+      "description": "",
+      "pixLink": "",
+      "order": 17,
+      "quantity": 1,
+      "qrCode": ""
     },
     {
       "id": "f16",
@@ -365,21 +365,6 @@
       "qrCode": ""
     },
     {
-      "id": "gift-1796495494966",
-      "description": "",
-      "link": "",
-      "order": 19,
-      "qrCode": "",
-      "title": "Aspirador de pó",
-      "availableShares": 0,
-      "paymentMessage": "",
-      "coverUrl": "/gifts/aspirador-po.jpg",
-      "value": 170,
-      "pixLink": "",
-      "totalShares": 0,
-      "quantity": 1
-    },
-    {
       "id": "gift-1796495856673",
       "quantity": 1,
       "paymentMessage": "",
@@ -390,9 +375,24 @@
       "availableShares": 0,
       "title": "Utensílios para banheiro ",
       "link": "",
-      "order": 20,
+      "order": 19,
       "description": "",
       "qrCode": ""
+    },
+    {
+      "id": "gift-1796495494966",
+      "quantity": 1,
+      "qrCode": "",
+      "totalShares": 0,
+      "title": "Aspirador de pó",
+      "pixLink": "",
+      "order": 20,
+      "availableShares": 0,
+      "description": "",
+      "coverUrl": "/gifts/aspirador-po.jpg",
+      "paymentMessage": "",
+      "link": "",
+      "value": 170
     },
     {
       "id": "f8",
