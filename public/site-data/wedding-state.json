@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:02:50.356Z",
+  "updatedAt": "2026-12-07T22:02:56.312Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -335,6 +335,21 @@
       "title": "EU SOU RICA"
     },
     {
+      "id": "gift-1796495770427",
+      "description": "",
+      "availableShares": 15,
+      "paymentMessage": "",
+      "order": 17,
+      "title": "Máquina de lavar",
+      "coverUrl": "/IMG_0522.jpeg",
+      "pixLink": "",
+      "link": "",
+      "qrCode": "",
+      "quantity": 1,
+      "value": 5000,
+      "totalShares": 15
+    },
+    {
       "id": "f8",
       "totalShares": 5,
       "value": 416.19,
@@ -344,25 +359,10 @@
       "description": "",
       "link": "",
       "coverUrl": "https://img.freepik.com/fotos-premium/momento-candid-de-um-casal-compartilhando-um-banana-split_1022901-94001.jpg",
-      "order": 17,
+      "order": 18,
       "title": "1 mês de lanche para noivos",
       "pixLink": "",
       "availableShares": 5
-    },
-    {
-      "id": "gift-1796495770427",
-      "description": "",
-      "availableShares": 15,
-      "paymentMessage": "",
-      "order": 18,
-      "title": "Máquina de lavar",
-      "coverUrl": "/IMG_0522.jpeg",
-      "pixLink": "",
-      "link": "",
-      "qrCode": "",
-      "quantity": 1,
-      "value": 5000,
-      "totalShares": 15
     },
     {
       "id": "gift-1796480154471",
