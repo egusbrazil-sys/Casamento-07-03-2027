@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:22:29.182Z",
+  "updatedAt": "2026-12-07T22:22:32.355Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -1055,34 +1055,34 @@
       "description": ""
     },
     {
+      "id": "f-abraco",
+      "value": 90,
+      "link": "",
+      "totalShares": 0,
+      "coverUrl": "/IMG_0529.jpeg",
+      "qrCode": "",
+      "availableShares": 0,
+      "order": 65,
+      "paymentMessage": "",
+      "title": "Abraço apertado e bênçãos para a vida a dois",
+      "description": "",
+      "pixLink": "",
+      "quantity": 1
+    },
+    {
       "id": "g25",
       "title": "Mixer ",
       "quantity": 1,
       "qrCode": "",
       "description": "",
       "paymentMessage": "",
-      "order": 65,
+      "order": 66,
       "pixLink": "",
       "link": "",
       "availableShares": 0,
       "value": 120,
       "coverUrl": "/gifts/mixer.jpg",
       "totalShares": 0
-    },
-    {
-      "id": "f-abraco",
-      "order": 66,
-      "link": "",
-      "title": "Abraço apertado e bênçãos para a vida a dois",
-      "quantity": 1,
-      "totalShares": 0,
-      "value": 90,
-      "qrCode": "",
-      "pixLink": "",
-      "description": "",
-      "availableShares": 0,
-      "paymentMessage": "",
-      "coverUrl": "/IMG_0529.jpeg"
     },
     {
       "id": "g23",
@@ -1101,18 +1101,18 @@
     },
     {
       "id": "f-carinho-gato",
-      "order": 68,
-      "link": "",
-      "title": "Carinho extra e boa sorte para os noivos",
-      "availableShares": 0,
-      "quantity": 1,
-      "paymentMessage": "",
-      "description": "",
-      "pixLink": "",
-      "qrCode": "",
       "value": 60,
+      "availableShares": 0,
       "totalShares": 0,
-      "coverUrl": "/IMG_0528.jpeg"
+      "qrCode": "",
+      "link": "",
+      "quantity": 1,
+      "title": "Carinho extra e boa sorte para os noivos",
+      "description": "",
+      "order": 68,
+      "coverUrl": "/IMG_0528.jpeg",
+      "paymentMessage": "",
+      "pixLink": ""
     },
     {
       "id": "g24",
