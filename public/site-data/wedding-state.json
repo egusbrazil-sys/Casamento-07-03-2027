@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:01:18.316Z",
+  "updatedAt": "2026-12-07T20:01:20.484Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -320,6 +320,21 @@
       "value": 300
     },
     {
+      "id": "gift-1796496501016",
+      "pixLink": "",
+      "availableShares": 0,
+      "order": 16,
+      "totalShares": 0,
+      "link": "",
+      "quantity": 10,
+      "paymentMessage": "",
+      "coverUrl": "/gifts/massagem.jpg",
+      "qrCode": "",
+      "value": 120,
+      "title": "Massagem relaxante depois de ver a conta do casamento ",
+      "description": ""
+    },
+    {
       "id": "gift-1796496138574",
       "title": "Poltrona",
       "value": 280,
@@ -332,22 +347,7 @@
       "paymentMessage": "",
       "qrCode": "",
       "link": "",
-      "order": 16
-    },
-    {
-      "id": "gift-1796496501016",
-      "paymentMessage": "",
-      "link": "",
-      "description": "",
-      "value": 120,
-      "quantity": 10,
-      "title": "Massagem relaxante depois de ver a conta do casamento ",
-      "coverUrl": "/gifts/massagem.jpg",
-      "qrCode": "",
-      "totalShares": 0,
-      "order": 17,
-      "availableShares": 0,
-      "pixLink": ""
+      "order": 17
     },
     {
       "id": "gift-1796496180954",
@@ -366,18 +366,18 @@
     },
     {
       "id": "gift-1796496243954",
-      "totalShares": 0,
-      "order": 19,
       "link": "",
+      "value": 100,
+      "totalShares": 0,
+      "title": "Mesa de centro",
+      "qrCode": "",
+      "description": "",
+      "order": 19,
+      "coverUrl": "/gifts/mesa-centro.jpg",
       "paymentMessage": "",
       "pixLink": "",
-      "qrCode": "",
       "availableShares": 0,
-      "quantity": 1,
-      "description": "",
-      "value": 100,
-      "title": "Mesa de centro",
-      "coverUrl": "/gifts/mesa-centro.jpg"
+      "quantity": 1
     },
     {
       "id": "gift-1796496313855",
