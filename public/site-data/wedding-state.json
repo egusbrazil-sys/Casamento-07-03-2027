@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:07:02.318Z",
+  "updatedAt": "2026-12-07T22:07:10.041Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -216,18 +216,18 @@
     },
     {
       "id": "f2",
-      "pixLink": "",
-      "quantity": 1,
-      "availableShares": 8,
-      "description": "",
-      "order": 9,
-      "title": "Robô aspirador (liberar Laianny e João)",
       "totalShares": 8,
-      "coverUrl": "/IMG_0515.jpeg",
-      "qrCode": "",
-      "link": "",
       "paymentMessage": "",
-      "value": 4500
+      "value": 4500,
+      "qrCode": "",
+      "pixLink": "",
+      "availableShares": 8,
+      "quantity": 1,
+      "link": "",
+      "title": "Robô aspirador (liberar Laianny e João)",
+      "order": 9,
+      "coverUrl": "/IMG_0515.jpeg",
+      "description": ""
     },
     {
       "id": "gift-1796497094877",
@@ -245,21 +245,6 @@
       "availableShares": 5
     },
     {
-      "id": "gift-1796495494966",
-      "value": 170,
-      "link": "",
-      "availableShares": 0,
-      "quantity": 1,
-      "totalShares": 0,
-      "qrCode": "",
-      "paymentMessage": "",
-      "order": 11,
-      "coverUrl": "/gifts/aspirador-po.jpg",
-      "title": "Aspirador de pó",
-      "description": "",
-      "pixLink": ""
-    },
-    {
       "id": "gift-1796495592203",
       "availableShares": 0,
       "coverUrl": "/gifts/espelho.jpg",
@@ -272,7 +257,22 @@
       "title": "Espelho",
       "link": "",
       "qrCode": "",
-      "order": 12
+      "order": 11
+    },
+    {
+      "id": "gift-1796495494966",
+      "value": 170,
+      "description": "",
+      "coverUrl": "/gifts/aspirador-po.jpg",
+      "totalShares": 0,
+      "link": "",
+      "pixLink": "",
+      "order": 12,
+      "quantity": 1,
+      "title": "Aspirador de pó",
+      "availableShares": 0,
+      "qrCode": "",
+      "paymentMessage": ""
     },
     {
       "id": "g1",
