@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:05:24.316Z",
+  "updatedAt": "2026-12-07T20:05:25.810Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -350,11 +350,26 @@
       "pixLink": ""
     },
     {
+      "id": "gift-1796497094877",
+      "quantity": 1,
+      "totalShares": 5,
+      "order": 18,
+      "coverUrl": "/gifts/aluguel.webp",
+      "link": "",
+      "paymentMessage": "",
+      "pixLink": "",
+      "qrCode": "",
+      "title": "Ajuda no aluguel ",
+      "description": "",
+      "value": 1000,
+      "availableShares": 5
+    },
+    {
       "id": "gift-1796496138574",
       "pixLink": "",
       "totalShares": 0,
       "availableShares": 0,
-      "order": 18,
+      "order": 19,
       "paymentMessage": "",
       "title": "Poltrona",
       "qrCode": "",
@@ -363,21 +378,6 @@
       "link": "",
       "description": "",
       "coverUrl": "/gifts/poltrona.jpg"
-    },
-    {
-      "id": "gift-1796497094877",
-      "value": 1000,
-      "totalShares": 5,
-      "title": "Ajuda no aluguel ",
-      "pixLink": "",
-      "availableShares": 5,
-      "quantity": 1,
-      "coverUrl": "/gifts/aluguel.webp",
-      "link": "",
-      "qrCode": "",
-      "order": 19,
-      "description": "",
-      "paymentMessage": ""
     },
     {
       "id": "gift-1796496180954",
@@ -396,18 +396,18 @@
     },
     {
       "id": "gift-1796496243954",
+      "availableShares": 0,
+      "totalShares": 0,
+      "order": 21,
+      "quantity": 1,
       "link": "",
       "coverUrl": "/gifts/mesa-centro.jpg",
-      "availableShares": 0,
-      "value": 100,
-      "title": "Mesa de centro",
-      "qrCode": "",
-      "totalShares": 0,
-      "quantity": 1,
+      "pixLink": "",
       "paymentMessage": "",
-      "order": 21,
+      "qrCode": "",
+      "title": "Mesa de centro",
       "description": "",
-      "pixLink": ""
+      "value": 100
     },
     {
       "id": "gift-1796496313855",
