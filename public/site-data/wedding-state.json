@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:01:42.878Z",
+  "updatedAt": "2026-12-07T20:01:44.692Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -185,11 +185,26 @@
       "link": ""
     },
     {
+      "id": "gift-1796496501016",
+      "description": "",
+      "order": 7,
+      "value": 120,
+      "quantity": 10,
+      "qrCode": "",
+      "link": "",
+      "pixLink": "",
+      "title": "Massagem relaxante depois de ver a conta do casamento ",
+      "coverUrl": "/gifts/massagem.jpg",
+      "paymentMessage": "",
+      "totalShares": 0,
+      "availableShares": 0
+    },
+    {
       "id": "gift-1796495712110",
       "coverUrl": "/gifts/lava-louca.jpg",
       "qrCode": "",
       "quantity": 1,
-      "order": 7,
+      "order": 8,
       "totalShares": 10,
       "title": "Lava louça",
       "availableShares": 10,
@@ -198,21 +213,6 @@
       "description": "",
       "link": "",
       "pixLink": ""
-    },
-    {
-      "id": "gift-1796496501016",
-      "value": 120,
-      "title": "Massagem relaxante depois de ver a conta do casamento ",
-      "coverUrl": "/gifts/massagem.jpg",
-      "qrCode": "",
-      "description": "",
-      "quantity": 10,
-      "totalShares": 0,
-      "link": "",
-      "availableShares": 0,
-      "order": 8,
-      "pixLink": "",
-      "paymentMessage": ""
     },
     {
       "id": "gift-1796495770427",
@@ -231,18 +231,18 @@
     },
     {
       "id": "gift-1796495815443",
-      "availableShares": 0,
       "quantity": 1,
-      "order": 10,
       "paymentMessage": "",
-      "description": "",
       "coverUrl": "/gifts/lixeiro.jpg",
-      "qrCode": "",
-      "pixLink": "",
-      "title": "Lixeiro ",
-      "value": 35,
+      "link": "",
       "totalShares": 0,
-      "link": ""
+      "value": 35,
+      "title": "Lixeiro ",
+      "order": 10,
+      "availableShares": 0,
+      "pixLink": "",
+      "qrCode": "",
+      "description": ""
     },
     {
       "id": "gift-1796495856673",
