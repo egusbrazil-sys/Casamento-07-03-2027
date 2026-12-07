@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:05:07.659Z",
+  "updatedAt": "2026-12-07T22:05:51.725Z",
   "reason": "gift_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -126,18 +126,18 @@
     },
     {
       "id": "gift-1796497014188",
+      "title": "Curso de culinária para a noiva",
+      "description": "",
+      "value": 110,
+      "coverUrl": "https://s2-techtudo.glbimg.com/GqZq2eRGzkWHXBYfkPwWvr-53sg=/0x0:1200x692/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2023/A/V/TTWkjQQM6Arxp2hin50A/rato.jpg",
+      "link": "",
+      "qrCode": "",
+      "paymentMessage": "",
       "totalShares": 0,
       "availableShares": 0,
-      "value": 110,
       "quantity": 100,
-      "qrCode": "",
-      "link": "",
-      "paymentMessage": "",
-      "coverUrl": "/gifts/culinaria-noiva.jpg",
-      "title": "Curso de culinária para a noiva",
-      "order": 3,
-      "description": "",
-      "pixLink": ""
+      "pixLink": "",
+      "order": 3
     },
     {
       "id": "gift-1796496563396",
@@ -396,18 +396,18 @@
     },
     {
       "id": "gift-1796495815443",
+      "totalShares": 0,
+      "pixLink": "",
+      "quantity": 1,
+      "order": 21,
       "title": "Lixeiro ",
-      "description": "",
-      "value": 35,
-      "coverUrl": "https://ae01.alicdn.com/kf/S0ac93832806a4c73a73d02fcf00654b8r/Lixeira-de-luxo-com-tampa-do-pedal-Lixeira-leve-para-cozinha-banheiro-sala-de-estar-Wastebasket.jpg",
+      "availableShares": 0,
+      "paymentMessage": "",
       "link": "",
       "qrCode": "",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "availableShares": 0,
-      "quantity": 1,
-      "pixLink": "",
-      "order": 21
+      "value": 35,
+      "description": "",
+      "coverUrl": "https://ae01.alicdn.com/kf/S0ac93832806a4c73a73d02fcf00654b8r/Lixeira-de-luxo-com-tampa-do-pedal-Lixeira-leve-para-cozinha-banheiro-sala-de-estar-Wastebasket.jpg"
     },
     {
       "id": "gift-1796480154471",
