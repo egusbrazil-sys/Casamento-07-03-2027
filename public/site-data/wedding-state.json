@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:22:09.418Z",
-  "reason": "gift_save",
+  "updatedAt": "2026-12-07T22:22:24.641Z",
+  "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -1100,11 +1100,26 @@
       "coverUrl": "/IMG_0528.jpeg"
     },
     {
+      "id": "f-abraco",
+      "value": 90,
+      "quantity": 1,
+      "link": "",
+      "totalShares": 0,
+      "pixLink": "",
+      "availableShares": 0,
+      "order": 68,
+      "title": "Abraço apertado e bênçãos para a vida a dois",
+      "coverUrl": "/IMG_0529.jpeg",
+      "qrCode": "",
+      "paymentMessage": "",
+      "description": ""
+    },
+    {
       "id": "g24",
       "pixLink": "",
       "description": "",
       "title": "Escorredor de louça",
-      "order": 68,
+      "order": 69,
       "link": "",
       "paymentMessage": "",
       "coverUrl": "/IMG_0502.png",
@@ -1113,21 +1128,6 @@
       "value": 70,
       "quantity": 1,
       "totalShares": 0
-    },
-    {
-      "id": "f-abraco",
-      "value": 90,
-      "quantity": 1,
-      "link": "",
-      "totalShares": 0,
-      "pixLink": "",
-      "availableShares": 0,
-      "order": 69,
-      "title": "Abraço apertado e bênçãos para a vida a dois",
-      "coverUrl": "/IMG_0529.jpeg",
-      "qrCode": "",
-      "paymentMessage": "",
-      "description": ""
     },
     {
       "id": "g15",
