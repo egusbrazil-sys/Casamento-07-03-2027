@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:04:47.497Z",
+  "updatedAt": "2026-12-07T20:04:50.539Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -230,6 +230,21 @@
       "paymentMessage": ""
     },
     {
+      "id": "gift-1796496563396",
+      "totalShares": 0,
+      "availableShares": 0,
+      "pixLink": "",
+      "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg",
+      "paymentMessage": "",
+      "quantity": 5,
+      "order": 10,
+      "link": "",
+      "qrCode": "",
+      "description": "",
+      "title": "Curso de não deixar toalha na cama pro noivo",
+      "value": 100
+    },
+    {
       "id": "gift-1796495815443",
       "quantity": 1,
       "paymentMessage": "",
@@ -238,26 +253,11 @@
       "totalShares": 0,
       "value": 35,
       "title": "Lixeiro ",
-      "order": 10,
+      "order": 11,
       "availableShares": 0,
       "pixLink": "",
       "qrCode": "",
       "description": ""
-    },
-    {
-      "id": "gift-1796496563396",
-      "description": "",
-      "order": 11,
-      "paymentMessage": "",
-      "value": 100,
-      "qrCode": "",
-      "link": "",
-      "pixLink": "",
-      "title": "Curso de não deixar toalha na cama pro noivo",
-      "quantity": 5,
-      "totalShares": 0,
-      "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg",
-      "availableShares": 0
     },
     {
       "id": "gift-1796495856673",
@@ -276,18 +276,18 @@
     },
     {
       "id": "gift-1796495903021",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "link": "",
+      "qrCode": "",
+      "description": "",
+      "order": 13,
+      "availableShares": 0,
       "value": 50,
       "title": "Travesseiro ",
-      "availableShares": 0,
-      "quantity": 1,
-      "order": 13,
+      "link": "",
+      "paymentMessage": "",
+      "totalShares": 0,
       "coverUrl": "/gifts/travesseiro.jpg",
       "pixLink": "",
-      "description": "",
-      "qrCode": ""
+      "quantity": 1
     },
     {
       "id": "gift-1796495944726",
