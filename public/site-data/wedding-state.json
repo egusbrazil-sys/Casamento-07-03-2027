@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:17:21.054Z",
+  "updatedAt": "2026-12-07T22:17:23.926Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -635,27 +635,12 @@
       "availableShares": 0
     },
     {
-      "id": "g13",
-      "value": 100,
-      "link": "",
-      "quantity": 1,
-      "paymentMessage": "",
-      "availableShares": 0,
-      "description": "",
-      "order": 37,
-      "totalShares": 0,
-      "title": "Pano de mesa ",
-      "coverUrl": "/IMG_0493.jpeg",
-      "pixLink": "",
-      "qrCode": ""
-    },
-    {
       "id": "g3",
       "totalShares": 0,
       "paymentMessage": "",
       "coverUrl": "/IMG_0492.jpeg",
       "qrCode": "",
-      "order": 38,
+      "order": 37,
       "pixLink": "",
       "title": "Kit colher de silicone",
       "quantity": 1,
@@ -663,6 +648,21 @@
       "availableShares": 0,
       "value": 30,
       "description": ""
+    },
+    {
+      "id": "g13",
+      "value": 100,
+      "link": "",
+      "quantity": 1,
+      "paymentMessage": "",
+      "availableShares": 0,
+      "description": "",
+      "order": 38,
+      "totalShares": 0,
+      "title": "Pano de mesa ",
+      "coverUrl": "/IMG_0493.jpeg",
+      "pixLink": "",
+      "qrCode": ""
     },
     {
       "id": "g2",
