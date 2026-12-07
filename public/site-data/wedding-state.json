@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:15:39.940Z",
+  "updatedAt": "2026-12-07T22:15:43.857Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -846,18 +846,18 @@
     },
     {
       "id": "f-cozinha-incendio",
-      "description": "",
-      "availableShares": 0,
-      "paymentMessage": "",
-      "value": 180,
       "qrCode": "",
-      "quantity": 1,
-      "link": "",
-      "totalShares": 0,
-      "coverUrl": "/IMG_0526.jpeg",
+      "description": "",
       "order": 51,
+      "link": "",
       "title": "Seguro contra os primeiros experimentos na cozinha",
-      "pixLink": ""
+      "quantity": 1,
+      "paymentMessage": "",
+      "pixLink": "",
+      "value": 180,
+      "coverUrl": "/IMG_0526.jpeg",
+      "availableShares": 0,
+      "totalShares": 0
     },
     {
       "id": "rec-raque-tv",
