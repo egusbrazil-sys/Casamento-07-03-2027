@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T21:58:14.160Z",
+  "updatedAt": "2026-12-07T21:58:23.518Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -485,21 +485,6 @@
       "title": "Mesa de centro"
     },
     {
-      "id": "gift-1796496313855",
-      "paymentMessage": "",
-      "value": 250,
-      "availableShares": 0,
-      "coverUrl": "/gifts/raque-tv.jpg",
-      "description": "",
-      "link": "",
-      "qrCode": "",
-      "title": "Raque de televisão ",
-      "totalShares": 0,
-      "order": 27,
-      "pixLink": "",
-      "quantity": 1
-    },
-    {
       "id": "gift-1796480154471",
       "availableShares": 0,
       "pixLink": "",
@@ -511,8 +496,23 @@
       "link": "",
       "quantity": 1,
       "description": "",
-      "order": 28,
+      "order": 27,
       "qrCode": ""
+    },
+    {
+      "id": "gift-1796496313855",
+      "paymentMessage": "",
+      "value": 250,
+      "availableShares": 0,
+      "coverUrl": "/gifts/raque-tv.jpg",
+      "description": "",
+      "link": "",
+      "qrCode": "",
+      "title": "Raque de televisão ",
+      "totalShares": 0,
+      "order": 28,
+      "pixLink": "",
+      "quantity": 1
     },
     {
       "id": "f16",
