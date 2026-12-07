@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T21:57:52.863Z",
+  "updatedAt": "2026-12-07T21:57:57.667Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -380,6 +380,21 @@
       "pixLink": ""
     },
     {
+      "id": "gift-1796497069631",
+      "title": "EU SOU RICA",
+      "coverUrl": "/gifts/eu-sou-rica.jpg",
+      "qrCode": "",
+      "order": 20,
+      "description": "",
+      "pixLink": "",
+      "link": "",
+      "paymentMessage": "",
+      "totalShares": 0,
+      "value": 1500,
+      "quantity": 100,
+      "availableShares": 0
+    },
+    {
       "id": "gift-1796495981330",
       "description": "",
       "paymentMessage": "",
@@ -389,7 +404,7 @@
       "availableShares": 0,
       "link": "",
       "coverUrl": "/gifts/abajur.jpg",
-      "order": 20,
+      "order": 21,
       "totalShares": 0,
       "title": "Abajur",
       "pixLink": ""
@@ -406,23 +421,8 @@
       "title": "Mesa de cabeceira ",
       "totalShares": 0,
       "qrCode": "",
-      "order": 21,
-      "link": ""
-    },
-    {
-      "id": "gift-1796497069631",
-      "totalShares": 0,
-      "title": "EU SOU RICA",
-      "qrCode": "",
-      "quantity": 100,
       "order": 22,
-      "link": "",
-      "paymentMessage": "",
-      "coverUrl": "/gifts/eu-sou-rica.jpg",
-      "value": 1500,
-      "pixLink": "",
-      "description": "",
-      "availableShares": 0
+      "link": ""
     },
     {
       "id": "gift-1796496095259",
@@ -441,32 +441,32 @@
     },
     {
       "id": "gift-1796496138574",
-      "value": 280,
-      "totalShares": 0,
-      "link": "",
-      "qrCode": "",
       "pixLink": "",
-      "coverUrl": "/gifts/poltrona.jpg",
-      "availableShares": 0,
+      "totalShares": 0,
+      "quantity": 1,
       "order": 24,
       "title": "Poltrona",
-      "quantity": 1,
       "paymentMessage": "",
-      "description": ""
+      "qrCode": "",
+      "link": "",
+      "availableShares": 0,
+      "value": 280,
+      "description": "",
+      "coverUrl": "/gifts/poltrona.jpg"
     },
     {
       "id": "gift-1796496180954",
+      "value": 140,
       "coverUrl": "/gifts/tapete.jpg",
-      "order": 25,
-      "description": "",
-      "availableShares": 0,
-      "title": "Tapete",
-      "quantity": 1,
-      "totalShares": 0,
-      "pixLink": "",
       "link": "",
       "qrCode": "",
-      "value": 140,
+      "availableShares": 0,
+      "totalShares": 0,
+      "pixLink": "",
+      "quantity": 1,
+      "order": 25,
+      "title": "Tapete",
+      "description": "",
       "paymentMessage": ""
     },
     {
