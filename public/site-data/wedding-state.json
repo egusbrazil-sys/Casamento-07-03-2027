@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T21:57:16.009Z",
+  "updatedAt": "2026-12-07T21:57:18.425Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -261,18 +261,18 @@
     },
     {
       "id": "gift-1796495712110",
-      "title": "Lava louça",
-      "description": "",
       "value": 4600,
-      "coverUrl": "https://s2-techtudo.glbimg.com/GHOHaS3OohmrNjZm8WIS0963BB4=/0x0:1280x720/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2024/t/6/jafSJHQjKmj2rgQEwBlQ/quais-os-passos-para-implementar-o-confinamento-1-.jpg",
-      "link": "",
-      "qrCode": "",
-      "paymentMessage": "",
-      "totalShares": 10,
-      "availableShares": 10,
-      "quantity": 1,
       "pixLink": "",
-      "order": 12
+      "link": "",
+      "totalShares": 10,
+      "coverUrl": "https://s2-techtudo.glbimg.com/GHOHaS3OohmrNjZm8WIS0963BB4=/0x0:1280x720/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2024/t/6/jafSJHQjKmj2rgQEwBlQ/quais-os-passos-para-implementar-o-confinamento-1-.jpg",
+      "availableShares": 10,
+      "paymentMessage": "",
+      "order": 12,
+      "title": "Lava louça",
+      "qrCode": "",
+      "quantity": 1,
+      "description": ""
     },
     {
       "id": "gift-1796495658091",
@@ -440,21 +440,6 @@
       "availableShares": 0
     },
     {
-      "id": "gift-1796496243954",
-      "paymentMessage": "",
-      "qrCode": "",
-      "coverUrl": "/gifts/mesa-centro.jpg",
-      "description": "",
-      "order": 24,
-      "pixLink": "",
-      "title": "Mesa de centro",
-      "quantity": 1,
-      "link": "",
-      "availableShares": 0,
-      "value": 100,
-      "totalShares": 0
-    },
-    {
       "id": "gift-1796496974604",
       "description": "",
       "coverUrl": "/gifts/filhos.jpg",
@@ -462,11 +447,26 @@
       "value": 450,
       "link": "",
       "quantity": 10,
-      "order": 25,
+      "order": 24,
       "paymentMessage": "",
       "availableShares": 0,
       "title": "Cota para perguntar quando vem os filhos",
       "qrCode": "",
+      "totalShares": 0
+    },
+    {
+      "id": "gift-1796496243954",
+      "paymentMessage": "",
+      "qrCode": "",
+      "coverUrl": "/gifts/mesa-centro.jpg",
+      "description": "",
+      "order": 25,
+      "pixLink": "",
+      "title": "Mesa de centro",
+      "quantity": 1,
+      "link": "",
+      "availableShares": 0,
+      "value": 100,
       "totalShares": 0
     },
     {
