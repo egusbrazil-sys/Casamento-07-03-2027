@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T21:57:20.041Z",
+  "updatedAt": "2026-12-07T21:57:22.541Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -410,9 +410,24 @@
       "availableShares": 0
     },
     {
+      "id": "gift-1796496974604",
+      "quantity": 10,
+      "description": "",
+      "title": "Cota para perguntar quando vem os filhos",
+      "order": 22,
+      "pixLink": "",
+      "qrCode": "",
+      "coverUrl": "/gifts/filhos.jpg",
+      "totalShares": 0,
+      "availableShares": 0,
+      "value": 450,
+      "link": "",
+      "paymentMessage": ""
+    },
+    {
       "id": "gift-1796496138574",
       "paymentMessage": "",
-      "order": 22,
+      "order": 23,
       "link": "",
       "title": "Poltrona",
       "totalShares": 0,
@@ -423,21 +438,6 @@
       "value": 280,
       "quantity": 1,
       "availableShares": 0
-    },
-    {
-      "id": "gift-1796496974604",
-      "title": "Cota para perguntar quando vem os filhos",
-      "paymentMessage": "",
-      "qrCode": "",
-      "order": 23,
-      "link": "",
-      "totalShares": 0,
-      "quantity": 10,
-      "availableShares": 0,
-      "value": 450,
-      "description": "",
-      "pixLink": "",
-      "coverUrl": "/gifts/filhos.jpg"
     },
     {
       "id": "gift-1796496180954",
@@ -456,18 +456,18 @@
     },
     {
       "id": "gift-1796496243954",
-      "paymentMessage": "",
-      "qrCode": "",
-      "coverUrl": "/gifts/mesa-centro.jpg",
-      "description": "",
-      "order": 25,
-      "pixLink": "",
-      "title": "Mesa de centro",
       "quantity": 1,
-      "link": "",
-      "availableShares": 0,
+      "pixLink": "",
       "value": 100,
-      "totalShares": 0
+      "totalShares": 0,
+      "paymentMessage": "",
+      "description": "",
+      "link": "",
+      "coverUrl": "/gifts/mesa-centro.jpg",
+      "availableShares": 0,
+      "order": 25,
+      "title": "Mesa de centro",
+      "qrCode": ""
     },
     {
       "id": "gift-1796496313855",
