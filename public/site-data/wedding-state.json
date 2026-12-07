@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T21:57:46.357Z",
+  "updatedAt": "2026-12-07T21:57:48.767Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -440,9 +440,24 @@
       "description": ""
     },
     {
+      "id": "gift-1796497069631",
+      "value": 1500,
+      "link": "",
+      "coverUrl": "/gifts/eu-sou-rica.jpg",
+      "description": "",
+      "title": "EU SOU RICA",
+      "totalShares": 0,
+      "order": 24,
+      "pixLink": "",
+      "paymentMessage": "",
+      "quantity": 100,
+      "qrCode": "",
+      "availableShares": 0
+    },
+    {
       "id": "gift-1796496180954",
       "coverUrl": "/gifts/tapete.jpg",
-      "order": 24,
+      "order": 25,
       "description": "",
       "availableShares": 0,
       "title": "Tapete",
@@ -453,21 +468,6 @@
       "qrCode": "",
       "value": 140,
       "paymentMessage": ""
-    },
-    {
-      "id": "gift-1796497069631",
-      "availableShares": 0,
-      "value": 1500,
-      "totalShares": 0,
-      "coverUrl": "/gifts/eu-sou-rica.jpg",
-      "paymentMessage": "",
-      "link": "",
-      "pixLink": "",
-      "description": "",
-      "quantity": 100,
-      "order": 25,
-      "qrCode": "",
-      "title": "EU SOU RICA"
     },
     {
       "id": "gift-1796496243954",
@@ -486,18 +486,18 @@
     },
     {
       "id": "gift-1796496313855",
-      "title": "Raque de televisão ",
-      "pixLink": "",
-      "order": 27,
-      "description": "",
-      "link": "",
       "paymentMessage": "",
-      "coverUrl": "/gifts/raque-tv.jpg",
-      "qrCode": "",
       "value": 250,
       "availableShares": 0,
-      "quantity": 1,
-      "totalShares": 0
+      "coverUrl": "/gifts/raque-tv.jpg",
+      "description": "",
+      "link": "",
+      "qrCode": "",
+      "title": "Raque de televisão ",
+      "totalShares": 0,
+      "order": 27,
+      "pixLink": "",
+      "quantity": 1
     },
     {
       "id": "gift-1796480154471",
