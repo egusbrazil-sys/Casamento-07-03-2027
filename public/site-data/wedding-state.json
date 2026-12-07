@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T21:57:36.540Z",
+  "updatedAt": "2026-12-07T21:57:44.606Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -276,18 +276,18 @@
     },
     {
       "id": "gift-1796496974604",
-      "value": 450,
-      "link": "",
-      "availableShares": 0,
-      "coverUrl": "/gifts/filhos.jpg",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "order": 13,
       "quantity": 10,
-      "title": "Cota para perguntar quando vem os filhos",
-      "description": "",
       "pixLink": "",
-      "qrCode": ""
+      "description": "",
+      "order": 13,
+      "title": "Cota para perguntar quando vem os filhos",
+      "link": "",
+      "qrCode": "",
+      "value": 450,
+      "coverUrl": "/gifts/filhos.jpg",
+      "availableShares": 0,
+      "totalShares": 0,
+      "paymentMessage": ""
     },
     {
       "id": "gift-1796495658091",
@@ -470,21 +470,6 @@
       "qrCode": ""
     },
     {
-      "id": "gift-1796496313855",
-      "title": "Raque de televisão ",
-      "pixLink": "",
-      "order": 26,
-      "description": "",
-      "link": "",
-      "paymentMessage": "",
-      "coverUrl": "/gifts/raque-tv.jpg",
-      "qrCode": "",
-      "value": 250,
-      "availableShares": 0,
-      "quantity": 1,
-      "totalShares": 0
-    },
-    {
       "id": "gift-1796497069631",
       "availableShares": 0,
       "value": 1500,
@@ -495,9 +480,24 @@
       "pixLink": "",
       "description": "",
       "quantity": 100,
-      "order": 27,
+      "order": 26,
       "qrCode": "",
       "title": "EU SOU RICA"
+    },
+    {
+      "id": "gift-1796496313855",
+      "title": "Raque de televisão ",
+      "pixLink": "",
+      "order": 27,
+      "description": "",
+      "link": "",
+      "paymentMessage": "",
+      "coverUrl": "/gifts/raque-tv.jpg",
+      "qrCode": "",
+      "value": 250,
+      "availableShares": 0,
+      "quantity": 1,
+      "totalShares": 0
     },
     {
       "id": "gift-1796480154471",
