@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:05:25.852Z",
+  "updatedAt": "2026-12-07T20:05:28.517Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -335,6 +335,21 @@
       "pixLink": ""
     },
     {
+      "id": "gift-1796497094877",
+      "description": "",
+      "availableShares": 5,
+      "order": 17,
+      "qrCode": "",
+      "value": 1000,
+      "paymentMessage": "",
+      "pixLink": "",
+      "title": "Ajuda no aluguel ",
+      "link": "",
+      "quantity": 1,
+      "totalShares": 5,
+      "coverUrl": "/gifts/aluguel.webp"
+    },
+    {
       "id": "gift-1796496095259",
       "title": "Penteadeira ",
       "value": 300,
@@ -344,25 +359,10 @@
       "paymentMessage": "",
       "quantity": 1,
       "availableShares": 0,
-      "order": 17,
+      "order": 18,
       "link": "",
       "description": "",
       "pixLink": ""
-    },
-    {
-      "id": "gift-1796497094877",
-      "quantity": 1,
-      "totalShares": 5,
-      "order": 18,
-      "coverUrl": "/gifts/aluguel.webp",
-      "link": "",
-      "paymentMessage": "",
-      "pixLink": "",
-      "qrCode": "",
-      "title": "Ajuda no aluguel ",
-      "description": "",
-      "value": 1000,
-      "availableShares": 5
     },
     {
       "id": "gift-1796496138574",
@@ -381,18 +381,18 @@
     },
     {
       "id": "gift-1796496180954",
-      "value": 140,
       "totalShares": 0,
-      "title": "Tapete",
+      "availableShares": 0,
+      "order": 20,
       "coverUrl": "/gifts/tapete.jpg",
       "quantity": 1,
       "link": "",
+      "paymentMessage": "",
       "pixLink": "",
       "qrCode": "",
-      "order": 20,
-      "description": "",
-      "availableShares": 0,
-      "paymentMessage": ""
+      "title": "Tapete",
+      "value": 140,
+      "description": ""
     },
     {
       "id": "gift-1796496243954",
