@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:18:26.316Z",
+  "updatedAt": "2026-12-07T22:18:27.901Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -320,6 +320,21 @@
       "value": 4600
     },
     {
+      "id": "gift-1796495658091",
+      "value": 2000,
+      "availableShares": 10,
+      "totalShares": 10,
+      "link": "",
+      "qrCode": "",
+      "quantity": 1,
+      "order": 16,
+      "title": "Geladeira",
+      "paymentMessage": "",
+      "pixLink": "",
+      "description": "",
+      "coverUrl": "/IMG_0521.jpeg"
+    },
+    {
       "id": "gift-1796496974604",
       "coverUrl": "/gifts/filhos.jpg",
       "availableShares": 0,
@@ -330,39 +345,24 @@
       "link": "",
       "totalShares": 0,
       "quantity": 10,
-      "order": 16,
+      "order": 17,
       "title": "Cota para perguntar quando vem os filhos",
       "pixLink": ""
     },
     {
       "id": "gift-1796495944726",
-      "paymentMessage": "",
-      "coverUrl": "/IMG_0510.jpeg",
-      "order": 17,
       "description": "",
       "title": "Edredom",
-      "availableShares": 0,
-      "pixLink": "",
       "qrCode": "",
-      "totalShares": 0,
+      "availableShares": 0,
+      "order": 18,
+      "quantity": 1,
       "link": "",
       "value": 140,
-      "quantity": 1
-    },
-    {
-      "id": "gift-1796495658091",
-      "value": 2000,
-      "availableShares": 10,
-      "totalShares": 10,
-      "link": "",
-      "qrCode": "",
-      "quantity": 1,
-      "order": 18,
-      "title": "Geladeira",
-      "paymentMessage": "",
       "pixLink": "",
-      "description": "",
-      "coverUrl": "/IMG_0521.jpeg"
+      "totalShares": 0,
+      "coverUrl": "/IMG_0510.jpeg",
+      "paymentMessage": ""
     },
     {
       "id": "gift-1796497069631",
