@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:11:49.716Z",
-  "reason": "gift_save",
+  "updatedAt": "2026-12-07T22:12:06.685Z",
+  "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -695,27 +695,12 @@
       "title": "Penteadeira"
     },
     {
-      "id": "f1",
-      "paymentMessage": "",
-      "qrCode": "",
-      "title": "Cota para ser o parente favorito",
-      "coverUrl": "/uploads/admin_media-1796681362451-d3b74184-c940-428c-95e6-a0bfd69e8060.jpg",
-      "description": "",
-      "order": 41,
-      "availableShares": 0,
-      "totalShares": 0,
-      "link": "",
-      "pixLink": "",
-      "value": 832.38,
-      "quantity": 1
-    },
-    {
       "id": "f14",
       "title": "Primeira ida ao supermercado juntos",
       "qrCode": "",
       "quantity": 1,
       "description": "",
-      "order": 42,
+      "order": 41,
       "link": "",
       "coverUrl": "/uploads/admin_media-1796681398753-9bb446bf-0708-4f01-a1ab-bc219ecd7665.jpg",
       "value": 624.28,
@@ -723,6 +708,21 @@
       "availableShares": 0,
       "paymentMessage": "",
       "totalShares": 0
+    },
+    {
+      "id": "f1",
+      "paymentMessage": "",
+      "qrCode": "",
+      "title": "Cota para ser o parente favorito",
+      "coverUrl": "/uploads/admin_media-1796681362451-d3b74184-c940-428c-95e6-a0bfd69e8060.jpg",
+      "description": "",
+      "order": 42,
+      "availableShares": 0,
+      "totalShares": 0,
+      "link": "",
+      "pixLink": "",
+      "value": 832.38,
+      "quantity": 1
     },
     {
       "id": "g11",
