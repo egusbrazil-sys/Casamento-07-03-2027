@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:12:14.285Z",
+  "updatedAt": "2026-12-07T22:12:14.289Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -620,6 +620,21 @@
       "totalShares": 0
     },
     {
+      "id": "f14",
+      "totalShares": 0,
+      "pixLink": "",
+      "availableShares": 0,
+      "coverUrl": "/uploads/admin_media-1796681398753-9bb446bf-0708-4f01-a1ab-bc219ecd7665.jpg",
+      "value": 624.28,
+      "title": "Primeira ida ao supermercado juntos",
+      "quantity": 1,
+      "paymentMessage": "",
+      "link": "",
+      "description": "",
+      "order": 36,
+      "qrCode": ""
+    },
+    {
       "id": "g27",
       "coverUrl": "/gifts/microondas.jpg",
       "description": "",
@@ -631,23 +646,8 @@
       "totalShares": 0,
       "title": "Micro-ondas",
       "link": "",
-      "order": 36,
-      "qrCode": ""
-    },
-    {
-      "id": "f14",
-      "availableShares": 0,
-      "qrCode": "",
-      "coverUrl": "/uploads/admin_media-1796681398753-9bb446bf-0708-4f01-a1ab-bc219ecd7665.jpg",
       "order": 37,
-      "title": "Primeira ida ao supermercado juntos",
-      "description": "",
-      "totalShares": 0,
-      "link": "",
-      "paymentMessage": "",
-      "value": 624.28,
-      "pixLink": "",
-      "quantity": 1
+      "qrCode": ""
     },
     {
       "id": "g3",
@@ -666,32 +666,32 @@
     },
     {
       "id": "g4",
-      "coverUrl": "/IMG_0498.jpeg",
       "title": "Potes ",
       "qrCode": "",
+      "totalShares": 0,
       "order": 39,
-      "description": "",
-      "pixLink": "",
-      "availableShares": 0,
+      "coverUrl": "/IMG_0498.jpeg",
       "link": "",
-      "quantity": 1,
+      "availableShares": 0,
       "value": 89,
       "paymentMessage": "",
-      "totalShares": 0
+      "pixLink": "",
+      "quantity": 1,
+      "description": ""
     },
     {
       "id": "g8",
-      "qrCode": "",
-      "title": "Kit de taças ",
-      "quantity": 1,
-      "availableShares": 0,
-      "order": 40,
-      "paymentMessage": "",
-      "totalShares": 0,
-      "pixLink": "",
-      "link": "",
       "coverUrl": "/IMG_0490.webp",
+      "qrCode": "",
+      "totalShares": 0,
+      "title": "Kit de taças ",
+      "paymentMessage": "",
+      "pixLink": "",
+      "order": 40,
+      "availableShares": 0,
       "description": "",
+      "quantity": 1,
+      "link": "",
       "value": 120
     },
     {
