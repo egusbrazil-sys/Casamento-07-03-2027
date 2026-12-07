@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:06:44.185Z",
+  "updatedAt": "2026-12-07T22:06:44.263Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -260,10 +260,25 @@
       "title": "Espelho"
     },
     {
+      "id": "g10",
+      "availableShares": 0,
+      "pixLink": "",
+      "value": 348,
+      "quantity": 1,
+      "totalShares": 0,
+      "paymentMessage": "",
+      "link": "",
+      "coverUrl": "/IMG_0508.webp",
+      "title": "Kit de Panelas ",
+      "description": "",
+      "order": 12,
+      "qrCode": ""
+    },
+    {
       "id": "g1",
       "totalShares": 0,
       "pixLink": "",
-      "order": 12,
+      "order": 13,
       "link": "",
       "title": "Caneca personalizada",
       "coverUrl": "/gifts/caneca.jpg",
@@ -273,21 +288,6 @@
       "paymentMessage": "",
       "quantity": 1,
       "description": ""
-    },
-    {
-      "id": "g10",
-      "title": "Kit de Panelas ",
-      "qrCode": "",
-      "order": 13,
-      "coverUrl": "/IMG_0508.webp",
-      "link": "",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "availableShares": 0,
-      "description": "",
-      "value": 348,
-      "pixLink": "",
-      "quantity": 1
     },
     {
       "id": "gift-1796495712110",
