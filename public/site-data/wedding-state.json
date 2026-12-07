@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:23:57.622Z",
+  "updatedAt": "2026-12-07T22:25:08.422Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -545,9 +545,24 @@
       "pixLink": ""
     },
     {
+      "id": "f-abraco",
+      "availableShares": 0,
+      "title": "Abraço apertado e bênçãos para a vida a dois",
+      "qrCode": "",
+      "coverUrl": "/IMG_0529.jpeg",
+      "order": 31,
+      "pixLink": "",
+      "totalShares": 0,
+      "link": "",
+      "paymentMessage": "",
+      "quantity": 1,
+      "value": 90,
+      "description": ""
+    },
+    {
       "id": "gift-1796496095259",
       "coverUrl": "/gifts/penteadeira.webp",
-      "order": 31,
+      "order": 32,
       "paymentMessage": "",
       "title": "Penteadeira ",
       "link": "",
@@ -565,7 +580,7 @@
       "pixLink": "",
       "quantity": 1,
       "title": "Aspirador de pó",
-      "order": 32,
+      "order": 33,
       "availableShares": 0,
       "paymentMessage": "",
       "coverUrl": "/gifts/aspirador-po.jpg",
@@ -578,7 +593,7 @@
       "id": "gift-1796496138574",
       "qrCode": "",
       "description": "",
-      "order": 33,
+      "order": 34,
       "paymentMessage": "",
       "title": "Poltrona",
       "quantity": 1,
@@ -588,21 +603,6 @@
       "coverUrl": "/gifts/poltrona.jpg",
       "availableShares": 0,
       "totalShares": 0
-    },
-    {
-      "id": "f-abraco",
-      "totalShares": 0,
-      "quantity": 1,
-      "availableShares": 0,
-      "pixLink": "",
-      "paymentMessage": "",
-      "value": 90,
-      "coverUrl": "/IMG_0529.jpeg",
-      "title": "Abraço apertado e bênçãos para a vida a dois",
-      "description": "",
-      "link": "",
-      "order": 34,
-      "qrCode": ""
     },
     {
       "id": "gift-1796496180954",
