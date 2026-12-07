@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:02:20.784Z",
+  "updatedAt": "2026-12-07T22:02:22.838Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -515,10 +515,25 @@
       "availableShares": 0
     },
     {
+      "id": "f8",
+      "availableShares": 5,
+      "value": 416.19,
+      "description": "",
+      "pixLink": "",
+      "link": "",
+      "quantity": 0,
+      "order": 29,
+      "title": "1 mês de lanche para noivos",
+      "totalShares": 5,
+      "paymentMessage": "",
+      "qrCode": "",
+      "coverUrl": "https://img.freepik.com/fotos-premium/momento-candid-de-um-casal-compartilhando-um-banana-split_1022901-94001.jpg"
+    },
+    {
       "id": "gift-1796496313855",
       "quantity": 1,
       "qrCode": "",
-      "order": 29,
+      "order": 30,
       "link": "",
       "title": "Raque de televisão ",
       "description": "",
@@ -528,21 +543,6 @@
       "paymentMessage": "",
       "coverUrl": "/gifts/raque-tv.jpg",
       "totalShares": 0
-    },
-    {
-      "id": "f8",
-      "title": "1 mês de lanche para noivos",
-      "description": "",
-      "value": 416.19,
-      "coverUrl": "https://img.freepik.com/fotos-premium/momento-candid-de-um-casal-compartilhando-um-banana-split_1022901-94001.jpg",
-      "link": "",
-      "qrCode": "",
-      "paymentMessage": "",
-      "totalShares": 5,
-      "availableShares": 5,
-      "quantity": 0,
-      "pixLink": "",
-      "order": 30
     },
     {
       "id": "f16",
