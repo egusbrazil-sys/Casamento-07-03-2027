@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T21:56:19.523Z",
+  "updatedAt": "2026-12-07T21:56:22.774Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -155,25 +155,10 @@
       "value": 100
     },
     {
-      "id": "gift-1796497128604",
-      "order": 5,
-      "quantity": 1,
-      "totalShares": 0,
-      "title": "Toma aqui 50 reais 🎵",
-      "availableShares": 0,
-      "link": "",
-      "paymentMessage": "",
-      "pixLink": "",
-      "qrCode": "",
-      "description": "",
-      "value": 50,
-      "coverUrl": "/gifts/50-reais.jpg"
-    },
-    {
       "id": "gift-1796495532528",
       "availableShares": 0,
       "qrCode": "",
-      "order": 6,
+      "order": 5,
       "paymentMessage": "",
       "link": "",
       "description": "",
@@ -185,18 +170,33 @@
       "totalShares": 0
     },
     {
-      "id": "gift-1796495494966",
-      "totalShares": 0,
-      "paymentMessage": "",
-      "title": "Aspirador de pó",
-      "order": 7,
-      "coverUrl": "/gifts/aspirador-po.jpg",
+      "id": "gift-1796497128604",
       "pixLink": "",
-      "qrCode": "",
+      "value": 50,
       "quantity": 1,
       "description": "",
       "link": "",
+      "availableShares": 0,
+      "totalShares": 0,
+      "paymentMessage": "",
+      "order": 6,
+      "title": "Toma aqui 50 reais 🎵",
+      "coverUrl": "/gifts/50-reais.jpg",
+      "qrCode": ""
+    },
+    {
+      "id": "gift-1796495494966",
       "value": 170,
+      "link": "",
+      "quantity": 1,
+      "qrCode": "",
+      "totalShares": 0,
+      "paymentMessage": "",
+      "pixLink": "",
+      "coverUrl": "/gifts/aspirador-po.jpg",
+      "description": "",
+      "order": 7,
+      "title": "Aspirador de pó",
       "availableShares": 0
     },
     {
