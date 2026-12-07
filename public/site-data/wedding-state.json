@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:12:08.395Z",
+  "updatedAt": "2026-12-07T22:12:11.135Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -650,11 +650,26 @@
       "paymentMessage": ""
     },
     {
+      "id": "f14",
+      "title": "Primeira ida ao supermercado juntos",
+      "coverUrl": "/uploads/admin_media-1796681398753-9bb446bf-0708-4f01-a1ab-bc219ecd7665.jpg",
+      "qrCode": "",
+      "order": 38,
+      "pixLink": "",
+      "totalShares": 0,
+      "link": "",
+      "paymentMessage": "",
+      "description": "",
+      "availableShares": 0,
+      "value": 624.28,
+      "quantity": 1
+    },
+    {
       "id": "g4",
       "coverUrl": "/IMG_0498.jpeg",
       "title": "Potes ",
       "qrCode": "",
-      "order": 38,
+      "order": 39,
       "description": "",
       "pixLink": "",
       "availableShares": 0,
@@ -670,7 +685,7 @@
       "title": "Kit de taças ",
       "quantity": 1,
       "availableShares": 0,
-      "order": 39,
+      "order": 40,
       "paymentMessage": "",
       "totalShares": 0,
       "pixLink": "",
@@ -678,21 +693,6 @@
       "coverUrl": "/IMG_0490.webp",
       "description": "",
       "value": 120
-    },
-    {
-      "id": "f14",
-      "title": "Primeira ida ao supermercado juntos",
-      "qrCode": "",
-      "quantity": 1,
-      "description": "",
-      "order": 40,
-      "link": "",
-      "coverUrl": "/uploads/admin_media-1796681398753-9bb446bf-0708-4f01-a1ab-bc219ecd7665.jpg",
-      "value": 624.28,
-      "pixLink": "",
-      "availableShares": 0,
-      "paymentMessage": "",
-      "totalShares": 0
     },
     {
       "id": "rec-penteadeira",
