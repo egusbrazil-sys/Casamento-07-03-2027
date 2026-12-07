@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:12:50.136Z",
+  "updatedAt": "2026-12-07T22:12:52.702Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -425,12 +425,27 @@
       "value": 120
     },
     {
+      "id": "f14",
+      "quantity": 1,
+      "qrCode": "",
+      "order": 23,
+      "description": "",
+      "availableShares": 0,
+      "title": "Primeira ida ao supermercado juntos",
+      "link": "",
+      "coverUrl": "/uploads/admin_media-1796681398753-9bb446bf-0708-4f01-a1ab-bc219ecd7665.jpg",
+      "totalShares": 0,
+      "paymentMessage": "",
+      "value": 624.28,
+      "pixLink": ""
+    },
+    {
       "id": "gift-1796495903021",
       "quantity": 1,
       "description": "",
       "qrCode": "",
       "title": "Travesseiro ",
-      "order": 23,
+      "order": 24,
       "availableShares": 0,
       "coverUrl": "/gifts/travesseiro.jpg",
       "paymentMessage": "",
@@ -438,21 +453,6 @@
       "value": 50,
       "totalShares": 0,
       "link": ""
-    },
-    {
-      "id": "f14",
-      "coverUrl": "/uploads/admin_media-1796681398753-9bb446bf-0708-4f01-a1ab-bc219ecd7665.jpg",
-      "value": 624.28,
-      "totalShares": 0,
-      "link": "",
-      "title": "Primeira ida ao supermercado juntos",
-      "availableShares": 0,
-      "quantity": 1,
-      "pixLink": "",
-      "order": 24,
-      "qrCode": "",
-      "paymentMessage": "",
-      "description": ""
     },
     {
       "id": "gift-1796495944726",
@@ -471,18 +471,18 @@
     },
     {
       "id": "gift-1796495981330",
-      "pixLink": "",
+      "quantity": 1,
+      "qrCode": "",
+      "order": 26,
+      "description": "",
       "availableShares": 0,
       "title": "Abajur",
-      "description": "",
-      "paymentMessage": "",
-      "order": 26,
-      "quantity": 1,
+      "coverUrl": "/gifts/abajur.jpg",
       "link": "",
-      "qrCode": "",
-      "value": 70,
       "totalShares": 0,
-      "coverUrl": "/gifts/abajur.jpg"
+      "paymentMessage": "",
+      "value": 70,
+      "pixLink": ""
     },
     {
       "id": "gift-1796496050811",
