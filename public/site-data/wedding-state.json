@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:07:02.296Z",
+  "updatedAt": "2026-12-07T22:07:02.318Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -200,34 +200,19 @@
       "coverUrl": "/IMG_0508.webp"
     },
     {
-      "id": "gift-1796495494966",
-      "availableShares": 0,
-      "qrCode": "",
-      "paymentMessage": "",
-      "order": 8,
-      "quantity": 1,
-      "title": "Aspirador de pó",
-      "description": "",
-      "totalShares": 0,
-      "link": "",
-      "value": 170,
-      "coverUrl": "/gifts/aspirador-po.jpg",
-      "pixLink": ""
-    },
-    {
       "id": "f7",
-      "qrCode": "",
-      "order": 9,
-      "paymentMessage": "",
-      "description": "",
-      "title": "Só para não dizer que não dei nada",
       "availableShares": 100,
-      "link": "",
-      "quantity": 1,
-      "value": 8300,
       "pixLink": "",
       "coverUrl": "/gifts/so-nao-dei-nada.jpg",
-      "totalShares": 100
+      "order": 8,
+      "title": "Só para não dizer que não dei nada",
+      "description": "",
+      "quantity": 1,
+      "link": "",
+      "totalShares": 100,
+      "qrCode": "",
+      "value": 8300,
+      "paymentMessage": ""
     },
     {
       "id": "f2",
@@ -235,7 +220,7 @@
       "quantity": 1,
       "availableShares": 8,
       "description": "",
-      "order": 10,
+      "order": 9,
       "title": "Robô aspirador (liberar Laianny e João)",
       "totalShares": 8,
       "coverUrl": "/IMG_0515.jpeg",
@@ -247,7 +232,7 @@
     {
       "id": "gift-1796497094877",
       "pixLink": "",
-      "order": 11,
+      "order": 10,
       "description": "",
       "title": "Ajuda no aluguel ",
       "coverUrl": "https://aventurasnahistoria.com.br/wp-content/uploads/entretenimento/chaves_1.jpg",
@@ -258,6 +243,21 @@
       "paymentMessage": "",
       "value": 1000,
       "availableShares": 5
+    },
+    {
+      "id": "gift-1796495494966",
+      "value": 170,
+      "link": "",
+      "availableShares": 0,
+      "quantity": 1,
+      "totalShares": 0,
+      "qrCode": "",
+      "paymentMessage": "",
+      "order": 11,
+      "coverUrl": "/gifts/aspirador-po.jpg",
+      "title": "Aspirador de pó",
+      "description": "",
+      "pixLink": ""
     },
     {
       "id": "gift-1796495592203",
