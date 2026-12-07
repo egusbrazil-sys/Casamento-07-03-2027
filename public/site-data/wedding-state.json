@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:06:19.533Z",
+  "updatedAt": "2026-12-07T22:06:22.044Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -470,34 +470,34 @@
       "totalShares": 0
     },
     {
-      "id": "gift-1796496050811",
-      "value": 150,
-      "totalShares": 0,
-      "quantity": 1,
-      "link": "",
-      "pixLink": "",
-      "order": 26,
-      "coverUrl": "/gifts/mesa-cabeceira.jpg",
-      "title": "Mesa de cabeceira ",
-      "description": "",
-      "qrCode": "",
-      "paymentMessage": "",
-      "availableShares": 0
-    },
-    {
       "id": "g10",
       "totalShares": 0,
-      "title": "Kit de Panelas ",
-      "order": 27,
-      "quantity": 1,
-      "link": "",
-      "pixLink": "",
-      "qrCode": "",
       "value": 348,
+      "quantity": 1,
+      "pixLink": "",
       "paymentMessage": "",
-      "description": "",
+      "qrCode": "",
+      "title": "Kit de Panelas ",
       "availableShares": 0,
-      "coverUrl": "/IMG_0508.webp"
+      "coverUrl": "/IMG_0508.webp",
+      "description": "",
+      "link": "",
+      "order": 26
+    },
+    {
+      "id": "gift-1796496050811",
+      "title": "Mesa de cabeceira ",
+      "qrCode": "",
+      "paymentMessage": "",
+      "order": 27,
+      "description": "",
+      "pixLink": "",
+      "coverUrl": "/gifts/mesa-cabeceira.jpg",
+      "link": "",
+      "availableShares": 0,
+      "value": 150,
+      "quantity": 1,
+      "totalShares": 0
     },
     {
       "id": "gift-1796496095259",
