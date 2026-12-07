@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:04:27.327Z",
+  "updatedAt": "2026-12-07T22:05:07.659Z",
   "reason": "gift_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -366,18 +366,18 @@
     },
     {
       "id": "gift-1796495856673",
-      "title": "Utensílios para banheiro ",
       "description": "",
-      "value": 100,
-      "coverUrl": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lu0oygqgm74k04",
+      "pixLink": "",
+      "quantity": 1,
+      "availableShares": 0,
+      "order": 19,
+      "title": "Utensílios para banheiro ",
+      "paymentMessage": "",
       "link": "",
       "qrCode": "",
-      "paymentMessage": "",
+      "value": 100,
       "totalShares": 0,
-      "availableShares": 0,
-      "quantity": 1,
-      "pixLink": "",
-      "order": 19
+      "coverUrl": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lu0oygqgm74k04"
     },
     {
       "id": "f8",
@@ -396,18 +396,18 @@
     },
     {
       "id": "gift-1796495815443",
-      "value": 35,
-      "link": "",
-      "pixLink": "",
-      "description": "",
-      "paymentMessage": "",
-      "quantity": 1,
-      "order": 21,
-      "availableShares": 0,
       "title": "Lixeiro ",
+      "description": "",
+      "value": 35,
+      "coverUrl": "https://ae01.alicdn.com/kf/S0ac93832806a4c73a73d02fcf00654b8r/Lixeira-de-luxo-com-tampa-do-pedal-Lixeira-leve-para-cozinha-banheiro-sala-de-estar-Wastebasket.jpg",
+      "link": "",
       "qrCode": "",
+      "paymentMessage": "",
       "totalShares": 0,
-      "coverUrl": "/gifts/lixeiro.jpg"
+      "availableShares": 0,
+      "quantity": 1,
+      "pixLink": "",
+      "order": 21
     },
     {
       "id": "gift-1796480154471",
