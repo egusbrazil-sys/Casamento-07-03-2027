@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:12:47.512Z",
+  "updatedAt": "2026-12-07T22:12:50.124Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -440,6 +440,21 @@
       "link": ""
     },
     {
+      "id": "f14",
+      "coverUrl": "/uploads/admin_media-1796681398753-9bb446bf-0708-4f01-a1ab-bc219ecd7665.jpg",
+      "value": 624.28,
+      "totalShares": 0,
+      "link": "",
+      "title": "Primeira ida ao supermercado juntos",
+      "availableShares": 0,
+      "quantity": 1,
+      "pixLink": "",
+      "order": 24,
+      "qrCode": "",
+      "paymentMessage": "",
+      "description": ""
+    },
+    {
       "id": "gift-1796495944726",
       "availableShares": 0,
       "value": 140,
@@ -449,25 +464,10 @@
       "link": "",
       "title": "Edredom",
       "quantity": 1,
-      "order": 24,
+      "order": 25,
       "pixLink": "",
       "qrCode": "",
       "totalShares": 0
-    },
-    {
-      "id": "f14",
-      "qrCode": "",
-      "paymentMessage": "",
-      "pixLink": "",
-      "order": 25,
-      "quantity": 1,
-      "description": "",
-      "title": "Primeira ida ao supermercado juntos",
-      "availableShares": 0,
-      "link": "",
-      "totalShares": 0,
-      "value": 624.28,
-      "coverUrl": "/uploads/admin_media-1796681398753-9bb446bf-0708-4f01-a1ab-bc219ecd7665.jpg"
     },
     {
       "id": "gift-1796495981330",
@@ -486,18 +486,18 @@
     },
     {
       "id": "gift-1796496050811",
+      "totalShares": 0,
+      "value": 150,
       "quantity": 1,
       "qrCode": "",
-      "order": 27,
       "paymentMessage": "",
-      "pixLink": "",
       "description": "",
-      "title": "Mesa de cabeceira ",
-      "totalShares": 0,
-      "availableShares": 0,
-      "link": "",
       "coverUrl": "/gifts/mesa-cabeceira.jpg",
-      "value": 150
+      "title": "Mesa de cabeceira ",
+      "link": "",
+      "availableShares": 0,
+      "order": 27,
+      "pixLink": ""
     },
     {
       "id": "gift-1796496095259",
