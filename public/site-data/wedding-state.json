@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:18:07.215Z",
+  "updatedAt": "2026-12-07T22:18:10.070Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -485,6 +485,21 @@
       "availableShares": 0
     },
     {
+      "id": "gift-1796496050811",
+      "quantity": 1,
+      "availableShares": 0,
+      "description": "",
+      "value": 150,
+      "qrCode": "",
+      "paymentMessage": "",
+      "coverUrl": "/gifts/mesa-cabeceira.jpg",
+      "title": "Mesa de cabeceira ",
+      "link": "",
+      "totalShares": 0,
+      "order": 27,
+      "pixLink": ""
+    },
+    {
       "id": "gift-1796495944726",
       "value": 140,
       "availableShares": 0,
@@ -494,25 +509,10 @@
       "title": "Edredom",
       "pixLink": "",
       "description": "",
-      "order": 27,
+      "order": 28,
       "coverUrl": "/IMG_0510.jpeg",
       "qrCode": "",
       "paymentMessage": ""
-    },
-    {
-      "id": "gift-1796496050811",
-      "title": "Mesa de cabeceira ",
-      "qrCode": "",
-      "coverUrl": "/gifts/mesa-cabeceira.jpg",
-      "totalShares": 0,
-      "order": 28,
-      "paymentMessage": "",
-      "link": "",
-      "quantity": 1,
-      "value": 150,
-      "availableShares": 0,
-      "pixLink": "",
-      "description": ""
     },
     {
       "id": "f1",
@@ -531,18 +531,18 @@
     },
     {
       "id": "gift-1796495981330",
-      "totalShares": 0,
-      "coverUrl": "/gifts/abajur.jpg",
       "value": 70,
-      "pixLink": "",
+      "totalShares": 0,
       "qrCode": "",
-      "availableShares": 0,
-      "paymentMessage": "",
-      "title": "Abajur",
-      "link": "",
-      "order": 30,
+      "quantity": 1,
       "description": "",
-      "quantity": 1
+      "link": "",
+      "coverUrl": "/gifts/abajur.jpg",
+      "order": 30,
+      "paymentMessage": "",
+      "availableShares": 0,
+      "title": "Abajur",
+      "pixLink": ""
     },
     {
       "id": "gift-1796496095259",
