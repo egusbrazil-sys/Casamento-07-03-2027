@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:02:05.888Z",
-  "reason": "gift_save",
+  "updatedAt": "2026-12-07T22:02:20.784Z",
+  "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -530,21 +530,6 @@
       "totalShares": 0
     },
     {
-      "id": "f16",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "value": 104.05,
-      "quantity": 100,
-      "qrCode": "",
-      "pixLink": "",
-      "description": "",
-      "availableShares": 0,
-      "title": "Cota para João tirar foto",
-      "coverUrl": "/uploads/admin_media-1796680851668-e1248e3c-7634-46a9-ba27-dd17d39badbf.jpg",
-      "link": "",
-      "order": 30
-    },
-    {
       "id": "f8",
       "title": "1 mês de lanche para noivos",
       "description": "",
@@ -557,6 +542,21 @@
       "availableShares": 5,
       "quantity": 0,
       "pixLink": "",
+      "order": 30
+    },
+    {
+      "id": "f16",
+      "paymentMessage": "",
+      "totalShares": 0,
+      "value": 104.05,
+      "quantity": 100,
+      "qrCode": "",
+      "pixLink": "",
+      "description": "",
+      "availableShares": 0,
+      "title": "Cota para João tirar foto",
+      "coverUrl": "/uploads/admin_media-1796680851668-e1248e3c-7634-46a9-ba27-dd17d39badbf.jpg",
+      "link": "",
       "order": 31
     },
     {
