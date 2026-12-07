@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:11:27.153Z",
+  "updatedAt": "2026-12-07T22:11:49.716Z",
   "reason": "gift_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -726,10 +726,25 @@
     },
     {
       "id": "g11",
+      "quantity": 1,
+      "qrCode": "",
+      "availableShares": 0,
+      "paymentMessage": "",
       "title": "Panela de pressão ",
+      "pixLink": "",
       "description": "",
-      "value": 80,
+      "order": 43,
+      "totalShares": 0,
       "coverUrl": "https://http2.mlstatic.com/D_Q_NP_2X_650785-MLA117400925952_102026-AB.webp",
+      "link": "",
+      "value": 80
+    },
+    {
+      "id": "g14",
+      "title": "Armário aparador",
+      "description": "",
+      "value": 200,
+      "coverUrl": "https://http2.mlstatic.com/D_NQ_NP_764062-MLB97116316407_112025-O.webp",
       "link": "",
       "qrCode": "",
       "paymentMessage": "",
@@ -737,22 +752,7 @@
       "availableShares": 0,
       "quantity": 1,
       "pixLink": "",
-      "order": 43
-    },
-    {
-      "id": "g14",
-      "qrCode": "",
-      "order": 44,
-      "availableShares": 0,
-      "link": "",
-      "title": "Armário aparador",
-      "pixLink": "",
-      "coverUrl": "/gifts/armario-aparador.jpg",
-      "description": "",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "value": 200,
-      "quantity": 1
+      "order": 44
     },
     {
       "id": "g17",
