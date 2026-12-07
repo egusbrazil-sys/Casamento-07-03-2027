@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:08:37.179Z",
+  "updatedAt": "2026-12-07T22:09:28.751Z",
   "reason": "gift_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -606,18 +606,18 @@
     },
     {
       "id": "g2",
-      "title": "Pano de prato bordado",
-      "description": "",
-      "value": 25,
-      "coverUrl": "https://i.pinimg.com/originals/07/51/b7/0751b7ad57c175528c60326ce4886de6.jpg",
-      "link": "",
-      "qrCode": "",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "availableShares": 0,
       "quantity": 1,
+      "link": "",
+      "order": 35,
       "pixLink": "",
-      "order": 35
+      "availableShares": 0,
+      "description": "",
+      "title": "Pano de prato bordado",
+      "paymentMessage": "",
+      "value": 25,
+      "qrCode": "",
+      "coverUrl": "https://i.pinimg.com/originals/07/51/b7/0751b7ad57c175528c60326ce4886de6.jpg",
+      "totalShares": 0
     },
     {
       "id": "g27",
@@ -696,18 +696,18 @@
     },
     {
       "id": "f1",
-      "qrCode": "",
       "title": "Cota para ser o parente favorito",
-      "coverUrl": "/gifts/parente-favorito.jpg",
-      "order": 41,
-      "pixLink": "",
+      "description": "",
+      "value": 832.38,
+      "coverUrl": "/uploads/admin_media-1796681362451-d3b74184-c940-428c-95e6-a0bfd69e8060.jpg",
       "link": "",
+      "qrCode": "",
       "paymentMessage": "",
       "totalShares": 0,
-      "description": "",
-      "quantity": 1,
       "availableShares": 0,
-      "value": 832.38
+      "quantity": 1,
+      "pixLink": "",
+      "order": 41
     },
     {
       "id": "f14",
