@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:00:57.844Z",
-  "reason": "gift_save",
+  "updatedAt": "2026-12-07T20:01:13.364Z",
+  "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -365,21 +365,6 @@
       "coverUrl": "/gifts/mesa-centro.jpg"
     },
     {
-      "id": "gift-1796496313855",
-      "order": 19,
-      "paymentMessage": "",
-      "qrCode": "",
-      "totalShares": 0,
-      "link": "",
-      "availableShares": 0,
-      "pixLink": "",
-      "coverUrl": "/gifts/raque-tv.jpg",
-      "title": "Raque de televisão ",
-      "quantity": 1,
-      "value": 250,
-      "description": ""
-    },
-    {
       "id": "gift-1796496501016",
       "title": "Massagem relaxante depois de ver a conta do casamento ",
       "description": "",
@@ -392,7 +377,22 @@
       "availableShares": 0,
       "quantity": 10,
       "pixLink": "",
-      "order": 20
+      "order": 19
+    },
+    {
+      "id": "gift-1796496313855",
+      "order": 20,
+      "paymentMessage": "",
+      "qrCode": "",
+      "totalShares": 0,
+      "link": "",
+      "availableShares": 0,
+      "pixLink": "",
+      "coverUrl": "/gifts/raque-tv.jpg",
+      "title": "Raque de televisão ",
+      "quantity": 1,
+      "value": 250,
+      "description": ""
     },
     {
       "id": "gift-1796496563396",
