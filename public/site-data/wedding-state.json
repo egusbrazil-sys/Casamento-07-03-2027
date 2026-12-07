@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T21:57:50.174Z",
+  "updatedAt": "2026-12-07T21:57:52.850Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -410,6 +410,21 @@
       "link": ""
     },
     {
+      "id": "gift-1796497069631",
+      "totalShares": 0,
+      "title": "EU SOU RICA",
+      "qrCode": "",
+      "quantity": 100,
+      "order": 22,
+      "link": "",
+      "paymentMessage": "",
+      "coverUrl": "/gifts/eu-sou-rica.jpg",
+      "value": 1500,
+      "pixLink": "",
+      "description": "",
+      "availableShares": 0
+    },
+    {
       "id": "gift-1796496095259",
       "value": 300,
       "coverUrl": "/gifts/penteadeira.webp",
@@ -420,24 +435,9 @@
       "title": "Penteadeira ",
       "availableShares": 0,
       "description": "",
-      "order": 22,
+      "order": 23,
       "pixLink": "",
       "quantity": 1
-    },
-    {
-      "id": "gift-1796497069631",
-      "totalShares": 0,
-      "title": "EU SOU RICA",
-      "qrCode": "",
-      "quantity": 100,
-      "order": 23,
-      "link": "",
-      "paymentMessage": "",
-      "coverUrl": "/gifts/eu-sou-rica.jpg",
-      "value": 1500,
-      "pixLink": "",
-      "description": "",
-      "availableShares": 0
     },
     {
       "id": "gift-1796496138574",
