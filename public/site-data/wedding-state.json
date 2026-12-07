@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:13:10.092Z",
+  "updatedAt": "2026-12-07T22:13:17.709Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -426,32 +426,32 @@
     },
     {
       "id": "gift-1796495903021",
-      "quantity": 1,
-      "qrCode": "",
-      "description": "",
-      "order": 23,
-      "title": "Travesseiro ",
-      "paymentMessage": "",
       "totalShares": 0,
-      "coverUrl": "/gifts/travesseiro.jpg",
-      "availableShares": 0,
+      "title": "Travesseiro ",
+      "qrCode": "",
+      "paymentMessage": "",
+      "order": 23,
+      "quantity": 1,
       "link": "",
+      "availableShares": 0,
       "value": 50,
-      "pixLink": ""
+      "pixLink": "",
+      "description": "",
+      "coverUrl": "/gifts/travesseiro.jpg"
     },
     {
       "id": "f14",
+      "paymentMessage": "",
+      "quantity": 1,
+      "qrCode": "",
+      "availableShares": 0,
       "description": "",
       "title": "Primeira ida ao supermercado juntos",
+      "pixLink": "",
       "order": 24,
       "coverUrl": "/uploads/admin_media-1796681398753-9bb446bf-0708-4f01-a1ab-bc219ecd7665.jpg",
       "link": "",
-      "availableShares": 0,
-      "quantity": 1,
-      "pixLink": "",
-      "qrCode": "",
       "value": 624.28,
-      "paymentMessage": "",
       "totalShares": 0
     },
     {
@@ -680,21 +680,6 @@
       "description": ""
     },
     {
-      "id": "g8",
-      "coverUrl": "/IMG_0490.webp",
-      "qrCode": "",
-      "totalShares": 0,
-      "title": "Kit de taças ",
-      "paymentMessage": "",
-      "pixLink": "",
-      "order": 40,
-      "availableShares": 0,
-      "description": "",
-      "quantity": 1,
-      "link": "",
-      "value": 120
-    },
-    {
       "id": "f1",
       "paymentMessage": "",
       "totalShares": 0,
@@ -706,8 +691,23 @@
       "title": "Cota para ser o parente favorito",
       "link": "",
       "coverUrl": "/uploads/admin_media-1796681362451-d3b74184-c940-428c-95e6-a0bfd69e8060.jpg",
-      "order": 41,
+      "order": 40,
       "qrCode": ""
+    },
+    {
+      "id": "g8",
+      "coverUrl": "/IMG_0490.webp",
+      "qrCode": "",
+      "totalShares": 0,
+      "title": "Kit de taças ",
+      "paymentMessage": "",
+      "pixLink": "",
+      "order": 41,
+      "availableShares": 0,
+      "description": "",
+      "quantity": 1,
+      "link": "",
+      "value": 120
     },
     {
       "id": "rec-penteadeira",
