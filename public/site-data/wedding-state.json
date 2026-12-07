@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:03:21.434Z",
+  "updatedAt": "2026-12-07T22:03:26.528Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -425,10 +425,25 @@
       "coverUrl": "/gifts/travesseiro.jpg"
     },
     {
+      "id": "f16",
+      "coverUrl": "/uploads/admin_media-1796680851668-e1248e3c-7634-46a9-ba27-dd17d39badbf.jpg",
+      "qrCode": "",
+      "availableShares": 0,
+      "description": "",
+      "order": 23,
+      "pixLink": "",
+      "title": "Cota para João tirar foto",
+      "paymentMessage": "",
+      "link": "",
+      "quantity": 100,
+      "value": 104.05,
+      "totalShares": 0
+    },
+    {
       "id": "gift-1796495944726",
       "qrCode": "",
       "paymentMessage": "",
-      "order": 23,
+      "order": 24,
       "availableShares": 0,
       "totalShares": 0,
       "title": "Edredom",
@@ -438,21 +453,6 @@
       "quantity": 1,
       "value": 140,
       "pixLink": ""
-    },
-    {
-      "id": "f16",
-      "title": "Cota para João tirar foto",
-      "paymentMessage": "",
-      "pixLink": "",
-      "order": 24,
-      "availableShares": 0,
-      "quantity": 100,
-      "description": "",
-      "link": "",
-      "totalShares": 0,
-      "qrCode": "",
-      "value": 104.05,
-      "coverUrl": "/uploads/admin_media-1796680851668-e1248e3c-7634-46a9-ba27-dd17d39badbf.jpg"
     },
     {
       "id": "gift-1796495981330",
@@ -471,18 +471,18 @@
     },
     {
       "id": "gift-1796496050811",
-      "title": "Mesa de cabeceira ",
+      "value": 150,
       "totalShares": 0,
+      "quantity": 1,
+      "link": "",
+      "pixLink": "",
+      "order": 26,
+      "coverUrl": "/gifts/mesa-cabeceira.jpg",
+      "title": "Mesa de cabeceira ",
+      "description": "",
       "qrCode": "",
       "paymentMessage": "",
-      "quantity": 1,
-      "order": 26,
-      "pixLink": "",
-      "link": "",
-      "coverUrl": "/gifts/mesa-cabeceira.jpg",
-      "value": 150,
-      "availableShares": 0,
-      "description": ""
+      "availableShares": 0
     },
     {
       "id": "gift-1796496095259",
