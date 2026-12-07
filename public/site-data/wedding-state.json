@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:03:09.216Z",
+  "updatedAt": "2026-12-07T22:03:11.177Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -530,21 +530,6 @@
       "description": ""
     },
     {
-      "id": "gift-1796496313855",
-      "quantity": 1,
-      "description": "",
-      "pixLink": "",
-      "value": 250,
-      "availableShares": 0,
-      "link": "",
-      "coverUrl": "/gifts/raque-tv.jpg",
-      "totalShares": 0,
-      "order": 30,
-      "title": "Raque de televisão ",
-      "qrCode": "",
-      "paymentMessage": ""
-    },
-    {
       "id": "f16",
       "value": 104.05,
       "totalShares": 0,
@@ -554,10 +539,25 @@
       "title": "Cota para João tirar foto",
       "pixLink": "",
       "availableShares": 0,
-      "order": 31,
+      "order": 30,
       "coverUrl": "/uploads/admin_media-1796680851668-e1248e3c-7634-46a9-ba27-dd17d39badbf.jpg",
       "qrCode": "",
       "description": ""
+    },
+    {
+      "id": "gift-1796496313855",
+      "quantity": 1,
+      "description": "",
+      "pixLink": "",
+      "value": 250,
+      "availableShares": 0,
+      "link": "",
+      "coverUrl": "/gifts/raque-tv.jpg",
+      "totalShares": 0,
+      "order": 31,
+      "title": "Raque de televisão ",
+      "qrCode": "",
+      "paymentMessage": ""
     },
     {
       "id": "g10",
