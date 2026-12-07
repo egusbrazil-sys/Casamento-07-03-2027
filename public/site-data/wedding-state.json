@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:01:13.364Z",
+  "updatedAt": "2026-12-07T20:01:16.024Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -350,9 +350,24 @@
       "title": "Tapete"
     },
     {
+      "id": "gift-1796496501016",
+      "title": "Massagem relaxante depois de ver a conta do casamento ",
+      "value": 120,
+      "description": "",
+      "availableShares": 0,
+      "qrCode": "",
+      "coverUrl": "/gifts/massagem.jpg",
+      "link": "",
+      "paymentMessage": "",
+      "totalShares": 0,
+      "quantity": 10,
+      "order": 18,
+      "pixLink": ""
+    },
+    {
       "id": "gift-1796496243954",
       "totalShares": 0,
-      "order": 18,
+      "order": 19,
       "link": "",
       "paymentMessage": "",
       "pixLink": "",
@@ -363,21 +378,6 @@
       "value": 100,
       "title": "Mesa de centro",
       "coverUrl": "/gifts/mesa-centro.jpg"
-    },
-    {
-      "id": "gift-1796496501016",
-      "title": "Massagem relaxante depois de ver a conta do casamento ",
-      "description": "",
-      "value": 120,
-      "coverUrl": "/gifts/massagem.jpg",
-      "link": "",
-      "qrCode": "",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "availableShares": 0,
-      "quantity": 10,
-      "pixLink": "",
-      "order": 19
     },
     {
       "id": "gift-1796496313855",
