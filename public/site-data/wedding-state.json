@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:13:23.196Z",
+  "updatedAt": "2026-12-07T22:13:24.983Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -545,6 +545,21 @@
       "coverUrl": "/gifts/poltrona.jpg"
     },
     {
+      "id": "f1",
+      "quantity": 1,
+      "order": 31,
+      "availableShares": 0,
+      "title": "Cota para ser o parente favorito",
+      "description": "",
+      "link": "",
+      "pixLink": "",
+      "totalShares": 0,
+      "qrCode": "",
+      "value": 832.38,
+      "paymentMessage": "",
+      "coverUrl": "/uploads/admin_media-1796681362451-d3b74184-c940-428c-95e6-a0bfd69e8060.jpg"
+    },
+    {
       "id": "gift-1796496180954",
       "value": 140,
       "link": "",
@@ -552,27 +567,12 @@
       "paymentMessage": "",
       "description": "",
       "quantity": 1,
-      "order": 31,
+      "order": 32,
       "title": "Tapete",
       "pixLink": "",
       "qrCode": "",
       "totalShares": 0,
       "coverUrl": "/gifts/tapete.jpg"
-    },
-    {
-      "id": "f1",
-      "qrCode": "",
-      "order": 32,
-      "coverUrl": "/uploads/admin_media-1796681362451-d3b74184-c940-428c-95e6-a0bfd69e8060.jpg",
-      "link": "",
-      "title": "Cota para ser o parente favorito",
-      "pixLink": "",
-      "description": "",
-      "value": 832.38,
-      "totalShares": 0,
-      "quantity": 1,
-      "paymentMessage": "",
-      "availableShares": 0
     },
     {
       "id": "gift-1796496243954",
