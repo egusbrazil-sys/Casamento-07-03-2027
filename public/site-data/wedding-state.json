@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:03:56.880Z",
+  "updatedAt": "2026-12-07T20:03:59.095Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -365,24 +365,9 @@
       "coverUrl": "/gifts/tapete.jpg"
     },
     {
-      "id": "gift-1796496243954",
-      "link": "",
-      "value": 100,
-      "totalShares": 0,
-      "title": "Mesa de centro",
-      "qrCode": "",
-      "description": "",
-      "order": 19,
-      "coverUrl": "/gifts/mesa-centro.jpg",
-      "paymentMessage": "",
-      "pixLink": "",
-      "availableShares": 0,
-      "quantity": 1
-    },
-    {
       "id": "gift-1796496563396",
       "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg",
-      "order": 20,
+      "order": 19,
       "quantity": 5,
       "link": "",
       "paymentMessage": "",
@@ -393,6 +378,21 @@
       "description": "",
       "value": 100,
       "title": "Curso de não deixar toalha na cama pro noivo"
+    },
+    {
+      "id": "gift-1796496243954",
+      "link": "",
+      "value": 100,
+      "totalShares": 0,
+      "title": "Mesa de centro",
+      "qrCode": "",
+      "description": "",
+      "order": 20,
+      "coverUrl": "/gifts/mesa-centro.jpg",
+      "paymentMessage": "",
+      "pixLink": "",
+      "availableShares": 0,
+      "quantity": 1
     },
     {
       "id": "gift-1796496313855",
