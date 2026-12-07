@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:01:33.571Z",
+  "updatedAt": "2026-12-07T20:01:40.858Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -215,10 +215,25 @@
       "qrCode": ""
     },
     {
+      "id": "gift-1796496501016",
+      "title": "Massagem relaxante depois de ver a conta do casamento ",
+      "link": "",
+      "value": 120,
+      "description": "",
+      "paymentMessage": "",
+      "quantity": 10,
+      "totalShares": 0,
+      "pixLink": "",
+      "coverUrl": "/gifts/massagem.jpg",
+      "order": 9,
+      "availableShares": 0,
+      "qrCode": ""
+    },
+    {
       "id": "gift-1796495815443",
       "availableShares": 0,
       "quantity": 1,
-      "order": 9,
+      "order": 10,
       "paymentMessage": "",
       "description": "",
       "coverUrl": "/gifts/lixeiro.jpg",
@@ -228,21 +243,6 @@
       "value": 35,
       "totalShares": 0,
       "link": ""
-    },
-    {
-      "id": "gift-1796496501016",
-      "quantity": 10,
-      "order": 10,
-      "coverUrl": "/gifts/massagem.jpg",
-      "description": "",
-      "paymentMessage": "",
-      "link": "",
-      "pixLink": "",
-      "totalShares": 0,
-      "qrCode": "",
-      "availableShares": 0,
-      "title": "Massagem relaxante depois de ver a conta do casamento ",
-      "value": 120
     },
     {
       "id": "gift-1796495856673",
@@ -261,18 +261,18 @@
     },
     {
       "id": "gift-1796495903021",
-      "pixLink": "",
-      "order": 12,
-      "totalShares": 0,
-      "quantity": 1,
-      "title": "Travesseiro ",
-      "qrCode": "",
-      "coverUrl": "/gifts/travesseiro.jpg",
-      "description": "",
-      "value": 50,
       "paymentMessage": "",
+      "totalShares": 0,
       "link": "",
-      "availableShares": 0
+      "value": 50,
+      "title": "Travesseiro ",
+      "availableShares": 0,
+      "quantity": 1,
+      "order": 12,
+      "coverUrl": "/gifts/travesseiro.jpg",
+      "pixLink": "",
+      "description": "",
+      "qrCode": ""
     },
     {
       "id": "gift-1796495944726",
