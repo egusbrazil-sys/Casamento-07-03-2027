@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:35:44.368Z",
+  "updatedAt": "2026-12-07T22:39:05.807Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -515,24 +515,9 @@
       "quantity": 1
     },
     {
-      "id": "f-abraco",
-      "availableShares": 0,
-      "title": "Abraço apertado e bênçãos para a vida a dois",
-      "qrCode": "",
-      "coverUrl": "/IMG_0529.jpeg",
-      "order": 29,
-      "pixLink": "",
-      "totalShares": 0,
-      "link": "",
-      "paymentMessage": "",
-      "quantity": 1,
-      "value": 90,
-      "description": ""
-    },
-    {
       "id": "f1",
       "qrCode": "",
-      "order": 30,
+      "order": 29,
       "link": "",
       "coverUrl": "/uploads/admin_media-1796681362451-d3b74184-c940-428c-95e6-a0bfd69e8060.jpg",
       "title": "Cota para ser o parente favorito",
@@ -553,11 +538,26 @@
       "description": "",
       "link": "",
       "coverUrl": "/gifts/abajur.jpg",
-      "order": 31,
+      "order": 30,
       "paymentMessage": "",
       "availableShares": 0,
       "title": "Abajur",
       "pixLink": ""
+    },
+    {
+      "id": "f-abraco",
+      "availableShares": 0,
+      "title": "Abraço apertado e bênçãos para a vida a dois",
+      "qrCode": "",
+      "coverUrl": "/IMG_0529.jpeg",
+      "order": 31,
+      "pixLink": "",
+      "totalShares": 0,
+      "link": "",
+      "paymentMessage": "",
+      "quantity": 1,
+      "value": 90,
+      "description": ""
     },
     {
       "id": "gift-1796496095259",
