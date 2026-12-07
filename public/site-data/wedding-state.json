@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:12:19.367Z",
+  "updatedAt": "2026-12-07T22:12:22.181Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -590,10 +590,25 @@
       "order": 33
     },
     {
+      "id": "f14",
+      "qrCode": "",
+      "order": 34,
+      "quantity": 1,
+      "paymentMessage": "",
+      "link": "",
+      "title": "Primeira ida ao supermercado juntos",
+      "description": "",
+      "value": 624.28,
+      "coverUrl": "/uploads/admin_media-1796681398753-9bb446bf-0708-4f01-a1ab-bc219ecd7665.jpg",
+      "availableShares": 0,
+      "pixLink": "",
+      "totalShares": 0
+    },
+    {
       "id": "g13",
       "title": "Pano de mesa ",
       "pixLink": "",
-      "order": 34,
+      "order": 35,
       "paymentMessage": "",
       "link": "",
       "totalShares": 0,
@@ -603,21 +618,6 @@
       "availableShares": 0,
       "value": 100,
       "coverUrl": "/IMG_0493.jpeg"
-    },
-    {
-      "id": "f14",
-      "value": 624.28,
-      "quantity": 1,
-      "link": "",
-      "qrCode": "",
-      "availableShares": 0,
-      "description": "",
-      "title": "Primeira ida ao supermercado juntos",
-      "paymentMessage": "",
-      "order": 35,
-      "totalShares": 0,
-      "coverUrl": "/uploads/admin_media-1796681398753-9bb446bf-0708-4f01-a1ab-bc219ecd7665.jpg",
-      "pixLink": ""
     },
     {
       "id": "g2",
@@ -636,18 +636,18 @@
     },
     {
       "id": "g27",
-      "coverUrl": "/gifts/microondas.jpg",
-      "description": "",
-      "pixLink": "",
-      "availableShares": 0,
-      "paymentMessage": "",
-      "value": 650,
-      "quantity": 1,
-      "totalShares": 0,
       "title": "Micro-ondas",
-      "link": "",
+      "paymentMessage": "",
+      "qrCode": "",
       "order": 37,
-      "qrCode": ""
+      "coverUrl": "/gifts/microondas.jpg",
+      "pixLink": "",
+      "description": "",
+      "link": "",
+      "totalShares": 0,
+      "quantity": 1,
+      "value": 650,
+      "availableShares": 0
     },
     {
       "id": "g3",
