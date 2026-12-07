@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:01:52.489Z",
+  "updatedAt": "2026-12-07T20:01:55.415Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -110,6 +110,21 @@
       "title": "Robô aspirador (liberar Laianny e João)"
     },
     {
+      "id": "gift-1796496501016",
+      "link": "",
+      "availableShares": 0,
+      "value": 120,
+      "title": "Massagem relaxante depois de ver a conta do casamento ",
+      "qrCode": "",
+      "pixLink": "",
+      "totalShares": 0,
+      "coverUrl": "/gifts/massagem.jpg",
+      "order": 2,
+      "quantity": 10,
+      "description": "",
+      "paymentMessage": ""
+    },
+    {
       "id": "gift-1796495444411",
       "value": 500,
       "title": "Painel de TV ",
@@ -121,23 +136,8 @@
       "link": "",
       "coverUrl": "/gifts/painel-tv.jpg",
       "qrCode": "",
-      "order": 2,
+      "order": 3,
       "paymentMessage": ""
-    },
-    {
-      "id": "gift-1796496501016",
-      "description": "",
-      "value": 120,
-      "title": "Massagem relaxante depois de ver a conta do casamento ",
-      "pixLink": "",
-      "paymentMessage": "",
-      "quantity": 10,
-      "coverUrl": "/gifts/massagem.jpg",
-      "link": "",
-      "totalShares": 0,
-      "qrCode": "",
-      "availableShares": 0,
-      "order": 3
     },
     {
       "id": "gift-1796495494966",
@@ -156,18 +156,18 @@
     },
     {
       "id": "gift-1796495532528",
-      "pixLink": "",
-      "order": 5,
       "totalShares": 0,
-      "quantity": 1,
-      "title": "Triturador",
+      "order": 5,
       "qrCode": "",
-      "description": "",
-      "coverUrl": "/uploads/admin_media-1796667841803-75525684-cc2b-4f7f-af5a-3b8f4b797631.webp",
-      "value": 89,
-      "paymentMessage": "",
       "link": "",
-      "availableShares": 0
+      "pixLink": "",
+      "title": "Triturador",
+      "coverUrl": "/uploads/admin_media-1796667841803-75525684-cc2b-4f7f-af5a-3b8f4b797631.webp",
+      "paymentMessage": "",
+      "value": 89,
+      "quantity": 1,
+      "availableShares": 0,
+      "description": ""
     },
     {
       "id": "gift-1796495592203",
