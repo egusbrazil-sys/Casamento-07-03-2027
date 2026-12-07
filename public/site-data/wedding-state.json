@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:12:42.885Z",
+  "updatedAt": "2026-12-07T22:12:45.673Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -470,10 +470,25 @@
       "coverUrl": "/gifts/abajur.jpg"
     },
     {
+      "id": "f14",
+      "quantity": 1,
+      "qrCode": "",
+      "totalShares": 0,
+      "order": 26,
+      "pixLink": "",
+      "title": "Primeira ida ao supermercado juntos",
+      "coverUrl": "/uploads/admin_media-1796681398753-9bb446bf-0708-4f01-a1ab-bc219ecd7665.jpg",
+      "link": "",
+      "paymentMessage": "",
+      "availableShares": 0,
+      "value": 624.28,
+      "description": ""
+    },
+    {
       "id": "gift-1796496050811",
       "quantity": 1,
       "qrCode": "",
-      "order": 26,
+      "order": 27,
       "paymentMessage": "",
       "pixLink": "",
       "description": "",
@@ -483,21 +498,6 @@
       "link": "",
       "coverUrl": "/gifts/mesa-cabeceira.jpg",
       "value": 150
-    },
-    {
-      "id": "f14",
-      "totalShares": 0,
-      "paymentMessage": "",
-      "coverUrl": "/uploads/admin_media-1796681398753-9bb446bf-0708-4f01-a1ab-bc219ecd7665.jpg",
-      "qrCode": "",
-      "availableShares": 0,
-      "title": "Primeira ida ao supermercado juntos",
-      "pixLink": "",
-      "order": 27,
-      "quantity": 1,
-      "description": "",
-      "link": "",
-      "value": 624.28
     },
     {
       "id": "gift-1796496095259",
@@ -516,18 +516,18 @@
     },
     {
       "id": "gift-1796495494966",
+      "value": 170,
+      "link": "",
+      "paymentMessage": "",
+      "coverUrl": "/gifts/aspirador-po.jpg",
+      "description": "",
+      "order": 29,
+      "totalShares": 0,
       "quantity": 1,
       "title": "Aspirador de pó",
-      "order": 29,
-      "description": "",
-      "availableShares": 0,
       "pixLink": "",
-      "totalShares": 0,
-      "coverUrl": "/gifts/aspirador-po.jpg",
-      "qrCode": "",
-      "paymentMessage": "",
-      "link": "",
-      "value": 170
+      "availableShares": 0,
+      "qrCode": ""
     },
     {
       "id": "gift-1796496138574",
