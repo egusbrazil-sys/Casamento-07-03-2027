@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:04:01.153Z",
+  "updatedAt": "2026-12-07T20:04:03.280Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -335,6 +335,21 @@
       "link": ""
     },
     {
+      "id": "gift-1796496563396",
+      "totalShares": 0,
+      "link": "",
+      "pixLink": "",
+      "value": 100,
+      "quantity": 5,
+      "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg",
+      "title": "Curso de não deixar toalha na cama pro noivo",
+      "paymentMessage": "",
+      "order": 17,
+      "description": "",
+      "availableShares": 0,
+      "qrCode": ""
+    },
+    {
       "id": "gift-1796496138574",
       "value": 280,
       "paymentMessage": "",
@@ -344,25 +359,10 @@
       "link": "",
       "totalShares": 0,
       "qrCode": "",
-      "order": 17,
+      "order": 18,
       "availableShares": 0,
       "quantity": 1,
       "coverUrl": "/gifts/poltrona.jpg"
-    },
-    {
-      "id": "gift-1796496563396",
-      "qrCode": "",
-      "totalShares": 0,
-      "availableShares": 0,
-      "pixLink": "",
-      "order": 18,
-      "title": "Curso de não deixar toalha na cama pro noivo",
-      "paymentMessage": "",
-      "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg",
-      "value": 100,
-      "quantity": 5,
-      "link": "",
-      "description": ""
     },
     {
       "id": "gift-1796496180954",
@@ -382,17 +382,17 @@
     {
       "id": "gift-1796496243954",
       "link": "",
+      "coverUrl": "/gifts/mesa-centro.jpg",
+      "availableShares": 0,
       "value": 100,
-      "totalShares": 0,
       "title": "Mesa de centro",
       "qrCode": "",
-      "description": "",
-      "order": 20,
-      "coverUrl": "/gifts/mesa-centro.jpg",
+      "totalShares": 0,
+      "quantity": 1,
       "paymentMessage": "",
-      "pixLink": "",
-      "availableShares": 0,
-      "quantity": 1
+      "order": 20,
+      "description": "",
+      "pixLink": ""
     },
     {
       "id": "gift-1796496313855",
