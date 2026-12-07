@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:01:16.024Z",
+  "updatedAt": "2026-12-07T20:01:18.316Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -335,8 +335,23 @@
       "order": 16
     },
     {
-      "id": "gift-1796496180954",
+      "id": "gift-1796496501016",
+      "paymentMessage": "",
+      "link": "",
+      "description": "",
+      "value": 120,
+      "quantity": 10,
+      "title": "Massagem relaxante depois de ver a conta do casamento ",
+      "coverUrl": "/gifts/massagem.jpg",
+      "qrCode": "",
+      "totalShares": 0,
       "order": 17,
+      "availableShares": 0,
+      "pixLink": ""
+    },
+    {
+      "id": "gift-1796496180954",
+      "order": 18,
       "link": "",
       "qrCode": "",
       "description": "",
@@ -348,21 +363,6 @@
       "availableShares": 0,
       "totalShares": 0,
       "title": "Tapete"
-    },
-    {
-      "id": "gift-1796496501016",
-      "title": "Massagem relaxante depois de ver a conta do casamento ",
-      "value": 120,
-      "description": "",
-      "availableShares": 0,
-      "qrCode": "",
-      "coverUrl": "/gifts/massagem.jpg",
-      "link": "",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "quantity": 10,
-      "order": 18,
-      "pixLink": ""
     },
     {
       "id": "gift-1796496243954",
@@ -382,17 +382,17 @@
     {
       "id": "gift-1796496313855",
       "order": 20,
+      "description": "",
       "paymentMessage": "",
       "qrCode": "",
-      "totalShares": 0,
-      "link": "",
-      "availableShares": 0,
-      "pixLink": "",
-      "coverUrl": "/gifts/raque-tv.jpg",
-      "title": "Raque de televisão ",
-      "quantity": 1,
       "value": 250,
-      "description": ""
+      "pixLink": "",
+      "title": "Raque de televisão ",
+      "link": "",
+      "totalShares": 0,
+      "quantity": 1,
+      "coverUrl": "/gifts/raque-tv.jpg",
+      "availableShares": 0
     },
     {
       "id": "gift-1796496563396",
