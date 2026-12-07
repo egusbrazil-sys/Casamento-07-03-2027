@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T23:11:22.382Z",
-  "reason": "settings_update",
+  "updatedAt": "2026-12-07T23:12:33.744Z",
+  "reason": "manual_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -19,7 +19,7 @@
     "heroImage": "",
     "heroTitle": "Laianny & João",
     "heroSubtitle": "07 de Março de 2027",
-    "heroDesktopFocusY": 100,
+    "heroDesktopFocusY": 49,
     "countdownTitle": "Contagem Regressiva",
     "countdownSubtitle": "Contando os dias",
     "countdownPhrase": "“Cada batida do relógio é um passo a mais para o momento em que nossos caminhos se tornarão um só.”",
@@ -41,16 +41,16 @@
         "name": "Branco"
       },
       {
-        "color": "#F3F4F6",
-        "name": "Off White"
+        "name": "Off White",
+        "color": "#F3F4F6"
       },
       {
         "name": "Bege",
         "color": "#E5DBC7"
       },
       {
-        "name": "Rosa Apagado",
-        "color": "#E8D0D4"
+        "color": "#E8D0D4",
+        "name": "Rosa Apagado"
       }
     ],
     "eventLocationTitle": "Local e Informações",
@@ -64,7 +64,7 @@
     "openLetterSectionSubtitle": "Um pequeno gesto de gratidão por estar aqui.",
     "albumTitle": "Álbum do Casal",
     "albumSubtitle": "Nossos momentos favoritos em fotos e vídeos.",
-    "invitationImageUrl": "",
+    "invitationImageUrl": "/uploads/admin_media-1796685078094-e1d5cef9-3f84-458f-bb60-461c0fcc17a4.webp",
     "invitationPhotoUrl": "",
     "invitationHeadline": "",
     "invitationDay": "07",
