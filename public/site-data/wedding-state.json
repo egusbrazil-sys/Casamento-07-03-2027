@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:04:05.310Z",
+  "updatedAt": "2026-12-07T20:04:07.273Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -305,10 +305,25 @@
       "paymentMessage": ""
     },
     {
+      "id": "gift-1796496563396",
+      "title": "Curso de não deixar toalha na cama pro noivo",
+      "value": 100,
+      "quantity": 5,
+      "qrCode": "",
+      "description": "",
+      "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg",
+      "totalShares": 0,
+      "paymentMessage": "",
+      "link": "",
+      "availableShares": 0,
+      "order": 15,
+      "pixLink": ""
+    },
+    {
       "id": "gift-1796496050811",
       "pixLink": "",
       "description": "",
-      "order": 15,
+      "order": 16,
       "quantity": 1,
       "coverUrl": "/gifts/mesa-cabeceira.jpg",
       "link": "",
@@ -318,21 +333,6 @@
       "value": 150,
       "totalShares": 0,
       "paymentMessage": ""
-    },
-    {
-      "id": "gift-1796496563396",
-      "description": "",
-      "availableShares": 0,
-      "order": 16,
-      "value": 100,
-      "quantity": 5,
-      "qrCode": "",
-      "link": "",
-      "paymentMessage": "",
-      "pixLink": "",
-      "title": "Curso de não deixar toalha na cama pro noivo",
-      "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg",
-      "totalShares": 0
     },
     {
       "id": "gift-1796496095259",
@@ -351,17 +351,17 @@
     },
     {
       "id": "gift-1796496138574",
-      "value": 280,
+      "pixLink": "",
+      "totalShares": 0,
+      "availableShares": 0,
+      "order": 18,
       "paymentMessage": "",
       "title": "Poltrona",
-      "pixLink": "",
-      "description": "",
-      "link": "",
-      "totalShares": 0,
       "qrCode": "",
-      "order": 18,
-      "availableShares": 0,
+      "value": 280,
       "quantity": 1,
+      "link": "",
+      "description": "",
       "coverUrl": "/gifts/poltrona.jpg"
     },
     {
