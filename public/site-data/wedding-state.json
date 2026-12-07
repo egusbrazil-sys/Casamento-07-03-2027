@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:01:22.638Z",
+  "updatedAt": "2026-12-07T20:01:25.374Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -290,6 +290,21 @@
       "qrCode": ""
     },
     {
+      "id": "gift-1796496501016",
+      "value": 120,
+      "title": "Massagem relaxante depois de ver a conta do casamento ",
+      "totalShares": 0,
+      "qrCode": "",
+      "pixLink": "",
+      "description": "",
+      "link": "",
+      "availableShares": 0,
+      "coverUrl": "/gifts/massagem.jpg",
+      "order": 14,
+      "paymentMessage": "",
+      "quantity": 10
+    },
+    {
       "id": "gift-1796496050811",
       "paymentMessage": "",
       "coverUrl": "/gifts/mesa-cabeceira.jpg",
@@ -300,24 +315,9 @@
       "value": 150,
       "qrCode": "",
       "description": "",
-      "order": 14,
+      "order": 15,
       "totalShares": 0,
       "pixLink": ""
-    },
-    {
-      "id": "gift-1796496501016",
-      "totalShares": 0,
-      "paymentMessage": "",
-      "order": 15,
-      "title": "Massagem relaxante depois de ver a conta do casamento ",
-      "quantity": 10,
-      "description": "",
-      "pixLink": "",
-      "qrCode": "",
-      "availableShares": 0,
-      "value": 120,
-      "coverUrl": "/gifts/massagem.jpg",
-      "link": ""
     },
     {
       "id": "gift-1796496095259",
@@ -336,18 +336,18 @@
     },
     {
       "id": "gift-1796496138574",
-      "title": "Poltrona",
       "value": 280,
-      "availableShares": 0,
-      "description": "",
-      "coverUrl": "/gifts/poltrona.jpg",
-      "quantity": 1,
-      "totalShares": 0,
-      "pixLink": "",
       "paymentMessage": "",
-      "qrCode": "",
+      "title": "Poltrona",
+      "pixLink": "",
+      "description": "",
       "link": "",
-      "order": 17
+      "totalShares": 0,
+      "qrCode": "",
+      "order": 17,
+      "availableShares": 0,
+      "quantity": 1,
+      "coverUrl": "/gifts/poltrona.jpg"
     },
     {
       "id": "gift-1796496180954",
