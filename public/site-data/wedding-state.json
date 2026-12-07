@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:18:27.913Z",
+  "updatedAt": "2026-12-07T22:18:31.237Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -335,6 +335,21 @@
       "coverUrl": "/IMG_0521.jpeg"
     },
     {
+      "id": "gift-1796495944726",
+      "description": "",
+      "title": "Edredom",
+      "qrCode": "",
+      "availableShares": 0,
+      "order": 17,
+      "quantity": 1,
+      "link": "",
+      "value": 140,
+      "pixLink": "",
+      "totalShares": 0,
+      "coverUrl": "/IMG_0510.jpeg",
+      "paymentMessage": ""
+    },
+    {
       "id": "gift-1796496974604",
       "coverUrl": "/gifts/filhos.jpg",
       "availableShares": 0,
@@ -345,24 +360,9 @@
       "link": "",
       "totalShares": 0,
       "quantity": 10,
-      "order": 17,
+      "order": 18,
       "title": "Cota para perguntar quando vem os filhos",
       "pixLink": ""
-    },
-    {
-      "id": "gift-1796495944726",
-      "description": "",
-      "title": "Edredom",
-      "qrCode": "",
-      "availableShares": 0,
-      "order": 18,
-      "quantity": 1,
-      "link": "",
-      "value": 140,
-      "pixLink": "",
-      "totalShares": 0,
-      "coverUrl": "/IMG_0510.jpeg",
-      "paymentMessage": ""
     },
     {
       "id": "gift-1796497069631",
