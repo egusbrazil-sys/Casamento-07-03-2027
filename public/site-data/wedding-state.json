@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:03:43.424Z",
+  "updatedAt": "2026-12-07T22:03:49.512Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -351,33 +351,33 @@
     },
     {
       "id": "f16",
-      "value": 104.05,
-      "coverUrl": "/uploads/admin_media-1796680851668-e1248e3c-7634-46a9-ba27-dd17d39badbf.jpg",
-      "pixLink": "",
-      "link": "",
-      "totalShares": 0,
-      "title": "Cota para João tirar foto",
-      "quantity": 100,
-      "description": "",
+      "qrCode": "",
       "order": 18,
-      "availableShares": 0,
+      "link": "",
+      "title": "Cota para João tirar foto",
       "paymentMessage": "",
-      "qrCode": ""
+      "availableShares": 0,
+      "totalShares": 0,
+      "quantity": 100,
+      "value": 104.05,
+      "description": "",
+      "pixLink": "",
+      "coverUrl": "/uploads/admin_media-1796680851668-e1248e3c-7634-46a9-ba27-dd17d39badbf.jpg"
     },
     {
       "id": "f8",
-      "description": "",
-      "value": 416.19,
       "availableShares": 5,
-      "quantity": 0,
-      "qrCode": "",
-      "totalShares": 5,
-      "paymentMessage": "",
       "title": "1 mês de lanche para noivos",
-      "link": "",
-      "coverUrl": "https://img.freepik.com/fotos-premium/momento-candid-de-um-casal-compartilhando-um-banana-split_1022901-94001.jpg",
       "order": 19,
-      "pixLink": ""
+      "totalShares": 5,
+      "coverUrl": "https://img.freepik.com/fotos-premium/momento-candid-de-um-casal-compartilhando-um-banana-split_1022901-94001.jpg",
+      "paymentMessage": "",
+      "pixLink": "",
+      "description": "",
+      "qrCode": "",
+      "quantity": 0,
+      "link": "",
+      "value": 416.19
     },
     {
       "id": "gift-1796495815443",
@@ -395,6 +395,21 @@
       "description": ""
     },
     {
+      "id": "gift-1796495856673",
+      "coverUrl": "/gifts/utensilios-banheiro.jpg",
+      "qrCode": "",
+      "paymentMessage": "",
+      "description": "",
+      "title": "Utensílios para banheiro ",
+      "pixLink": "",
+      "order": 21,
+      "quantity": 1,
+      "availableShares": 0,
+      "link": "",
+      "value": 100,
+      "totalShares": 0
+    },
+    {
       "id": "gift-1796480154471",
       "value": 120,
       "totalShares": 0,
@@ -405,24 +420,9 @@
       "pixLink": "",
       "title": "Cota para Não Deixar João Cozinhar Sozinho",
       "coverUrl": "/gifts/cozinhar-sozinho.jpg",
-      "order": 21,
+      "order": 22,
       "paymentMessage": "Nossa cozinha agradece profundamente o investimento!",
       "description": ""
-    },
-    {
-      "id": "gift-1796495856673",
-      "coverUrl": "/gifts/utensilios-banheiro.jpg",
-      "qrCode": "",
-      "paymentMessage": "",
-      "description": "",
-      "title": "Utensílios para banheiro ",
-      "pixLink": "",
-      "order": 22,
-      "quantity": 1,
-      "availableShares": 0,
-      "link": "",
-      "value": 100,
-      "totalShares": 0
     },
     {
       "id": "gift-1796495903021",
