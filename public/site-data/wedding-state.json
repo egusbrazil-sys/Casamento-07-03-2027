@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:05:01.509Z",
+  "updatedAt": "2026-12-07T20:05:03.686Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -185,21 +185,6 @@
       "value": 180
     },
     {
-      "id": "gift-1796495712110",
-      "qrCode": "",
-      "quantity": 1,
-      "description": "",
-      "availableShares": 10,
-      "order": 7,
-      "coverUrl": "/gifts/lava-louca.jpg",
-      "title": "Lava louça",
-      "value": 4600,
-      "totalShares": 10,
-      "paymentMessage": "",
-      "pixLink": "",
-      "link": ""
-    },
-    {
       "id": "gift-1796496563396",
       "quantity": 5,
       "pixLink": "",
@@ -210,24 +195,39 @@
       "totalShares": 0,
       "link": "",
       "description": "",
-      "order": 8,
+      "order": 7,
       "paymentMessage": "",
       "qrCode": ""
     },
     {
-      "id": "gift-1796495658091",
-      "paymentMessage": "",
-      "availableShares": 10,
-      "order": 9,
+      "id": "gift-1796495712110",
       "description": "",
       "quantity": 1,
-      "title": "Geladeira",
-      "pixLink": "",
+      "link": "",
+      "coverUrl": "/gifts/lava-louca.jpg",
+      "paymentMessage": "",
+      "value": 4600,
+      "title": "Lava louça",
       "qrCode": "",
+      "pixLink": "",
+      "order": 8,
+      "totalShares": 10,
+      "availableShares": 10
+    },
+    {
+      "id": "gift-1796495658091",
+      "title": "Geladeira",
+      "availableShares": 10,
       "value": 2000,
       "totalShares": 10,
+      "paymentMessage": "",
+      "qrCode": "",
+      "quantity": 1,
       "coverUrl": "/IMG_0521.jpeg",
-      "link": ""
+      "link": "",
+      "order": 9,
+      "description": "",
+      "pixLink": ""
     },
     {
       "id": "gift-1796495770427",
