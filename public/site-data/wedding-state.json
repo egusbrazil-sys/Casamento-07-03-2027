@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:04:45.926Z",
+  "updatedAt": "2026-12-07T20:04:47.489Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -245,6 +245,21 @@
       "description": ""
     },
     {
+      "id": "gift-1796496563396",
+      "description": "",
+      "order": 11,
+      "paymentMessage": "",
+      "value": 100,
+      "qrCode": "",
+      "link": "",
+      "pixLink": "",
+      "title": "Curso de não deixar toalha na cama pro noivo",
+      "quantity": 5,
+      "totalShares": 0,
+      "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg",
+      "availableShares": 0
+    },
+    {
       "id": "gift-1796495856673",
       "value": 100,
       "availableShares": 0,
@@ -253,25 +268,10 @@
       "link": "",
       "paymentMessage": "",
       "pixLink": "",
-      "order": 11,
+      "order": 12,
       "qrCode": "",
       "quantity": 1,
       "coverUrl": "/gifts/utensilios-banheiro.jpg",
-      "description": ""
-    },
-    {
-      "id": "gift-1796496563396",
-      "quantity": 5,
-      "pixLink": "",
-      "totalShares": 0,
-      "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg",
-      "order": 12,
-      "title": "Curso de não deixar toalha na cama pro noivo",
-      "qrCode": "",
-      "value": 100,
-      "paymentMessage": "",
-      "link": "",
-      "availableShares": 0,
       "description": ""
     },
     {
@@ -291,18 +291,18 @@
     },
     {
       "id": "gift-1796495944726",
-      "order": 14,
-      "link": "",
-      "coverUrl": "/IMG_0510.jpeg",
-      "quantity": 1,
-      "qrCode": "",
-      "availableShares": 0,
+      "title": "Edredom",
+      "value": 140,
       "pixLink": "",
+      "quantity": 1,
       "description": "",
+      "coverUrl": "/IMG_0510.jpeg",
       "paymentMessage": "",
       "totalShares": 0,
-      "value": 140,
-      "title": "Edredom"
+      "availableShares": 0,
+      "qrCode": "",
+      "link": "",
+      "order": 14
     },
     {
       "id": "gift-1796495981330",
