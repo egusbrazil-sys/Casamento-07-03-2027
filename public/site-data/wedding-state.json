@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:05:20.454Z",
+  "updatedAt": "2026-12-07T20:05:22.421Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -380,6 +380,21 @@
       "paymentMessage": ""
     },
     {
+      "id": "gift-1796497094877",
+      "value": 1000,
+      "title": "Ajuda no aluguel ",
+      "totalShares": 5,
+      "description": "",
+      "quantity": 1,
+      "link": "",
+      "paymentMessage": "",
+      "coverUrl": "/gifts/aluguel.webp",
+      "pixLink": "",
+      "qrCode": "",
+      "availableShares": 5,
+      "order": 20
+    },
+    {
       "id": "gift-1796496243954",
       "link": "",
       "coverUrl": "/gifts/mesa-centro.jpg",
@@ -390,24 +405,9 @@
       "totalShares": 0,
       "quantity": 1,
       "paymentMessage": "",
-      "order": 20,
+      "order": 21,
       "description": "",
       "pixLink": ""
-    },
-    {
-      "id": "gift-1796497094877",
-      "description": "",
-      "order": 21,
-      "qrCode": "",
-      "link": "",
-      "coverUrl": "/gifts/aluguel.webp",
-      "quantity": 1,
-      "availableShares": 5,
-      "pixLink": "",
-      "title": "Ajuda no aluguel ",
-      "paymentMessage": "",
-      "totalShares": 5,
-      "value": 1000
     },
     {
       "id": "gift-1796496313855",
@@ -426,18 +426,18 @@
     },
     {
       "id": "gift-1796496974604",
+      "link": "",
+      "availableShares": 0,
       "description": "",
       "paymentMessage": "",
-      "coverUrl": "/gifts/filhos.jpg",
-      "order": 23,
-      "quantity": 10,
-      "availableShares": 0,
-      "qrCode": "",
       "value": 450,
-      "pixLink": "",
-      "link": "",
       "title": "Cota para perguntar quando vem os filhos",
-      "totalShares": 0
+      "qrCode": "",
+      "order": 23,
+      "coverUrl": "/gifts/filhos.jpg",
+      "pixLink": "",
+      "totalShares": 0,
+      "quantity": 10
     },
     {
       "id": "gift-1796497128604",
