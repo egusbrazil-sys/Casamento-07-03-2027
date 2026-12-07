@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:04:33.491Z",
+  "updatedAt": "2026-12-07T20:04:45.926Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -260,6 +260,21 @@
       "description": ""
     },
     {
+      "id": "gift-1796496563396",
+      "quantity": 5,
+      "pixLink": "",
+      "totalShares": 0,
+      "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg",
+      "order": 12,
+      "title": "Curso de não deixar toalha na cama pro noivo",
+      "qrCode": "",
+      "value": 100,
+      "paymentMessage": "",
+      "link": "",
+      "availableShares": 0,
+      "description": ""
+    },
+    {
       "id": "gift-1796495903021",
       "paymentMessage": "",
       "totalShares": 0,
@@ -268,26 +283,11 @@
       "title": "Travesseiro ",
       "availableShares": 0,
       "quantity": 1,
-      "order": 12,
+      "order": 13,
       "coverUrl": "/gifts/travesseiro.jpg",
       "pixLink": "",
       "description": "",
       "qrCode": ""
-    },
-    {
-      "id": "gift-1796496563396",
-      "totalShares": 0,
-      "availableShares": 0,
-      "title": "Curso de não deixar toalha na cama pro noivo",
-      "link": "",
-      "value": 100,
-      "paymentMessage": "",
-      "qrCode": "",
-      "order": 13,
-      "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg",
-      "pixLink": "",
-      "quantity": 5,
-      "description": ""
     },
     {
       "id": "gift-1796495944726",
@@ -306,18 +306,18 @@
     },
     {
       "id": "gift-1796495981330",
-      "pixLink": "",
       "description": "",
       "order": 15,
+      "paymentMessage": "",
+      "value": 70,
+      "qrCode": "",
+      "pixLink": "",
+      "link": "",
       "availableShares": 0,
       "title": "Abajur",
-      "coverUrl": "/gifts/abajur.jpg",
-      "qrCode": "",
-      "value": 70,
-      "quantity": 1,
-      "link": "",
       "totalShares": 0,
-      "paymentMessage": ""
+      "quantity": 1,
+      "coverUrl": "/gifts/abajur.jpg"
     },
     {
       "id": "gift-1796496050811",
