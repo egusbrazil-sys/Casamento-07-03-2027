@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:02:24.227Z",
+  "updatedAt": "2026-12-07T22:02:31.332Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -485,6 +485,21 @@
       "paymentMessage": ""
     },
     {
+      "id": "f8",
+      "value": 416.19,
+      "coverUrl": "https://img.freepik.com/fotos-premium/momento-candid-de-um-casal-compartilhando-um-banana-split_1022901-94001.jpg",
+      "link": "",
+      "totalShares": 5,
+      "qrCode": "",
+      "pixLink": "",
+      "availableShares": 5,
+      "order": 27,
+      "paymentMessage": "",
+      "title": "1 mês de lanche para noivos",
+      "quantity": 0,
+      "description": ""
+    },
+    {
       "id": "gift-1796496180954",
       "availableShares": 0,
       "coverUrl": "/gifts/tapete.jpg",
@@ -495,24 +510,9 @@
       "title": "Tapete",
       "quantity": 1,
       "paymentMessage": "",
-      "order": 27,
+      "order": 28,
       "description": "",
       "qrCode": ""
-    },
-    {
-      "id": "f8",
-      "value": 416.19,
-      "coverUrl": "https://img.freepik.com/fotos-premium/momento-candid-de-um-casal-compartilhando-um-banana-split_1022901-94001.jpg",
-      "link": "",
-      "totalShares": 5,
-      "qrCode": "",
-      "pixLink": "",
-      "availableShares": 5,
-      "order": 28,
-      "paymentMessage": "",
-      "title": "1 mês de lanche para noivos",
-      "quantity": 0,
-      "description": ""
     },
     {
       "id": "gift-1796496243954",
