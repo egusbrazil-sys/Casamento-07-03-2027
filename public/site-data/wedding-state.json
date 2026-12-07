@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:05:07.704Z",
+  "updatedAt": "2026-12-07T20:05:17.925Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -171,18 +171,18 @@
     },
     {
       "id": "gift-1796496563396",
-      "order": 6,
+      "totalShares": 0,
       "link": "",
       "paymentMessage": "",
-      "totalShares": 0,
+      "value": 100,
+      "title": "Curso de não deixar toalha na cama pro noivo",
       "qrCode": "",
       "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg",
+      "order": 6,
       "quantity": 5,
       "availableShares": 0,
-      "value": 100,
-      "pixLink": "",
       "description": "",
-      "title": "Curso de não deixar toalha na cama pro noivo"
+      "pixLink": ""
     },
     {
       "id": "gift-1796495592203",
@@ -201,18 +201,18 @@
     },
     {
       "id": "gift-1796495712110",
-      "description": "",
       "quantity": 1,
-      "link": "",
       "coverUrl": "/gifts/lava-louca.jpg",
-      "paymentMessage": "",
-      "value": 4600,
-      "title": "Lava louça",
-      "qrCode": "",
       "pixLink": "",
-      "order": 8,
+      "title": "Lava louça",
+      "description": "",
+      "link": "",
+      "value": 4600,
       "totalShares": 10,
-      "availableShares": 10
+      "paymentMessage": "",
+      "order": 8,
+      "availableShares": 10,
+      "qrCode": ""
     },
     {
       "id": "gift-1796495658091",
@@ -410,24 +410,9 @@
       "value": 250
     },
     {
-      "id": "gift-1796496974604",
-      "description": "",
-      "paymentMessage": "",
-      "coverUrl": "/gifts/filhos.jpg",
-      "order": 22,
-      "quantity": 10,
-      "availableShares": 0,
-      "qrCode": "",
-      "value": 450,
-      "pixLink": "",
-      "link": "",
-      "title": "Cota para perguntar quando vem os filhos",
-      "totalShares": 0
-    },
-    {
       "id": "gift-1796497094877",
       "description": "",
-      "order": 23,
+      "order": 22,
       "qrCode": "",
       "link": "",
       "coverUrl": "/gifts/aluguel.webp",
@@ -438,6 +423,21 @@
       "paymentMessage": "",
       "totalShares": 5,
       "value": 1000
+    },
+    {
+      "id": "gift-1796496974604",
+      "description": "",
+      "paymentMessage": "",
+      "coverUrl": "/gifts/filhos.jpg",
+      "order": 23,
+      "quantity": 10,
+      "availableShares": 0,
+      "qrCode": "",
+      "value": 450,
+      "pixLink": "",
+      "link": "",
+      "title": "Cota para perguntar quando vem os filhos",
+      "totalShares": 0
     },
     {
       "id": "gift-1796497128604",
