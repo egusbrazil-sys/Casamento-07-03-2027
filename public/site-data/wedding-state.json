@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:07:36.919Z",
+  "updatedAt": "2026-12-07T22:07:47.711Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -485,6 +485,21 @@
       "coverUrl": "/gifts/mesa-cabeceira.jpg"
     },
     {
+      "id": "gift-1796496095259",
+      "value": 300,
+      "quantity": 1,
+      "description": "",
+      "qrCode": "",
+      "availableShares": 0,
+      "link": "",
+      "coverUrl": "/gifts/penteadeira.webp",
+      "paymentMessage": "",
+      "title": "Penteadeira ",
+      "order": 27,
+      "totalShares": 0,
+      "pixLink": ""
+    },
+    {
       "id": "gift-1796495494966",
       "quantity": 1,
       "pixLink": "",
@@ -496,23 +511,8 @@
       "coverUrl": "/gifts/aspirador-po.jpg",
       "title": "Aspirador de pó",
       "link": "",
-      "order": 27,
-      "qrCode": ""
-    },
-    {
-      "id": "gift-1796496095259",
-      "value": 300,
-      "quantity": 1,
-      "description": "",
-      "qrCode": "",
-      "availableShares": 0,
-      "link": "",
-      "coverUrl": "/gifts/penteadeira.webp",
-      "paymentMessage": "",
-      "title": "Penteadeira ",
       "order": 28,
-      "totalShares": 0,
-      "pixLink": ""
+      "qrCode": ""
     },
     {
       "id": "gift-1796496138574",
