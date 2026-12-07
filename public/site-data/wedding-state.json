@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:01:55.415Z",
+  "updatedAt": "2026-12-07T20:01:59.152Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -95,10 +95,25 @@
       "title": "Televisão "
     },
     {
+      "id": "gift-1796496501016",
+      "link": "",
+      "order": 1,
+      "pixLink": "",
+      "totalShares": 0,
+      "description": "",
+      "qrCode": "",
+      "value": 120,
+      "quantity": 10,
+      "title": "Massagem relaxante depois de ver a conta do casamento ",
+      "paymentMessage": "",
+      "coverUrl": "/gifts/massagem.jpg",
+      "availableShares": 0
+    },
+    {
       "id": "f2",
       "description": "",
       "quantity": 1,
-      "order": 1,
+      "order": 2,
       "pixLink": "",
       "link": "",
       "coverUrl": "/IMG_0515.jpeg",
@@ -108,21 +123,6 @@
       "totalShares": 8,
       "paymentMessage": "",
       "title": "Robô aspirador (liberar Laianny e João)"
-    },
-    {
-      "id": "gift-1796496501016",
-      "link": "",
-      "availableShares": 0,
-      "value": 120,
-      "title": "Massagem relaxante depois de ver a conta do casamento ",
-      "qrCode": "",
-      "pixLink": "",
-      "totalShares": 0,
-      "coverUrl": "/gifts/massagem.jpg",
-      "order": 2,
-      "quantity": 10,
-      "description": "",
-      "paymentMessage": ""
     },
     {
       "id": "gift-1796495444411",
@@ -141,18 +141,18 @@
     },
     {
       "id": "gift-1796495494966",
-      "totalShares": 0,
-      "title": "Aspirador de pó",
+      "description": "",
+      "qrCode": "",
+      "order": 4,
       "pixLink": "",
       "paymentMessage": "",
       "link": "",
-      "qrCode": "",
-      "value": 170,
       "availableShares": 0,
       "coverUrl": "/gifts/aspirador-po.jpg",
-      "order": 4,
       "quantity": 1,
-      "description": ""
+      "title": "Aspirador de pó",
+      "totalShares": 0,
+      "value": 170
     },
     {
       "id": "gift-1796495532528",
