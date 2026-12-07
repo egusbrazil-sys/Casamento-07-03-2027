@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T21:57:23.818Z",
+  "updatedAt": "2026-12-07T21:57:27.270Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -380,6 +380,21 @@
       "pixLink": ""
     },
     {
+      "id": "gift-1796496974604",
+      "coverUrl": "/gifts/filhos.jpg",
+      "availableShares": 0,
+      "qrCode": "",
+      "title": "Cota para perguntar quando vem os filhos",
+      "pixLink": "",
+      "order": 20,
+      "description": "",
+      "paymentMessage": "",
+      "quantity": 10,
+      "totalShares": 0,
+      "link": "",
+      "value": 450
+    },
+    {
       "id": "gift-1796496050811",
       "availableShares": 0,
       "description": "",
@@ -391,23 +406,8 @@
       "totalShares": 0,
       "quantity": 1,
       "link": "",
-      "order": 20,
-      "qrCode": ""
-    },
-    {
-      "id": "gift-1796496974604",
-      "coverUrl": "/gifts/filhos.jpg",
-      "availableShares": 0,
-      "qrCode": "",
-      "title": "Cota para perguntar quando vem os filhos",
-      "pixLink": "",
       "order": 21,
-      "description": "",
-      "paymentMessage": "",
-      "quantity": 10,
-      "totalShares": 0,
-      "link": "",
-      "value": 450
+      "qrCode": ""
     },
     {
       "id": "gift-1796496095259",
