@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:04:52.990Z",
+  "updatedAt": "2026-12-07T20:05:01.509Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -200,10 +200,25 @@
       "link": ""
     },
     {
+      "id": "gift-1796496563396",
+      "quantity": 5,
+      "pixLink": "",
+      "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg",
+      "title": "Curso de não deixar toalha na cama pro noivo",
+      "availableShares": 0,
+      "value": 100,
+      "totalShares": 0,
+      "link": "",
+      "description": "",
+      "order": 8,
+      "paymentMessage": "",
+      "qrCode": ""
+    },
+    {
       "id": "gift-1796495658091",
       "paymentMessage": "",
       "availableShares": 10,
-      "order": 8,
+      "order": 9,
       "description": "",
       "quantity": 1,
       "title": "Geladeira",
@@ -215,34 +230,19 @@
       "link": ""
     },
     {
-      "id": "gift-1796496563396",
-      "totalShares": 0,
-      "availableShares": 0,
-      "order": 9,
-      "title": "Curso de não deixar toalha na cama pro noivo",
-      "pixLink": "",
-      "qrCode": "",
-      "value": 100,
-      "quantity": 5,
+      "id": "gift-1796495770427",
+      "title": "Máquina de lavar",
+      "value": 5000,
       "description": "",
+      "availableShares": 15,
+      "pixLink": "",
+      "quantity": 1,
       "link": "",
       "paymentMessage": "",
-      "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg"
-    },
-    {
-      "id": "gift-1796495770427",
-      "description": "",
-      "value": 5000,
-      "title": "Máquina de lavar",
-      "quantity": 1,
-      "coverUrl": "/IMG_0522.jpeg",
-      "link": "",
-      "pixLink": "",
-      "availableShares": 15,
-      "totalShares": 15,
       "qrCode": "",
+      "coverUrl": "/IMG_0522.jpeg",
       "order": 10,
-      "paymentMessage": ""
+      "totalShares": 15
     },
     {
       "id": "gift-1796495815443",
