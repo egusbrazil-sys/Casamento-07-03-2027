@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:47:50.780Z",
+  "updatedAt": "2026-12-07T20:47:56.619Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -365,9 +365,24 @@
       "availableShares": 0
     },
     {
+      "id": "g1",
+      "description": "",
+      "order": 19,
+      "totalShares": 0,
+      "availableShares": 0,
+      "title": "Caneca personalizada",
+      "coverUrl": "/gifts/caneca.jpg",
+      "quantity": 1,
+      "pixLink": "",
+      "value": 20,
+      "qrCode": "",
+      "link": "",
+      "paymentMessage": ""
+    },
+    {
       "id": "gift-1796496050811",
       "pixLink": "",
-      "order": 19,
+      "order": 20,
       "totalShares": 0,
       "quantity": 1,
       "availableShares": 0,
@@ -378,21 +393,6 @@
       "paymentMessage": "",
       "value": 150,
       "link": ""
-    },
-    {
-      "id": "g1",
-      "link": "",
-      "value": 20,
-      "quantity": 1,
-      "qrCode": "",
-      "coverUrl": "/gifts/caneca.jpg",
-      "paymentMessage": "",
-      "availableShares": 0,
-      "description": "",
-      "title": "Caneca personalizada",
-      "totalShares": 0,
-      "order": 20,
-      "pixLink": ""
     },
     {
       "id": "gift-1796496095259",
@@ -411,18 +411,18 @@
     },
     {
       "id": "gift-1796496138574",
+      "description": "",
+      "coverUrl": "/gifts/poltrona.jpg",
+      "pixLink": "",
+      "title": "Poltrona",
+      "totalShares": 0,
+      "quantity": 1,
       "order": 22,
       "paymentMessage": "",
-      "totalShares": 0,
-      "coverUrl": "/gifts/poltrona.jpg",
-      "title": "Poltrona",
-      "quantity": 1,
-      "description": "",
-      "pixLink": "",
-      "qrCode": "",
-      "value": 280,
+      "link": "",
       "availableShares": 0,
-      "link": ""
+      "qrCode": "",
+      "value": 280
     },
     {
       "id": "gift-1796496180954",
