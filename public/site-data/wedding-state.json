@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:01:27.325Z",
+  "updatedAt": "2026-12-07T20:01:29.381Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -260,6 +260,21 @@
       "availableShares": 0
     },
     {
+      "id": "gift-1796496501016",
+      "coverUrl": "/gifts/massagem.jpg",
+      "availableShares": 0,
+      "qrCode": "",
+      "quantity": 10,
+      "description": "",
+      "pixLink": "",
+      "order": 12,
+      "totalShares": 0,
+      "title": "Massagem relaxante depois de ver a conta do casamento ",
+      "value": 120,
+      "paymentMessage": "",
+      "link": ""
+    },
+    {
       "id": "gift-1796495944726",
       "title": "Edredom",
       "value": 140,
@@ -272,22 +287,7 @@
       "paymentMessage": "",
       "link": "",
       "qrCode": "",
-      "order": 12
-    },
-    {
-      "id": "gift-1796496501016",
-      "description": "",
-      "order": 13,
-      "link": "",
-      "paymentMessage": "",
-      "pixLink": "",
-      "qrCode": "",
-      "quantity": 10,
-      "availableShares": 0,
-      "totalShares": 0,
-      "title": "Massagem relaxante depois de ver a conta do casamento ",
-      "value": 120,
-      "coverUrl": "/gifts/massagem.jpg"
+      "order": 13
     },
     {
       "id": "gift-1796495981330",
@@ -306,18 +306,18 @@
     },
     {
       "id": "gift-1796496050811",
-      "paymentMessage": "",
-      "coverUrl": "/gifts/mesa-cabeceira.jpg",
-      "availableShares": 0,
-      "quantity": 1,
-      "link": "",
-      "title": "Mesa de cabeceira ",
-      "value": 150,
-      "qrCode": "",
+      "pixLink": "",
       "description": "",
       "order": 15,
+      "quantity": 1,
+      "coverUrl": "/gifts/mesa-cabeceira.jpg",
+      "link": "",
+      "qrCode": "",
+      "title": "Mesa de cabeceira ",
+      "availableShares": 0,
+      "value": 150,
       "totalShares": 0,
-      "pixLink": ""
+      "paymentMessage": ""
     },
     {
       "id": "gift-1796496095259",
