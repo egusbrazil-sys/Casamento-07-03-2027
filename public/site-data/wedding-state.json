@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:22:45.475Z",
+  "updatedAt": "2026-12-07T22:22:52.188Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -935,12 +935,27 @@
       "qrCode": ""
     },
     {
+      "id": "f-abraco",
+      "availableShares": 0,
+      "value": 90,
+      "totalShares": 0,
+      "paymentMessage": "",
+      "coverUrl": "/IMG_0529.jpeg",
+      "qrCode": "",
+      "description": "",
+      "title": "Abraço apertado e bênçãos para a vida a dois",
+      "link": "",
+      "quantity": 1,
+      "order": 57,
+      "pixLink": ""
+    },
+    {
       "id": "rec-massagem",
       "quantity": 1,
       "totalShares": 0,
       "availableShares": 0,
       "title": "Massagem relaxante para o noivo quando ver a conta do casamento",
-      "order": 57,
+      "order": 58,
       "pixLink": "",
       "qrCode": "",
       "coverUrl": "/gifts/massagem.jpg",
@@ -948,21 +963,6 @@
       "value": 40,
       "link": "",
       "paymentMessage": ""
-    },
-    {
-      "id": "f-abraco",
-      "paymentMessage": "",
-      "availableShares": 0,
-      "coverUrl": "/IMG_0529.jpeg",
-      "description": "",
-      "order": 58,
-      "title": "Abraço apertado e bênçãos para a vida a dois",
-      "totalShares": 0,
-      "pixLink": "",
-      "link": "",
-      "qrCode": "",
-      "value": 90,
-      "quantity": 1
     },
     {
       "id": "f6",
@@ -981,18 +981,18 @@
     },
     {
       "id": "rec-aluguel",
-      "description": "",
-      "pixLink": "",
       "quantity": 1,
-      "value": 100,
-      "paymentMessage": "",
-      "title": "Ajuda no aluguel",
+      "pixLink": "",
       "availableShares": 0,
-      "link": "",
-      "totalShares": 0,
-      "coverUrl": "/gifts/aluguel.webp",
+      "description": "",
       "order": 60,
-      "qrCode": ""
+      "title": "Ajuda no aluguel",
+      "totalShares": 0,
+      "link": "",
+      "paymentMessage": "",
+      "qrCode": "",
+      "coverUrl": "/gifts/aluguel.webp",
+      "value": 100
     },
     {
       "id": "g18",
