@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:12:14.289Z",
+  "updatedAt": "2026-12-07T22:12:19.297Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -605,10 +605,25 @@
       "coverUrl": "/IMG_0493.jpeg"
     },
     {
+      "id": "f14",
+      "value": 624.28,
+      "quantity": 1,
+      "link": "",
+      "qrCode": "",
+      "availableShares": 0,
+      "description": "",
+      "title": "Primeira ida ao supermercado juntos",
+      "paymentMessage": "",
+      "order": 35,
+      "totalShares": 0,
+      "coverUrl": "/uploads/admin_media-1796681398753-9bb446bf-0708-4f01-a1ab-bc219ecd7665.jpg",
+      "pixLink": ""
+    },
+    {
       "id": "g2",
       "quantity": 1,
       "link": "",
-      "order": 35,
+      "order": 36,
       "pixLink": "",
       "availableShares": 0,
       "description": "",
@@ -618,21 +633,6 @@
       "qrCode": "",
       "coverUrl": "https://i.pinimg.com/originals/07/51/b7/0751b7ad57c175528c60326ce4886de6.jpg",
       "totalShares": 0
-    },
-    {
-      "id": "f14",
-      "totalShares": 0,
-      "pixLink": "",
-      "availableShares": 0,
-      "coverUrl": "/uploads/admin_media-1796681398753-9bb446bf-0708-4f01-a1ab-bc219ecd7665.jpg",
-      "value": 624.28,
-      "title": "Primeira ida ao supermercado juntos",
-      "quantity": 1,
-      "paymentMessage": "",
-      "link": "",
-      "description": "",
-      "order": 36,
-      "qrCode": ""
     },
     {
       "id": "g27",
@@ -651,17 +651,17 @@
     },
     {
       "id": "g3",
-      "value": 30,
-      "availableShares": 0,
-      "coverUrl": "/IMG_0492.jpeg",
-      "description": "",
-      "link": "",
-      "title": "Kit colher de silicone",
+      "quantity": 1,
       "pixLink": "",
       "totalShares": 0,
       "order": 38,
+      "title": "Kit colher de silicone",
+      "availableShares": 0,
+      "description": "",
+      "link": "",
       "qrCode": "",
-      "quantity": 1,
+      "coverUrl": "/IMG_0492.jpeg",
+      "value": 30,
       "paymentMessage": ""
     },
     {
