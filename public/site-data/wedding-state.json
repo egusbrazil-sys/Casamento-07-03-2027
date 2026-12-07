@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:09:56.503Z",
+  "updatedAt": "2026-12-07T20:09:56.540Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -155,24 +155,9 @@
       "value": 170
     },
     {
-      "id": "gift-1796497014188",
-      "description": "",
-      "paymentMessage": "",
-      "title": "Curso de culinária para a noiva",
-      "qrCode": "",
-      "pixLink": "",
-      "value": 110,
-      "link": "",
-      "quantity": 100,
-      "availableShares": 0,
-      "coverUrl": "/gifts/culinaria-noiva.jpg",
-      "totalShares": 0,
-      "order": 5
-    },
-    {
       "id": "gift-1796495532528",
       "totalShares": 0,
-      "order": 6,
+      "order": 5,
       "qrCode": "",
       "link": "",
       "pixLink": "",
@@ -183,6 +168,21 @@
       "quantity": 1,
       "availableShares": 0,
       "description": ""
+    },
+    {
+      "id": "gift-1796497014188",
+      "qrCode": "",
+      "totalShares": 0,
+      "title": "Curso de culinária para a noiva",
+      "pixLink": "",
+      "availableShares": 0,
+      "description": "",
+      "paymentMessage": "",
+      "value": 110,
+      "quantity": 100,
+      "order": 6,
+      "link": "",
+      "coverUrl": "/gifts/culinaria-noiva.jpg"
     },
     {
       "id": "gift-1796496563396",
@@ -216,17 +216,17 @@
     },
     {
       "id": "gift-1796497094877",
-      "link": "",
-      "order": 9,
       "value": 1000,
-      "paymentMessage": "",
-      "availableShares": 5,
-      "description": "",
       "title": "Ajuda no aluguel ",
-      "coverUrl": "/gifts/aluguel.webp",
-      "pixLink": "",
+      "description": "",
+      "availableShares": 5,
       "totalShares": 5,
+      "pixLink": "",
+      "link": "",
+      "coverUrl": "/gifts/aluguel.webp",
       "qrCode": "",
+      "paymentMessage": "",
+      "order": 9,
       "quantity": 1
     },
     {
