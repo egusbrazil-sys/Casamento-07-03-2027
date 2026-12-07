@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:04:07.275Z",
+  "updatedAt": "2026-12-07T20:04:10.467Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -290,10 +290,25 @@
       "title": "Edredom"
     },
     {
+      "id": "gift-1796496563396",
+      "qrCode": "",
+      "totalShares": 0,
+      "pixLink": "",
+      "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg",
+      "quantity": 5,
+      "availableShares": 0,
+      "order": 14,
+      "title": "Curso de não deixar toalha na cama pro noivo",
+      "description": "",
+      "value": 100,
+      "paymentMessage": "",
+      "link": ""
+    },
+    {
       "id": "gift-1796495981330",
       "pixLink": "",
       "description": "",
-      "order": 14,
+      "order": 15,
       "availableShares": 0,
       "title": "Abajur",
       "coverUrl": "/gifts/abajur.jpg",
@@ -303,21 +318,6 @@
       "link": "",
       "totalShares": 0,
       "paymentMessage": ""
-    },
-    {
-      "id": "gift-1796496563396",
-      "title": "Curso de não deixar toalha na cama pro noivo",
-      "value": 100,
-      "quantity": 5,
-      "qrCode": "",
-      "description": "",
-      "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg",
-      "totalShares": 0,
-      "paymentMessage": "",
-      "link": "",
-      "availableShares": 0,
-      "order": 15,
-      "pixLink": ""
     },
     {
       "id": "gift-1796496050811",
@@ -338,16 +338,16 @@
       "id": "gift-1796496095259",
       "title": "Penteadeira ",
       "value": 300,
-      "pixLink": "",
       "totalShares": 0,
-      "quantity": 1,
+      "qrCode": "",
       "coverUrl": "/gifts/penteadeira.webp",
       "paymentMessage": "",
-      "description": "",
+      "quantity": 1,
       "availableShares": 0,
-      "qrCode": "",
       "order": 17,
-      "link": ""
+      "link": "",
+      "description": "",
+      "pixLink": ""
     },
     {
       "id": "gift-1796496138574",
