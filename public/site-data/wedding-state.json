@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:03:15.430Z",
+  "updatedAt": "2026-12-07T22:03:18.417Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -470,6 +470,21 @@
       "description": ""
     },
     {
+      "id": "f16",
+      "totalShares": 0,
+      "paymentMessage": "",
+      "pixLink": "",
+      "coverUrl": "/uploads/admin_media-1796680851668-e1248e3c-7634-46a9-ba27-dd17d39badbf.jpg",
+      "availableShares": 0,
+      "title": "Cota para João tirar foto",
+      "order": 26,
+      "quantity": 100,
+      "qrCode": "",
+      "description": "",
+      "link": "",
+      "value": 104.05
+    },
+    {
       "id": "gift-1796496095259",
       "availableShares": 0,
       "paymentMessage": "",
@@ -479,7 +494,7 @@
       "qrCode": "",
       "description": "",
       "link": "",
-      "order": 26,
+      "order": 27,
       "title": "Penteadeira ",
       "quantity": 1,
       "pixLink": ""
@@ -496,22 +511,7 @@
       "pixLink": "",
       "availableShares": 0,
       "paymentMessage": "",
-      "order": 27,
-      "qrCode": ""
-    },
-    {
-      "id": "f16",
-      "availableShares": 0,
-      "pixLink": "",
-      "value": 104.05,
-      "description": "",
-      "quantity": 100,
-      "link": "",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "title": "Cota para João tirar foto",
       "order": 28,
-      "coverUrl": "/uploads/admin_media-1796680851668-e1248e3c-7634-46a9-ba27-dd17d39badbf.jpg",
       "qrCode": ""
     },
     {
@@ -531,33 +531,33 @@
     },
     {
       "id": "gift-1796496243954",
-      "title": "Mesa de centro",
-      "qrCode": "",
       "totalShares": 0,
+      "value": 100,
       "availableShares": 0,
-      "order": 30,
       "paymentMessage": "",
       "link": "",
-      "coverUrl": "/gifts/mesa-centro.jpg",
-      "value": 100,
-      "pixLink": "",
+      "qrCode": "",
       "quantity": 1,
-      "description": ""
+      "title": "Mesa de centro",
+      "order": 30,
+      "coverUrl": "/gifts/mesa-centro.jpg",
+      "description": "",
+      "pixLink": ""
     },
     {
       "id": "gift-1796496313855",
-      "availableShares": 0,
       "value": 250,
-      "totalShares": 0,
       "quantity": 1,
+      "link": "",
       "pixLink": "",
-      "qrCode": "",
-      "description": "",
+      "totalShares": 0,
+      "order": 31,
       "title": "Raque de televisão ",
       "coverUrl": "/gifts/raque-tv.jpg",
       "paymentMessage": "",
-      "link": "",
-      "order": 31
+      "qrCode": "",
+      "description": "",
+      "availableShares": 0
     },
     {
       "id": "g10",
