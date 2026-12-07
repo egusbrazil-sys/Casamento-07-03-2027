@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:01:40.858Z",
+  "updatedAt": "2026-12-07T20:01:42.878Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -200,6 +200,21 @@
       "pixLink": ""
     },
     {
+      "id": "gift-1796496501016",
+      "value": 120,
+      "title": "Massagem relaxante depois de ver a conta do casamento ",
+      "coverUrl": "/gifts/massagem.jpg",
+      "qrCode": "",
+      "description": "",
+      "quantity": 10,
+      "totalShares": 0,
+      "link": "",
+      "availableShares": 0,
+      "order": 8,
+      "pixLink": "",
+      "paymentMessage": ""
+    },
+    {
       "id": "gift-1796495770427",
       "quantity": 1,
       "totalShares": 15,
@@ -210,23 +225,8 @@
       "value": 5000,
       "pixLink": "",
       "availableShares": 15,
-      "order": 8,
-      "description": "",
-      "qrCode": ""
-    },
-    {
-      "id": "gift-1796496501016",
-      "title": "Massagem relaxante depois de ver a conta do casamento ",
-      "link": "",
-      "value": 120,
-      "description": "",
-      "paymentMessage": "",
-      "quantity": 10,
-      "totalShares": 0,
-      "pixLink": "",
-      "coverUrl": "/gifts/massagem.jpg",
       "order": 9,
-      "availableShares": 0,
+      "description": "",
       "qrCode": ""
     },
     {
@@ -246,17 +246,17 @@
     },
     {
       "id": "gift-1796495856673",
-      "totalShares": 0,
-      "order": 11,
-      "link": "",
       "value": 100,
-      "coverUrl": "/gifts/utensilios-banheiro.jpg",
-      "qrCode": "",
-      "pixLink": "",
-      "title": "Utensílios para banheiro ",
-      "quantity": 1,
-      "paymentMessage": "",
       "availableShares": 0,
+      "totalShares": 0,
+      "title": "Utensílios para banheiro ",
+      "link": "",
+      "paymentMessage": "",
+      "pixLink": "",
+      "order": 11,
+      "qrCode": "",
+      "quantity": 1,
+      "coverUrl": "/gifts/utensilios-banheiro.jpg",
       "description": ""
     },
     {
