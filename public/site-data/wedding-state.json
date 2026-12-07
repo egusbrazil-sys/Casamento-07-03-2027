@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:06:06.919Z",
+  "updatedAt": "2026-12-07T20:06:11.529Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -350,6 +350,21 @@
       "qrCode": ""
     },
     {
+      "id": "gift-1796497014188",
+      "coverUrl": "/gifts/culinaria-noiva.jpg",
+      "link": "",
+      "quantity": 100,
+      "value": 110,
+      "qrCode": "",
+      "title": "Curso de culinária para a noiva",
+      "description": "",
+      "order": 18,
+      "totalShares": 0,
+      "paymentMessage": "",
+      "pixLink": "",
+      "availableShares": 0
+    },
+    {
       "id": "gift-1796496095259",
       "totalShares": 0,
       "title": "Penteadeira ",
@@ -358,7 +373,7 @@
       "quantity": 1,
       "coverUrl": "/gifts/penteadeira.webp",
       "pixLink": "",
-      "order": 18,
+      "order": 19,
       "paymentMessage": "",
       "description": "",
       "availableShares": 0,
@@ -374,7 +389,7 @@
       "value": 280,
       "title": "Poltrona",
       "quantity": 1,
-      "order": 19,
+      "order": 20,
       "coverUrl": "/gifts/poltrona.jpg",
       "qrCode": "",
       "description": ""
@@ -383,7 +398,7 @@
       "id": "gift-1796496180954",
       "totalShares": 0,
       "availableShares": 0,
-      "order": 20,
+      "order": 21,
       "coverUrl": "/gifts/tapete.jpg",
       "quantity": 1,
       "link": "",
@@ -393,21 +408,6 @@
       "title": "Tapete",
       "value": 140,
       "description": ""
-    },
-    {
-      "id": "gift-1796497014188",
-      "availableShares": 0,
-      "order": 21,
-      "coverUrl": "/gifts/culinaria-noiva.jpg",
-      "totalShares": 0,
-      "quantity": 100,
-      "link": "",
-      "pixLink": "",
-      "paymentMessage": "",
-      "description": "",
-      "qrCode": "",
-      "title": "Curso de culinária para a noiva",
-      "value": 110
     },
     {
       "id": "gift-1796496243954",
@@ -426,18 +426,18 @@
     },
     {
       "id": "gift-1796496313855",
-      "totalShares": 0,
-      "order": 23,
       "pixLink": "",
-      "link": "",
-      "coverUrl": "/gifts/raque-tv.jpg",
-      "quantity": 1,
-      "availableShares": 0,
-      "paymentMessage": "",
+      "description": "",
+      "order": 23,
       "qrCode": "",
       "value": 250,
-      "description": "",
-      "title": "Raque de televisão "
+      "paymentMessage": "",
+      "title": "Raque de televisão ",
+      "link": "",
+      "quantity": 1,
+      "availableShares": 0,
+      "totalShares": 0,
+      "coverUrl": "/gifts/raque-tv.jpg"
     },
     {
       "id": "gift-1796496974604",
