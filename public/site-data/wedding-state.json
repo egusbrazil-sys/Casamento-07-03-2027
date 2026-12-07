@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T21:58:23.599Z",
+  "updatedAt": "2026-12-07T21:58:30.308Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -291,33 +291,33 @@
     },
     {
       "id": "gift-1796495658091",
-      "paymentMessage": "",
-      "quantity": 1,
-      "availableShares": 10,
-      "order": 14,
-      "title": "Geladeira",
-      "description": "",
       "coverUrl": "/IMG_0521.jpeg",
-      "link": "",
-      "pixLink": "",
+      "paymentMessage": "",
+      "value": 2000,
+      "availableShares": 10,
+      "description": "",
       "qrCode": "",
       "totalShares": 10,
-      "value": 2000
+      "quantity": 1,
+      "link": "",
+      "order": 14,
+      "title": "Geladeira",
+      "pixLink": ""
     },
     {
       "id": "gift-1796497069631",
       "availableShares": 0,
-      "pixLink": "",
-      "value": 1500,
-      "coverUrl": "/gifts/eu-sou-rica.jpg",
+      "qrCode": "",
       "totalShares": 0,
-      "description": "",
-      "link": "",
+      "title": "EU SOU RICA",
       "quantity": 100,
       "order": 15,
+      "description": "",
       "paymentMessage": "",
-      "qrCode": "",
-      "title": "EU SOU RICA"
+      "pixLink": "",
+      "coverUrl": "/gifts/eu-sou-rica.jpg",
+      "value": 1500,
+      "link": ""
     },
     {
       "id": "gift-1796495770427",
@@ -470,21 +470,6 @@
       "paymentMessage": ""
     },
     {
-      "id": "gift-1796496243954",
-      "value": 100,
-      "quantity": 1,
-      "description": "",
-      "totalShares": 0,
-      "link": "",
-      "pixLink": "",
-      "paymentMessage": "",
-      "order": 26,
-      "availableShares": 0,
-      "coverUrl": "/gifts/mesa-centro.jpg",
-      "qrCode": "",
-      "title": "Mesa de centro"
-    },
-    {
       "id": "gift-1796480154471",
       "availableShares": 0,
       "pixLink": "",
@@ -496,8 +481,23 @@
       "link": "",
       "quantity": 1,
       "description": "",
-      "order": 27,
+      "order": 26,
       "qrCode": ""
+    },
+    {
+      "id": "gift-1796496243954",
+      "value": 100,
+      "quantity": 1,
+      "description": "",
+      "totalShares": 0,
+      "link": "",
+      "pixLink": "",
+      "paymentMessage": "",
+      "order": 27,
+      "availableShares": 0,
+      "coverUrl": "/gifts/mesa-centro.jpg",
+      "qrCode": "",
+      "title": "Mesa de centro"
     },
     {
       "id": "gift-1796496313855",
