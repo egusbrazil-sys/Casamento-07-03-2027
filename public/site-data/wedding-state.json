@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:05:03.686Z",
+  "updatedAt": "2026-12-07T20:05:07.704Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -170,12 +170,27 @@
       "description": ""
     },
     {
+      "id": "gift-1796496563396",
+      "order": 6,
+      "link": "",
+      "paymentMessage": "",
+      "totalShares": 0,
+      "qrCode": "",
+      "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg",
+      "quantity": 5,
+      "availableShares": 0,
+      "value": 100,
+      "pixLink": "",
+      "description": "",
+      "title": "Curso de não deixar toalha na cama pro noivo"
+    },
+    {
       "id": "gift-1796495592203",
       "totalShares": 0,
       "paymentMessage": "",
       "coverUrl": "/gifts/espelho.jpg",
       "quantity": 1,
-      "order": 6,
+      "order": 7,
       "link": "",
       "pixLink": "",
       "availableShares": 0,
@@ -183,21 +198,6 @@
       "title": "Espelho",
       "description": "",
       "value": 180
-    },
-    {
-      "id": "gift-1796496563396",
-      "quantity": 5,
-      "pixLink": "",
-      "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg",
-      "title": "Curso de não deixar toalha na cama pro noivo",
-      "availableShares": 0,
-      "value": 100,
-      "totalShares": 0,
-      "link": "",
-      "description": "",
-      "order": 7,
-      "paymentMessage": "",
-      "qrCode": ""
     },
     {
       "id": "gift-1796495712110",
@@ -216,18 +216,18 @@
     },
     {
       "id": "gift-1796495658091",
-      "title": "Geladeira",
-      "availableShares": 10,
+      "description": "",
+      "qrCode": "",
+      "order": 9,
       "value": 2000,
+      "link": "",
+      "title": "Geladeira",
       "totalShares": 10,
       "paymentMessage": "",
-      "qrCode": "",
-      "quantity": 1,
       "coverUrl": "/IMG_0521.jpeg",
-      "link": "",
-      "order": 9,
-      "description": "",
-      "pixLink": ""
+      "pixLink": "",
+      "quantity": 1,
+      "availableShares": 10
     },
     {
       "id": "gift-1796495770427",
