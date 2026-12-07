@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:03:51.711Z",
+  "updatedAt": "2026-12-07T22:03:55.546Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -365,10 +365,25 @@
       "coverUrl": "/uploads/admin_media-1796680851668-e1248e3c-7634-46a9-ba27-dd17d39badbf.jpg"
     },
     {
+      "id": "gift-1796495856673",
+      "totalShares": 0,
+      "title": "Utensílios para banheiro ",
+      "availableShares": 0,
+      "coverUrl": "/gifts/utensilios-banheiro.jpg",
+      "order": 19,
+      "pixLink": "",
+      "qrCode": "",
+      "quantity": 1,
+      "paymentMessage": "",
+      "link": "",
+      "description": "",
+      "value": 100
+    },
+    {
       "id": "f8",
       "availableShares": 5,
       "title": "1 mês de lanche para noivos",
-      "order": 19,
+      "order": 20,
       "totalShares": 5,
       "coverUrl": "https://img.freepik.com/fotos-premium/momento-candid-de-um-casal-compartilhando-um-banana-split_1022901-94001.jpg",
       "paymentMessage": "",
@@ -378,21 +393,6 @@
       "quantity": 0,
       "link": "",
       "value": 416.19
-    },
-    {
-      "id": "gift-1796495856673",
-      "coverUrl": "/gifts/utensilios-banheiro.jpg",
-      "qrCode": "",
-      "paymentMessage": "",
-      "description": "",
-      "title": "Utensílios para banheiro ",
-      "pixLink": "",
-      "order": 20,
-      "quantity": 1,
-      "availableShares": 0,
-      "link": "",
-      "value": 100,
-      "totalShares": 0
     },
     {
       "id": "gift-1796495815443",
@@ -411,18 +411,18 @@
     },
     {
       "id": "gift-1796480154471",
-      "title": "Cota para Não Deixar João Cozinhar Sozinho",
-      "quantity": 1,
-      "qrCode": "",
-      "totalShares": 0,
-      "order": 22,
       "pixLink": "",
-      "link": "",
+      "totalShares": 0,
+      "quantity": 1,
+      "order": 22,
+      "title": "Cota para Não Deixar João Cozinhar Sozinho",
       "availableShares": 0,
+      "description": "",
       "paymentMessage": "Nossa cozinha agradece profundamente o investimento!",
+      "qrCode": "",
+      "link": "",
       "value": 120,
-      "coverUrl": "/gifts/cozinhar-sozinho.jpg",
-      "description": ""
+      "coverUrl": "/gifts/cozinhar-sozinho.jpg"
     },
     {
       "id": "gift-1796495903021",
