@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:35:08.496Z",
+  "updatedAt": "2026-12-07T20:35:16.154Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -126,18 +126,18 @@
     },
     {
       "id": "gift-1796497014188",
-      "quantity": 100,
       "order": 3,
-      "qrCode": "",
-      "availableShares": 0,
-      "paymentMessage": "",
-      "link": "",
       "pixLink": "",
-      "coverUrl": "/gifts/culinaria-noiva.jpg",
+      "paymentMessage": "",
+      "availableShares": 0,
       "value": 110,
+      "link": "",
       "description": "",
       "totalShares": 0,
-      "title": "Curso de culinária para a noiva"
+      "title": "Curso de culinária para a noiva",
+      "quantity": 100,
+      "qrCode": "",
+      "coverUrl": "/gifts/culinaria-noiva.jpg"
     },
     {
       "id": "gift-1796495494966",
@@ -156,33 +156,18 @@
     },
     {
       "id": "f2",
-      "link": "",
       "title": "Robô aspirador (liberar Laianny e João)",
-      "totalShares": 8,
       "availableShares": 8,
-      "qrCode": "",
-      "pixLink": "",
-      "quantity": 1,
-      "order": 5,
-      "value": 4500,
-      "coverUrl": "/IMG_0515.jpeg",
-      "description": "",
-      "paymentMessage": ""
-    },
-    {
-      "id": "gift-1796495532528",
-      "description": "",
-      "pixLink": "",
-      "value": 89,
-      "quantity": 1,
-      "order": 6,
-      "availableShares": 0,
-      "coverUrl": "/uploads/admin_media-1796667841803-75525684-cc2b-4f7f-af5a-3b8f4b797631.webp",
-      "qrCode": "",
       "paymentMessage": "",
       "link": "",
-      "totalShares": 0,
-      "title": "Triturador"
+      "description": "",
+      "totalShares": 8,
+      "coverUrl": "/IMG_0515.jpeg",
+      "order": 5,
+      "pixLink": "",
+      "value": 4500,
+      "quantity": 1,
+      "qrCode": ""
     },
     {
       "id": "gift-1796496563396",
@@ -197,7 +182,22 @@
       "quantity": 5,
       "coverUrl": "/uploads/admin_media-1796673795840-ef94c28d-793a-4eeb-9a0a-c858db6b513d.jpg",
       "paymentMessage": "",
-      "order": 7
+      "order": 6
+    },
+    {
+      "id": "gift-1796495532528",
+      "description": "",
+      "pixLink": "",
+      "value": 89,
+      "quantity": 1,
+      "order": 7,
+      "availableShares": 0,
+      "coverUrl": "/uploads/admin_media-1796667841803-75525684-cc2b-4f7f-af5a-3b8f4b797631.webp",
+      "qrCode": "",
+      "paymentMessage": "",
+      "link": "",
+      "totalShares": 0,
+      "title": "Triturador"
     },
     {
       "id": "gift-1796495592203",
