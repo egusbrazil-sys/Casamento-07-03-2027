@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:22:32.412Z",
+  "updatedAt": "2026-12-07T22:22:36.986Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -1025,6 +1025,21 @@
       "order": 62
     },
     {
+      "id": "f-abraco",
+      "order": 63,
+      "paymentMessage": "",
+      "availableShares": 0,
+      "title": "Abraço apertado e bênçãos para a vida a dois",
+      "link": "",
+      "description": "",
+      "coverUrl": "/IMG_0529.jpeg",
+      "totalShares": 0,
+      "qrCode": "",
+      "pixLink": "",
+      "value": 90,
+      "quantity": 1
+    },
+    {
       "id": "g26",
       "quantity": 1,
       "paymentMessage": "",
@@ -1037,7 +1052,7 @@
       "description": "",
       "title": "Panela de pressão elétrica ",
       "link": "",
-      "order": 63
+      "order": 64
     },
     {
       "id": "f-sabedoria",
@@ -1046,7 +1061,7 @@
       "pixLink": "",
       "totalShares": 0,
       "paymentMessage": "",
-      "order": 64,
+      "order": 65,
       "title": "Cota para decisões sábias e zero pitacos",
       "link": "",
       "quantity": 1,
@@ -1055,49 +1070,34 @@
       "description": ""
     },
     {
-      "id": "f-abraco",
-      "value": 90,
-      "link": "",
-      "totalShares": 0,
-      "coverUrl": "/IMG_0529.jpeg",
-      "qrCode": "",
-      "availableShares": 0,
-      "order": 65,
-      "paymentMessage": "",
-      "title": "Abraço apertado e bênçãos para a vida a dois",
-      "description": "",
-      "pixLink": "",
-      "quantity": 1
-    },
-    {
       "id": "g25",
-      "title": "Mixer ",
-      "quantity": 1,
-      "qrCode": "",
-      "description": "",
-      "paymentMessage": "",
-      "order": 66,
-      "pixLink": "",
-      "link": "",
-      "availableShares": 0,
       "value": 120,
+      "link": "",
+      "paymentMessage": "",
+      "description": "",
+      "quantity": 1,
+      "order": 66,
+      "title": "Mixer ",
+      "pixLink": "",
+      "availableShares": 0,
+      "totalShares": 0,
       "coverUrl": "/gifts/mixer.jpg",
-      "totalShares": 0
+      "qrCode": ""
     },
     {
       "id": "g23",
-      "value": 600,
-      "coverUrl": "/IMG_0508.webp",
-      "link": "",
-      "qrCode": "",
-      "pixLink": "",
+      "title": "Jogo de Panelas de ceramica",
       "totalShares": 0,
-      "availableShares": 0,
-      "paymentMessage": "",
       "order": 67,
       "quantity": 1,
+      "paymentMessage": "",
+      "link": "",
+      "pixLink": "",
+      "qrCode": "",
+      "value": 600,
+      "availableShares": 0,
       "description": "",
-      "title": "Jogo de Panelas de ceramica"
+      "coverUrl": "/IMG_0508.webp"
     },
     {
       "id": "f-carinho-gato",
