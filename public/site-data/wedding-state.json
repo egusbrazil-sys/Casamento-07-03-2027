@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:23:20.070Z",
+  "updatedAt": "2026-12-07T22:23:20.087Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -635,6 +635,21 @@
       "pixLink": ""
     },
     {
+      "id": "f-abraco",
+      "qrCode": "",
+      "coverUrl": "/IMG_0529.jpeg",
+      "title": "Abraço apertado e bênçãos para a vida a dois",
+      "pixLink": "",
+      "description": "",
+      "order": 37,
+      "paymentMessage": "",
+      "totalShares": 0,
+      "availableShares": 0,
+      "value": 90,
+      "quantity": 1,
+      "link": ""
+    },
+    {
       "id": "g12",
       "quantity": 1,
       "availableShares": 0,
@@ -647,22 +662,7 @@
       "coverUrl": "https://down-br.img.susercontent.com/file/sg-11134201-7rd5f-m7twy7rs1n1t51",
       "title": "Kit copos",
       "link": "",
-      "order": 37
-    },
-    {
-      "id": "f-abraco",
-      "title": "Abraço apertado e bênçãos para a vida a dois",
-      "pixLink": "",
-      "coverUrl": "/IMG_0529.jpeg",
-      "order": 38,
-      "description": "",
-      "link": "",
-      "availableShares": 0,
-      "totalShares": 0,
-      "qrCode": "",
-      "value": 90,
-      "quantity": 1,
-      "paymentMessage": ""
+      "order": 38
     },
     {
       "id": "g13",
@@ -681,18 +681,18 @@
     },
     {
       "id": "g2",
-      "value": 25,
-      "quantity": 1,
-      "totalShares": 0,
-      "description": "",
-      "link": "",
-      "pixLink": "",
       "availableShares": 0,
-      "order": 40,
+      "value": 25,
+      "totalShares": 0,
+      "paymentMessage": "",
       "coverUrl": "https://i.pinimg.com/originals/07/51/b7/0751b7ad57c175528c60326ce4886de6.jpg",
       "qrCode": "",
+      "link": "",
+      "description": "",
+      "order": 40,
       "title": "Pano de prato bordado",
-      "paymentMessage": ""
+      "quantity": 1,
+      "pixLink": ""
     },
     {
       "id": "g27",
