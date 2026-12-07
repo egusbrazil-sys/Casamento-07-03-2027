@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:05:22.421Z",
+  "updatedAt": "2026-12-07T20:05:24.316Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -365,6 +365,21 @@
       "coverUrl": "/gifts/poltrona.jpg"
     },
     {
+      "id": "gift-1796497094877",
+      "value": 1000,
+      "totalShares": 5,
+      "title": "Ajuda no aluguel ",
+      "pixLink": "",
+      "availableShares": 5,
+      "quantity": 1,
+      "coverUrl": "/gifts/aluguel.webp",
+      "link": "",
+      "qrCode": "",
+      "order": 19,
+      "description": "",
+      "paymentMessage": ""
+    },
+    {
       "id": "gift-1796496180954",
       "value": 140,
       "totalShares": 0,
@@ -374,25 +389,10 @@
       "link": "",
       "pixLink": "",
       "qrCode": "",
-      "order": 19,
+      "order": 20,
       "description": "",
       "availableShares": 0,
       "paymentMessage": ""
-    },
-    {
-      "id": "gift-1796497094877",
-      "value": 1000,
-      "title": "Ajuda no aluguel ",
-      "totalShares": 5,
-      "description": "",
-      "quantity": 1,
-      "link": "",
-      "paymentMessage": "",
-      "coverUrl": "/gifts/aluguel.webp",
-      "pixLink": "",
-      "qrCode": "",
-      "availableShares": 5,
-      "order": 20
     },
     {
       "id": "gift-1796496243954",
@@ -411,18 +411,18 @@
     },
     {
       "id": "gift-1796496313855",
-      "order": 22,
-      "qrCode": "",
-      "link": "",
       "totalShares": 0,
-      "paymentMessage": "",
+      "order": 22,
+      "pixLink": "",
+      "link": "",
       "coverUrl": "/gifts/raque-tv.jpg",
       "quantity": 1,
-      "description": "",
       "availableShares": 0,
-      "pixLink": "",
-      "title": "Raque de televisão ",
-      "value": 250
+      "paymentMessage": "",
+      "qrCode": "",
+      "value": 250,
+      "description": "",
+      "title": "Raque de televisão "
     },
     {
       "id": "gift-1796496974604",
