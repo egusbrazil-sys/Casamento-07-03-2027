@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T22:18:34.485Z",
+  "updatedAt": "2026-12-07T22:18:38.712Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -245,6 +245,21 @@
       "availableShares": 100
     },
     {
+      "id": "gift-1796495944726",
+      "paymentMessage": "",
+      "quantity": 1,
+      "qrCode": "",
+      "title": "Edredom",
+      "pixLink": "",
+      "totalShares": 0,
+      "order": 11,
+      "coverUrl": "/IMG_0510.jpeg",
+      "description": "",
+      "availableShares": 0,
+      "link": "",
+      "value": 140
+    },
+    {
       "id": "f2",
       "value": 4500,
       "totalShares": 8,
@@ -253,7 +268,7 @@
       "quantity": 1,
       "title": "Robô aspirador (liberar Laianny e João)",
       "paymentMessage": "",
-      "order": 11,
+      "order": 12,
       "coverUrl": "/IMG_0515.jpeg",
       "availableShares": 8,
       "description": "",
@@ -262,7 +277,7 @@
     {
       "id": "gift-1796497094877",
       "pixLink": "",
-      "order": 12,
+      "order": 13,
       "title": "Ajuda no aluguel ",
       "link": "",
       "coverUrl": "https://aventurasnahistoria.com.br/wp-content/uploads/entretenimento/chaves_1.jpg",
@@ -286,7 +301,7 @@
       "totalShares": 0,
       "quantity": 1,
       "availableShares": 0,
-      "order": 13,
+      "order": 14,
       "pixLink": ""
     },
     {
@@ -300,7 +315,7 @@
       "link": "",
       "description": "",
       "coverUrl": "/gifts/caneca.jpg",
-      "order": 14,
+      "order": 15,
       "title": "Caneca personalizada",
       "paymentMessage": ""
     },
@@ -311,7 +326,7 @@
       "pixLink": "",
       "title": "Lava louça",
       "totalShares": 10,
-      "order": 15,
+      "order": 16,
       "description": "",
       "coverUrl": "https://s2-techtudo.glbimg.com/GHOHaS3OohmrNjZm8WIS0963BB4=/0x0:1280x720/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2024/t/6/jafSJHQjKmj2rgQEwBlQ/quais-os-passos-para-implementar-o-confinamento-1-.jpg",
       "qrCode": "",
@@ -320,49 +335,34 @@
       "value": 4600
     },
     {
-      "id": "gift-1796495944726",
-      "availableShares": 0,
-      "value": 140,
-      "description": "",
-      "link": "",
-      "qrCode": "",
-      "quantity": 1,
-      "paymentMessage": "",
-      "pixLink": "",
-      "order": 16,
-      "title": "Edredom",
-      "totalShares": 0,
-      "coverUrl": "/IMG_0510.jpeg"
-    },
-    {
       "id": "gift-1796495658091",
-      "value": 2000,
-      "link": "",
-      "description": "",
-      "quantity": 1,
-      "availableShares": 10,
-      "totalShares": 10,
       "title": "Geladeira",
-      "paymentMessage": "",
+      "qrCode": "",
       "order": 17,
       "pixLink": "",
       "coverUrl": "/IMG_0521.jpeg",
-      "qrCode": ""
+      "link": "",
+      "totalShares": 10,
+      "paymentMessage": "",
+      "value": 2000,
+      "description": "",
+      "quantity": 1,
+      "availableShares": 10
     },
     {
       "id": "gift-1796496974604",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "availableShares": 0,
-      "pixLink": "",
-      "value": 450,
       "coverUrl": "/gifts/filhos.jpg",
+      "value": 450,
+      "description": "",
+      "qrCode": "",
+      "link": "",
+      "totalShares": 0,
       "title": "Cota para perguntar quando vem os filhos",
       "quantity": 10,
-      "link": "",
       "order": 18,
-      "description": "",
-      "qrCode": ""
+      "paymentMessage": "",
+      "pixLink": "",
+      "availableShares": 0
     },
     {
       "id": "gift-1796497069631",
