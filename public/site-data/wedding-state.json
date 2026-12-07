@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T20:46:28.667Z",
+  "updatedAt": "2026-12-07T20:46:30.881Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -410,23 +410,8 @@
       "qrCode": ""
     },
     {
-      "id": "gift-1796496243954",
-      "totalShares": 0,
-      "quantity": 1,
-      "order": 22,
-      "pixLink": "",
-      "link": "",
-      "coverUrl": "/gifts/mesa-centro.jpg",
-      "paymentMessage": "",
-      "qrCode": "",
-      "value": 100,
-      "availableShares": 0,
-      "description": "",
-      "title": "Mesa de centro"
-    },
-    {
       "id": "gift-1796497128604",
-      "order": 23,
+      "order": 22,
       "totalShares": 0,
       "link": "",
       "pixLink": "",
@@ -438,6 +423,21 @@
       "availableShares": 0,
       "coverUrl": "/gifts/50-reais.jpg",
       "description": ""
+    },
+    {
+      "id": "gift-1796496243954",
+      "totalShares": 0,
+      "quantity": 1,
+      "order": 23,
+      "pixLink": "",
+      "link": "",
+      "coverUrl": "/gifts/mesa-centro.jpg",
+      "paymentMessage": "",
+      "qrCode": "",
+      "value": 100,
+      "availableShares": 0,
+      "description": "",
+      "title": "Mesa de centro"
     },
     {
       "id": "gift-1796496313855",
