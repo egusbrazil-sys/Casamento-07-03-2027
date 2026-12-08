@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:15:38.198Z",
+  "updatedAt": "2026-12-08T12:15:42.551Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -905,34 +905,34 @@
       "availableShares": 0
     },
     {
-      "id": "g8",
-      "paymentMessage": "",
-      "qrCode": "",
-      "title": "Kit de taças ",
-      "order": 55,
-      "description": "",
-      "value": 120,
-      "coverUrl": "/IMG_0490.webp",
-      "totalShares": 0,
-      "quantity": 1,
-      "availableShares": 0,
-      "pixLink": "",
-      "link": ""
-    },
-    {
       "id": "g11",
-      "link": "",
+      "availableShares": 0,
       "value": 80,
+      "title": "Panela de pressão ",
+      "link": "",
+      "order": 55,
+      "quantity": 1,
       "totalShares": 0,
       "qrCode": "",
       "coverUrl": "https://http2.mlstatic.com/D_Q_NP_2X_650785-MLA117400925952_102026-AB.webp",
-      "description": "",
-      "title": "Panela de pressão ",
-      "order": 56,
-      "quantity": 1,
       "pixLink": "",
+      "description": "",
+      "paymentMessage": ""
+    },
+    {
+      "id": "g8",
+      "quantity": 1,
+      "link": "",
+      "availableShares": 0,
+      "description": "",
+      "value": 120,
       "paymentMessage": "",
-      "availableShares": 0
+      "title": "Kit de taças ",
+      "order": 56,
+      "pixLink": "",
+      "totalShares": 0,
+      "qrCode": "",
+      "coverUrl": "/IMG_0490.webp"
     },
     {
       "id": "g14",
