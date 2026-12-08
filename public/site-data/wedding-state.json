@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:18:04.258Z",
+  "updatedAt": "2026-12-08T12:18:06.337Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -201,18 +201,18 @@
     },
     {
       "id": "g27",
+      "pixLink": "",
+      "quantity": 1,
+      "link": "",
+      "totalShares": 0,
+      "value": 650,
       "availableShares": 0,
       "coverUrl": "https://a-static.mlcdn.com.br/1500x1500/micro-ondas-electrolux-mec41-31l-inox/magazineluiza/011338500/3eef5bbfd8f7bce84e5b530be753a0c6.jpg",
       "title": "Micro-ondas",
       "order": 8,
-      "quantity": 1,
-      "description": "",
-      "totalShares": 0,
-      "qrCode": "",
-      "value": 650,
       "paymentMessage": "",
-      "link": "",
-      "pixLink": ""
+      "description": "",
+      "qrCode": ""
     },
     {
       "id": "gift-1796497128604",
@@ -230,21 +230,6 @@
       "quantity": 1
     },
     {
-      "id": "gift-1796495532528",
-      "availableShares": 0,
-      "paymentMessage": "",
-      "quantity": 1,
-      "order": 10,
-      "title": "Triturador",
-      "description": "",
-      "qrCode": "",
-      "value": 89,
-      "coverUrl": "/uploads/admin_media-1796667841803-75525684-cc2b-4f7f-af5a-3b8f4b797631.webp",
-      "pixLink": "",
-      "link": "",
-      "totalShares": 0
-    },
-    {
       "id": "g10",
       "description": "",
       "paymentMessage": "",
@@ -256,8 +241,23 @@
       "availableShares": 0,
       "title": "Kit de Panelas ",
       "qrCode": "",
-      "order": 11,
+      "order": 10,
       "coverUrl": "/IMG_0508.webp"
+    },
+    {
+      "id": "gift-1796495532528",
+      "pixLink": "",
+      "coverUrl": "/uploads/admin_media-1796667841803-75525684-cc2b-4f7f-af5a-3b8f4b797631.webp",
+      "link": "",
+      "availableShares": 0,
+      "qrCode": "",
+      "value": 89,
+      "paymentMessage": "",
+      "description": "",
+      "totalShares": 0,
+      "title": "Triturador",
+      "order": 11,
+      "quantity": 1
     },
     {
       "id": "f7",
