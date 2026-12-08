@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T13:34:11.987Z",
-  "reason": "gift_save",
+  "updatedAt": "2026-12-08T13:34:22.626Z",
+  "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -755,21 +755,6 @@
       "qrCode": ""
     },
     {
-      "id": "rec-penteadeira",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "pixLink": "",
-      "quantity": 1,
-      "link": "",
-      "description": "",
-      "order": 44,
-      "qrCode": "",
-      "coverUrl": "/gifts/penteadeira.webp",
-      "title": "Penteadeira",
-      "availableShares": 0,
-      "value": 350
-    },
-    {
       "id": "g21",
       "description": "",
       "link": "",
@@ -905,21 +890,6 @@
       "qrCode": ""
     },
     {
-      "id": "rec-raque-tv",
-      "pixLink": "",
-      "availableShares": 0,
-      "value": 250,
-      "totalShares": 0,
-      "order": 53,
-      "title": "Raque de televisão",
-      "coverUrl": "/gifts/raque-tv.jpg",
-      "qrCode": "",
-      "paymentMessage": "",
-      "link": "",
-      "quantity": 1,
-      "description": ""
-    },
-    {
       "id": "g13",
       "qrCode": "",
       "pixLink": "",
@@ -1023,21 +993,6 @@
       "title": "Conjunto de mesa e cadeira ",
       "order": 60,
       "value": 800
-    },
-    {
-      "id": "rec-aluguel",
-      "totalShares": 0,
-      "availableShares": 0,
-      "quantity": 1,
-      "paymentMessage": "",
-      "pixLink": "",
-      "link": "",
-      "coverUrl": "/gifts/aluguel.webp",
-      "title": "Ajuda no aluguel",
-      "qrCode": "",
-      "order": 60,
-      "description": "",
-      "value": 100
     },
     {
       "id": "g7",
@@ -1175,21 +1130,6 @@
       "description": ""
     },
     {
-      "id": "g18b",
-      "pixLink": "",
-      "order": 70,
-      "link": "",
-      "description": "",
-      "title": "Cafeteira Espresso & Cappuccino",
-      "value": 480,
-      "paymentMessage": "",
-      "coverUrl": "https://americanas.vtexassets.com/arquivos/ids/534654/7461190862_2_xlarge.jpg?v=638750833386770000",
-      "totalShares": 0,
-      "qrCode": "",
-      "availableShares": 0,
-      "quantity": 1
-    },
-    {
       "id": "g-mesa-jantar",
       "title": "Se por intervenção divina Deus tocar seu coração....",
       "description": "",
@@ -1202,7 +1142,22 @@
       "availableShares": 0,
       "quantity": 1,
       "pixLink": "",
-      "order": 71
+      "order": 70
+    },
+    {
+      "id": "g18b",
+      "pixLink": "",
+      "order": 71,
+      "link": "",
+      "description": "",
+      "title": "Cafeteira Espresso & Cappuccino",
+      "value": 480,
+      "paymentMessage": "",
+      "coverUrl": "https://americanas.vtexassets.com/arquivos/ids/534654/7461190862_2_xlarge.jpg?v=638750833386770000",
+      "totalShares": 0,
+      "qrCode": "",
+      "availableShares": 0,
+      "quantity": 1
     },
     {
       "id": "g-sofa",
