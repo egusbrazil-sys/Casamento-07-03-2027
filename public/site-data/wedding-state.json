@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:22:03.801Z",
+  "updatedAt": "2026-12-08T12:22:09.381Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -1085,34 +1085,34 @@
       "description": ""
     },
     {
-      "id": "g15",
-      "availableShares": 0,
+      "id": "g-geladeira",
       "link": "",
-      "paymentMessage": "",
-      "quantity": 1,
-      "value": 130,
-      "totalShares": 0,
-      "coverUrl": "/IMG_0504.webp",
       "description": "",
-      "title": "Kit facas de cozinha ",
-      "order": 67,
+      "totalShares": 0,
+      "quantity": 1,
+      "value": 95,
+      "coverUrl": "https://d.fashiontimes.com/en/full/44622/2025-golden-globe-awards-red-carpet.jpg?w=900&f=a0838e22a146790f964fbd6428449e00",
+      "paymentMessage": "",
+      "availableShares": 0,
+      "qrCode": "",
       "pixLink": "",
-      "qrCode": ""
+      "title": "Amo vocês mas gastei quase todo meu dinheiro no look",
+      "order": 67
     },
     {
-      "id": "g-geladeira",
-      "quantity": 1,
-      "availableShares": 0,
-      "title": "Amo vocês mas gastei quase todo meu dinheiro no look",
+      "id": "g15",
+      "value": 130,
       "qrCode": "",
+      "title": "Kit facas de cozinha ",
       "order": 68,
       "paymentMessage": "",
-      "value": 95,
+      "coverUrl": "/IMG_0504.webp",
+      "link": "",
+      "quantity": 1,
       "pixLink": "",
+      "availableShares": 0,
       "description": "",
-      "coverUrl": "https://d.fashiontimes.com/en/full/44622/2025-golden-globe-awards-red-carpet.jpg?w=900&f=a0838e22a146790f964fbd6428449e00",
-      "totalShares": 0,
-      "link": ""
+      "totalShares": 0
     },
     {
       "id": "g18b",
