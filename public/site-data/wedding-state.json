@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:07:14.645Z",
+  "updatedAt": "2026-12-08T12:07:14.652Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -725,6 +725,21 @@
       "order": 42
     },
     {
+      "id": "g25",
+      "coverUrl": "https://down-br.img.susercontent.com/file/br-11134207-820mc-mmkwup1h6homff",
+      "totalShares": 0,
+      "title": "Mixer ",
+      "order": 43,
+      "description": "",
+      "value": 120,
+      "pixLink": "",
+      "qrCode": "",
+      "paymentMessage": "",
+      "link": "",
+      "availableShares": 0,
+      "quantity": 1
+    },
+    {
       "id": "gift-1796496313855",
       "link": "",
       "coverUrl": "/gifts/raque-tv.jpg",
@@ -736,23 +751,8 @@
       "pixLink": "",
       "availableShares": 0,
       "description": "",
-      "order": 43,
+      "order": 44,
       "title": "Raque de televisão "
-    },
-    {
-      "id": "g25",
-      "quantity": 1,
-      "link": "",
-      "availableShares": 0,
-      "qrCode": "",
-      "value": 120,
-      "pixLink": "",
-      "description": "",
-      "totalShares": 0,
-      "coverUrl": "https://down-br.img.susercontent.com/file/br-11134207-820mc-mmkwup1h6homff",
-      "title": "Mixer ",
-      "paymentMessage": "",
-      "order": 44
     },
     {
       "id": "g12",
@@ -773,16 +773,16 @@
       "id": "g2",
       "paymentMessage": "",
       "link": "",
-      "availableShares": 0,
+      "description": "",
+      "totalShares": 0,
       "quantity": 1,
       "qrCode": "",
       "value": 25,
+      "availableShares": 0,
       "coverUrl": "https://i.pinimg.com/originals/07/51/b7/0751b7ad57c175528c60326ce4886de6.jpg",
       "pixLink": "",
-      "description": "",
-      "totalShares": 0,
-      "order": 46,
-      "title": "Pano de prato bordado"
+      "title": "Pano de prato bordado",
+      "order": 46
     },
     {
       "id": "g13",
