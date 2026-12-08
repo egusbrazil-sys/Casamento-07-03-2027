@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:14:47.680Z",
+  "updatedAt": "2026-12-08T12:14:49.526Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -920,21 +920,6 @@
       "totalShares": 0
     },
     {
-      "id": "g14",
-      "qrCode": "",
-      "coverUrl": "https://http2.mlstatic.com/D_NQ_NP_764062-MLB97116316407_112025-O.webp",
-      "totalShares": 0,
-      "title": "Armário aparador",
-      "order": 56,
-      "quantity": 1,
-      "pixLink": "",
-      "paymentMessage": "",
-      "value": 200,
-      "link": "",
-      "description": "",
-      "availableShares": 0
-    },
-    {
       "id": "f15",
       "description": "",
       "coverUrl": "/uploads/admin_media-1796683654508-211151c1-75bd-4ec0-8fb4-61beb702e597.jpg",
@@ -944,9 +929,24 @@
       "paymentMessage": "",
       "title": "Vale 1 mês de streamings",
       "link": "",
-      "order": 57,
+      "order": 56,
       "value": 249.71,
       "qrCode": "",
+      "availableShares": 0
+    },
+    {
+      "id": "g14",
+      "qrCode": "",
+      "coverUrl": "https://http2.mlstatic.com/D_NQ_NP_764062-MLB97116316407_112025-O.webp",
+      "totalShares": 0,
+      "title": "Armário aparador",
+      "order": 57,
+      "quantity": 1,
+      "pixLink": "",
+      "paymentMessage": "",
+      "value": 200,
+      "link": "",
+      "description": "",
       "availableShares": 0
     },
     {
@@ -981,33 +981,33 @@
     },
     {
       "id": "g7",
-      "value": 50,
-      "link": "",
       "title": "Cabides de veludo (kit)",
       "order": 60,
-      "quantity": 1,
-      "availableShares": 0,
-      "description": "",
-      "coverUrl": "/IMG_0494.jpeg",
-      "qrCode": "",
       "pixLink": "",
+      "qrCode": "",
+      "description": "",
       "paymentMessage": "",
-      "totalShares": 0
+      "totalShares": 0,
+      "quantity": 1,
+      "value": 50,
+      "coverUrl": "/IMG_0494.jpeg",
+      "link": "",
+      "availableShares": 0
     },
     {
       "id": "g9",
-      "availableShares": 0,
-      "paymentMessage": "",
+      "value": 65,
       "description": "",
-      "totalShares": 0,
+      "link": "",
+      "qrCode": "",
       "coverUrl": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lnhnjeimmifj9a",
       "title": "Kit de xícaras",
       "order": 61,
-      "quantity": 1,
-      "link": "",
-      "value": 65,
-      "qrCode": "",
-      "pixLink": ""
+      "totalShares": 0,
+      "pixLink": "",
+      "availableShares": 0,
+      "paymentMessage": "",
+      "quantity": 1
     },
     {
       "id": "g19",
