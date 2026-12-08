@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:18:15.484Z",
+  "updatedAt": "2026-12-08T12:18:18.135Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -275,9 +275,24 @@
       "availableShares": 0
     },
     {
+      "id": "g-cama-bege",
+      "availableShares": 8,
+      "coverUrl": "https://i.pinimg.com/736x/60/8c/fa/608cfa2194fef2122f4818377d2e5da6.jpg",
+      "paymentMessage": "",
+      "link": "",
+      "qrCode": "",
+      "totalShares": 8,
+      "pixLink": "",
+      "value": 3000,
+      "title": "Ar condicionado para João não morrer voltando pra Barreiras ",
+      "quantity": 1,
+      "order": 13,
+      "description": ""
+    },
+    {
       "id": "gift-1796495532528",
       "title": "Triturador",
-      "order": 13,
+      "order": 14,
       "coverUrl": "/uploads/admin_media-1796667841803-75525684-cc2b-4f7f-af5a-3b8f4b797631.webp",
       "description": "",
       "totalShares": 0,
@@ -288,21 +303,6 @@
       "quantity": 1,
       "link": "",
       "availableShares": 0
-    },
-    {
-      "id": "g-cama-bege",
-      "availableShares": 8,
-      "coverUrl": "https://i.pinimg.com/736x/60/8c/fa/608cfa2194fef2122f4818377d2e5da6.jpg",
-      "paymentMessage": "",
-      "link": "",
-      "qrCode": "",
-      "description": "",
-      "value": 3000,
-      "pixLink": "",
-      "title": "Ar condicionado para João não morrer voltando pra Barreiras ",
-      "order": 14,
-      "quantity": 1,
-      "totalShares": 8
     },
     {
       "id": "gift-1796497094877",
@@ -321,17 +321,17 @@
     },
     {
       "id": "g18",
-      "paymentMessage": "",
-      "coverUrl": "/IMG_0488.webp",
-      "title": "Liquidificador ",
-      "order": 16,
       "availableShares": 0,
-      "totalShares": 0,
-      "quantity": 1,
-      "qrCode": "",
+      "coverUrl": "/IMG_0488.webp",
       "description": "",
-      "value": 150,
+      "title": "Liquidificador ",
       "link": "",
+      "order": 16,
+      "quantity": 1,
+      "value": 150,
+      "qrCode": "",
+      "totalShares": 0,
+      "paymentMessage": "",
       "pixLink": ""
     },
     {
