@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:06:57.425Z",
+  "updatedAt": "2026-12-08T12:06:57.473Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -935,6 +935,21 @@
       "totalShares": 0
     },
     {
+      "id": "g19",
+      "availableShares": 0,
+      "paymentMessage": "",
+      "quantity": 1,
+      "title": "Conjunto de panelas básico",
+      "order": 57,
+      "link": "",
+      "totalShares": 0,
+      "value": 220,
+      "description": "",
+      "qrCode": "",
+      "coverUrl": "/IMG_0508.webp",
+      "pixLink": ""
+    },
+    {
       "id": "g25",
       "coverUrl": "https://down-br.img.susercontent.com/file/br-11134207-820mc-mmkwup1h6homff",
       "totalShares": 0,
@@ -944,40 +959,25 @@
       "value": 120,
       "quantity": 1,
       "title": "Mixer ",
-      "order": 57,
+      "order": 58,
       "availableShares": 0,
       "pixLink": "",
       "qrCode": ""
     },
     {
-      "id": "g19",
-      "availableShares": 0,
-      "totalShares": 0,
-      "quantity": 1,
-      "value": 220,
-      "title": "Conjunto de panelas básico",
-      "order": 58,
-      "link": "",
-      "description": "",
-      "paymentMessage": "",
-      "qrCode": "",
-      "pixLink": "",
-      "coverUrl": "/IMG_0508.webp"
-    },
-    {
       "id": "g16",
-      "value": 150,
-      "description": "",
-      "totalShares": 0,
-      "paymentMessage": "",
-      "title": "Jogo de toalha de rosto",
-      "link": "",
-      "order": 59,
-      "coverUrl": "/IMG_0491.webp",
       "quantity": 1,
-      "availableShares": 0,
+      "paymentMessage": "",
+      "pixLink": "",
       "qrCode": "",
-      "pixLink": ""
+      "availableShares": 0,
+      "title": "Jogo de toalha de rosto",
+      "order": 59,
+      "totalShares": 0,
+      "description": "",
+      "link": "",
+      "coverUrl": "/IMG_0491.webp",
+      "value": 150
     },
     {
       "id": "g21",
