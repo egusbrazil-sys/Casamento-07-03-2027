@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:25:12.123Z",
+  "updatedAt": "2026-12-08T12:29:15.021Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -620,6 +620,21 @@
       "coverUrl": "/IMG_0529.jpeg"
     },
     {
+      "id": "g-geladeira",
+      "link": "",
+      "coverUrl": "https://d.fashiontimes.com/en/full/44622/2025-golden-globe-awards-red-carpet.jpg?w=900&f=a0838e22a146790f964fbd6428449e00",
+      "paymentMessage": "",
+      "availableShares": 0,
+      "qrCode": "",
+      "quantity": 1,
+      "description": "",
+      "pixLink": "",
+      "value": 95,
+      "totalShares": 0,
+      "title": "Amo vocês mas gastei quase todo meu dinheiro no look",
+      "order": 36
+    },
+    {
       "id": "f4",
       "pixLink": "",
       "value": 3000,
@@ -627,7 +642,7 @@
       "qrCode": "",
       "quantity": 0,
       "title": "Ajuda na lua de mel",
-      "order": 36,
+      "order": 37,
       "coverUrl": "https://1.bp.blogspot.com/-LlR-3jj5E84/XZ6btFvfjeI/AAAAAAABFSY/n-saMOhcaxAWaCf47vYE_W6bSXEXNvJmACLcBGAsYHQ/s1600/09%2B-%2BREBELDE%2B%25E2%2580%2593%2BTerceira%2BTemporada%2B%2528Parte%2B1%2529.png",
       "description": "",
       "totalShares": 10,
@@ -642,27 +657,12 @@
       "paymentMessage": "",
       "coverUrl": "/gifts/penteadeira.webp",
       "title": "Penteadeira ",
-      "order": 37,
+      "order": 38,
       "quantity": 1,
       "link": "",
       "qrCode": "",
       "value": 300,
       "pixLink": ""
-    },
-    {
-      "id": "g-geladeira",
-      "quantity": 1,
-      "title": "Amo vocês mas gastei quase todo meu dinheiro no look",
-      "order": 38,
-      "value": 95,
-      "totalShares": 0,
-      "qrCode": "",
-      "link": "",
-      "pixLink": "",
-      "paymentMessage": "",
-      "coverUrl": "https://d.fashiontimes.com/en/full/44622/2025-golden-globe-awards-red-carpet.jpg?w=900&f=a0838e22a146790f964fbd6428449e00",
-      "description": "",
-      "availableShares": 0
     },
     {
       "id": "f-carinho-gato",
