@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:15:16.536Z",
+  "updatedAt": "2026-12-08T12:15:19.419Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -710,6 +710,21 @@
       "totalShares": 0
     },
     {
+      "id": "f15",
+      "totalShares": 0,
+      "title": "Vale 1 mês de streamings",
+      "order": 42,
+      "availableShares": 0,
+      "pixLink": "",
+      "coverUrl": "/uploads/admin_media-1796683654508-211151c1-75bd-4ec0-8fb4-61beb702e597.jpg",
+      "value": 249.71,
+      "description": "",
+      "qrCode": "",
+      "quantity": 1,
+      "link": "",
+      "paymentMessage": ""
+    },
+    {
       "id": "gift-1796495981330",
       "qrCode": "",
       "coverUrl": "/gifts/abajur.jpg",
@@ -718,26 +733,11 @@
       "paymentMessage": "",
       "title": "Abajur",
       "description": "",
-      "order": 42,
+      "order": 43,
       "totalShares": 0,
       "value": 70,
       "link": "",
       "quantity": 1
-    },
-    {
-      "id": "f15",
-      "link": "",
-      "totalShares": 0,
-      "quantity": 1,
-      "description": "",
-      "availableShares": 0,
-      "coverUrl": "/uploads/admin_media-1796683654508-211151c1-75bd-4ec0-8fb4-61beb702e597.jpg",
-      "value": 249.71,
-      "pixLink": "",
-      "qrCode": "",
-      "title": "Vale 1 mês de streamings",
-      "paymentMessage": "",
-      "order": 43
     },
     {
       "id": "g21",
@@ -756,18 +756,18 @@
     },
     {
       "id": "g42",
+      "quantity": 1,
+      "pixLink": "",
+      "value": 550,
+      "qrCode": "",
+      "title": "Batedeira planetária",
+      "link": "",
+      "order": 45,
+      "description": "",
       "paymentMessage": "",
       "availableShares": 0,
-      "title": "Batedeira planetária",
-      "order": 45,
-      "pixLink": "",
-      "qrCode": "",
       "coverUrl": "/IMG_0524.jpeg",
-      "value": 550,
-      "quantity": 1,
-      "totalShares": 0,
-      "description": "",
-      "link": ""
+      "totalShares": 0
     },
     {
       "id": "gift-1796496138574",
