@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:16:42.040Z",
+  "updatedAt": "2026-12-08T12:16:43.827Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -860,34 +860,34 @@
       "paymentMessage": ""
     },
     {
+      "id": "g27",
+      "quantity": 1,
+      "title": "Micro-ondas",
+      "order": 52,
+      "value": 650,
+      "pixLink": "",
+      "availableShares": 0,
+      "paymentMessage": "",
+      "qrCode": "",
+      "link": "",
+      "description": "",
+      "coverUrl": "https://a-static.mlcdn.com.br/1500x1500/micro-ondas-electrolux-mec41-31l-inox/magazineluiza/011338500/3eef5bbfd8f7bce84e5b530be753a0c6.jpg",
+      "totalShares": 0
+    },
+    {
       "id": "g13",
       "coverUrl": "/IMG_0493.jpeg",
       "totalShares": 0,
       "title": "Pano de mesa ",
       "pixLink": "",
       "qrCode": "",
-      "order": 52,
+      "order": 53,
       "availableShares": 0,
       "description": "",
       "value": 100,
       "paymentMessage": "",
       "quantity": 1,
       "link": ""
-    },
-    {
-      "id": "g27",
-      "title": "Micro-ondas",
-      "description": "",
-      "value": 650,
-      "coverUrl": "https://a-static.mlcdn.com.br/1500x1500/micro-ondas-electrolux-mec41-31l-inox/magazineluiza/011338500/3eef5bbfd8f7bce84e5b530be753a0c6.jpg",
-      "link": "",
-      "qrCode": "",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "availableShares": 0,
-      "quantity": 1,
-      "pixLink": "",
-      "order": 53
     },
     {
       "id": "g11",
