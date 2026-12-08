@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:21:52.698Z",
+  "updatedAt": "2026-12-08T12:21:55.342Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -1115,6 +1115,21 @@
       "coverUrl": "https://americanas.vtexassets.com/arquivos/ids/534654/7461190862_2_xlarge.jpg?v=638750833386770000"
     },
     {
+      "id": "g-geladeira",
+      "link": "",
+      "coverUrl": "https://d.fashiontimes.com/en/full/44622/2025-golden-globe-awards-red-carpet.jpg?w=900&f=a0838e22a146790f964fbd6428449e00",
+      "pixLink": "",
+      "description": "",
+      "quantity": 1,
+      "value": 95,
+      "title": "Amo vocês mas gastei quase todo meu dinheiro no look",
+      "order": 69,
+      "paymentMessage": "",
+      "availableShares": 0,
+      "totalShares": 0,
+      "qrCode": ""
+    },
+    {
       "id": "g-mesa-jantar",
       "link": "",
       "totalShares": 0,
@@ -1124,25 +1139,10 @@
       "value": 1400,
       "paymentMessage": "",
       "title": "Mesa de jantar 4 cadeiras",
-      "order": 69,
+      "order": 70,
       "pixLink": "",
       "qrCode": "",
       "coverUrl": "/IMG_0517.jpeg"
-    },
-    {
-      "id": "g-geladeira",
-      "title": "Amo vocês mas gastei quase todo meu dinheiro no look",
-      "order": 70,
-      "description": "",
-      "totalShares": 0,
-      "pixLink": "",
-      "quantity": 1,
-      "value": 95,
-      "availableShares": 0,
-      "qrCode": "",
-      "coverUrl": "https://d.fashiontimes.com/en/full/44622/2025-golden-globe-awards-red-carpet.jpg?w=900&f=a0838e22a146790f964fbd6428449e00",
-      "link": "",
-      "paymentMessage": ""
     },
     {
       "id": "g-sofa",
@@ -1162,17 +1162,17 @@
     {
       "id": "g-cama-box",
       "totalShares": 0,
-      "pixLink": "",
       "description": "",
-      "link": "",
-      "quantity": 1,
       "qrCode": "",
-      "availableShares": 0,
-      "value": 1600,
-      "paymentMessage": "",
+      "quantity": 1,
+      "link": "",
       "coverUrl": "/IMG_0516.jpeg",
       "title": "Cama box casal com colchão",
-      "order": 72
+      "order": 72,
+      "pixLink": "",
+      "paymentMessage": "",
+      "availableShares": 0,
+      "value": 1600
     },
     {
       "id": "g-lava-seca",
@@ -1191,18 +1191,18 @@
     },
     {
       "id": "f-julius",
+      "paymentMessage": "",
+      "description": "",
       "availableShares": 0,
       "coverUrl": "/IMG_0527.jpeg",
-      "description": "",
-      "link": "",
-      "order": 74,
-      "paymentMessage": "",
-      "pixLink": "",
-      "qrCode": "",
-      "quantity": 1,
-      "title": "Desconto do Julius (se não comprar nada, o desconto é maior)",
       "totalShares": 0,
-      "value": 75
+      "pixLink": "",
+      "title": "Desconto do Julius (se não comprar nada, o desconto é maior)",
+      "order": 74,
+      "link": "",
+      "qrCode": "",
+      "value": 75,
+      "quantity": 1
     }
   ],
   "songs": [],
