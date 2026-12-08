@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T10:48:58.797Z",
-  "reason": "gift_delete",
+  "updatedAt": "2026-12-08T10:50:34.396Z",
+  "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -260,21 +260,6 @@
       "quantity": 1
     },
     {
-      "id": "f2",
-      "quantity": 1,
-      "title": "Robô aspirador (liberar Laianny e João)",
-      "qrCode": "",
-      "pixLink": "",
-      "link": "",
-      "paymentMessage": "",
-      "coverUrl": "/IMG_0515.jpeg",
-      "availableShares": 8,
-      "order": 12,
-      "totalShares": 8,
-      "value": 4500,
-      "description": ""
-    },
-    {
       "id": "gift-1796497094877",
       "qrCode": "",
       "link": "",
@@ -285,9 +270,24 @@
       "coverUrl": "https://aventurasnahistoria.com.br/wp-content/uploads/entretenimento/chaves_1.jpg",
       "totalShares": 5,
       "availableShares": 5,
-      "order": 13,
+      "order": 12,
       "pixLink": "",
       "value": 1000
+    },
+    {
+      "id": "f2",
+      "quantity": 1,
+      "title": "Robô aspirador (liberar Laianny e João)",
+      "qrCode": "",
+      "pixLink": "",
+      "link": "",
+      "paymentMessage": "",
+      "coverUrl": "/IMG_0515.jpeg",
+      "availableShares": 8,
+      "order": 13,
+      "totalShares": 8,
+      "value": 4500,
+      "description": ""
     },
     {
       "id": "gift-1796495592203",
@@ -740,24 +740,9 @@
       "pixLink": ""
     },
     {
-      "id": "rec-penteadeira",
-      "order": 44,
-      "link": "",
-      "quantity": 1,
-      "pixLink": "",
-      "paymentMessage": "",
-      "value": 350,
-      "qrCode": "",
-      "coverUrl": "/gifts/penteadeira.webp",
-      "totalShares": 0,
-      "description": "",
-      "title": "Penteadeira",
-      "availableShares": 0
-    },
-    {
       "id": "g11",
       "description": "",
-      "order": 45,
+      "order": 44,
       "totalShares": 0,
       "link": "",
       "value": 80,
@@ -780,7 +765,7 @@
       "qrCode": "",
       "link": "",
       "description": "",
-      "order": 46,
+      "order": 45,
       "totalShares": 0,
       "availableShares": 0
     },
@@ -788,7 +773,7 @@
       "id": "g17",
       "quantity": 1,
       "paymentMessage": "",
-      "order": 47,
+      "order": 46,
       "pixLink": "",
       "qrCode": "",
       "link": "",
@@ -808,7 +793,7 @@
       "link": "",
       "description": "",
       "paymentMessage": "",
-      "order": 48,
+      "order": 47,
       "coverUrl": "/IMG_0517.jpeg",
       "availableShares": 0,
       "value": 800,
@@ -819,7 +804,7 @@
       "pixLink": "",
       "value": 550,
       "paymentMessage": "",
-      "order": 49,
+      "order": 48,
       "qrCode": "",
       "totalShares": 0,
       "coverUrl": "/IMG_0524.jpeg",
@@ -838,7 +823,7 @@
       "pixLink": "",
       "description": "",
       "quantity": 1,
-      "order": 51,
+      "order": 49,
       "title": "Cabides de veludo (kit)",
       "availableShares": 0,
       "link": "",
@@ -854,25 +839,10 @@
       "link": "",
       "paymentMessage": "",
       "coverUrl": "/gifts/kit-xicaras.jpg",
-      "order": 52,
+      "order": 50,
       "availableShares": 0,
       "value": 65,
       "quantity": 1
-    },
-    {
-      "id": "rec-raque-tv",
-      "pixLink": "",
-      "availableShares": 0,
-      "qrCode": "",
-      "title": "Raque de televisão",
-      "quantity": 1,
-      "value": 250,
-      "totalShares": 0,
-      "paymentMessage": "",
-      "description": "",
-      "coverUrl": "/gifts/raque-tv.jpg",
-      "link": "",
-      "order": 53
     },
     {
       "id": "g16",
@@ -886,7 +856,7 @@
       "qrCode": "",
       "link": "",
       "pixLink": "",
-      "order": 54,
+      "order": 51,
       "quantity": 1
     },
     {
@@ -897,7 +867,7 @@
       "paymentMessage": "",
       "pixLink": "",
       "availableShares": 0,
-      "order": 55,
+      "order": 52,
       "coverUrl": "/IMG_0508.webp",
       "title": "Conjunto de panelas básico",
       "link": "",
@@ -911,7 +881,7 @@
       "quantity": 1,
       "coverUrl": "/gifts/sanduicheira-grill.jpg",
       "description": "",
-      "order": 56,
+      "order": 53,
       "totalShares": 0,
       "link": "",
       "qrCode": "",
@@ -929,7 +899,7 @@
       "pixLink": "",
       "value": 40,
       "link": "",
-      "order": 57,
+      "order": 54,
       "availableShares": 0,
       "totalShares": 0,
       "description": ""
@@ -944,25 +914,10 @@
       "totalShares": 0,
       "description": "",
       "qrCode": "",
-      "order": 59,
+      "order": 55,
       "coverUrl": "https://thumbs.dreamstime.com/b/divertindo-se-com-amigos-ao-ar-livre-excitada-linda-garota-empurrando-namorado-no-skate-enquanto-parque-urbano-247267557.jpg",
       "quantity": 1,
       "value": 728.33
-    },
-    {
-      "id": "rec-aluguel",
-      "title": "Ajuda no aluguel",
-      "description": "",
-      "availableShares": 0,
-      "totalShares": 0,
-      "paymentMessage": "",
-      "quantity": 1,
-      "qrCode": "",
-      "value": 100,
-      "pixLink": "",
-      "link": "",
-      "order": 60,
-      "coverUrl": "/gifts/aluguel.webp"
     },
     {
       "id": "g18",
@@ -977,12 +932,12 @@
       "paymentMessage": "",
       "value": 150,
       "link": "",
-      "order": 61
+      "order": 56
     },
     {
       "id": "g26",
       "paymentMessage": "",
-      "order": 64,
+      "order": 57,
       "quantity": 1,
       "link": "",
       "totalShares": 0,
@@ -1006,14 +961,14 @@
       "link": "",
       "paymentMessage": "",
       "description": "",
-      "order": 65,
+      "order": 58,
       "totalShares": 0
     },
     {
       "id": "g25",
       "pixLink": "",
       "value": 120,
-      "order": 66,
+      "order": 59,
       "qrCode": "",
       "availableShares": 0,
       "coverUrl": "/gifts/mixer.jpg",
@@ -1036,7 +991,7 @@
       "availableShares": 0,
       "value": 600,
       "link": "",
-      "order": 67,
+      "order": 60,
       "paymentMessage": ""
     },
     {
@@ -1048,7 +1003,7 @@
       "availableShares": 0,
       "coverUrl": "/IMG_0528.jpeg",
       "paymentMessage": "",
-      "order": 68,
+      "order": 61,
       "pixLink": "",
       "link": "",
       "qrCode": "",
@@ -1062,7 +1017,7 @@
       "quantity": 1,
       "pixLink": "",
       "qrCode": "",
-      "order": 69,
+      "order": 62,
       "description": "",
       "availableShares": 0,
       "totalShares": 0,
@@ -1080,7 +1035,7 @@
       "value": 130,
       "quantity": 1,
       "qrCode": "",
-      "order": 70,
+      "order": 63,
       "coverUrl": "/IMG_0504.webp",
       "paymentMessage": ""
     },
@@ -1095,7 +1050,7 @@
       "link": "",
       "qrCode": "",
       "description": "",
-      "order": 71,
+      "order": 64,
       "totalShares": 0,
       "quantity": 1
     },
@@ -1104,7 +1059,7 @@
       "coverUrl": "https://i.pinimg.com/736x/60/8c/fa/608cfa2194fef2122f4818377d2e5da6.jpg",
       "value": 200,
       "paymentMessage": "",
-      "order": 72,
+      "order": 65,
       "pixLink": "",
       "quantity": 1,
       "link": "",
@@ -1127,7 +1082,7 @@
       "link": "",
       "pixLink": "",
       "paymentMessage": "",
-      "order": 73
+      "order": 66
     },
     {
       "id": "g-mesa-jantar",
@@ -1135,7 +1090,7 @@
       "paymentMessage": "",
       "description": "",
       "coverUrl": "/IMG_0517.jpeg",
-      "order": 74,
+      "order": 67,
       "pixLink": "",
       "qrCode": "",
       "quantity": 1,
@@ -1156,7 +1111,7 @@
       "pixLink": "",
       "value": 1800,
       "link": "",
-      "order": 76,
+      "order": 68,
       "availableShares": 0
     },
     {
@@ -1166,7 +1121,7 @@
       "totalShares": 0,
       "value": 145.67,
       "pixLink": "",
-      "order": 77,
+      "order": 69,
       "coverUrl": "https://blog.sivale.mx/hubfs/vales-de-gasolina-para-pymes.png",
       "link": "",
       "title": "Vale gasolina para o casamento",
@@ -1187,7 +1142,7 @@
       "paymentMessage": "",
       "value": 1600,
       "link": "",
-      "order": 78
+      "order": 70
     },
     {
       "id": "g-geladeira",
@@ -1202,7 +1157,7 @@
       "availableShares": 0,
       "value": 2400,
       "link": "",
-      "order": 79
+      "order": 71
     },
     {
       "id": "g-lava-seca",
@@ -1210,7 +1165,7 @@
       "value": 2200,
       "paymentMessage": "",
       "description": "",
-      "order": 80,
+      "order": 72,
       "coverUrl": "/IMG_0522.jpeg",
       "totalShares": 0,
       "qrCode": "",
@@ -1225,7 +1180,7 @@
       "description": "",
       "value": 249.71,
       "totalShares": 0,
-      "order": 81,
+      "order": 73,
       "pixLink": "",
       "coverUrl": "/uploads/admin_media-1796683654508-211151c1-75bd-4ec0-8fb4-61beb702e597.jpg",
       "link": "",
@@ -1233,6 +1188,21 @@
       "paymentMessage": "",
       "quantity": 1,
       "qrCode": ""
+    },
+    {
+      "id": "f-julius",
+      "title": "Desconto do Julius (se não comprar nada, o desconto é maior)",
+      "description": "",
+      "value": 75,
+      "coverUrl": "/IMG_0527.jpeg",
+      "link": "",
+      "qrCode": "",
+      "paymentMessage": "",
+      "totalShares": 0,
+      "availableShares": 0,
+      "quantity": 1,
+      "pixLink": "",
+      "order": 74
     }
   ],
   "songs": [],
