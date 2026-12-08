@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:22:45.336Z",
+  "updatedAt": "2026-12-08T12:22:45.344Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -680,6 +680,21 @@
       "availableShares": 0
     },
     {
+      "id": "g-geladeira",
+      "totalShares": 0,
+      "coverUrl": "https://d.fashiontimes.com/en/full/44622/2025-golden-globe-awards-red-carpet.jpg?w=900&f=a0838e22a146790f964fbd6428449e00",
+      "pixLink": "",
+      "link": "",
+      "description": "",
+      "availableShares": 0,
+      "value": 95,
+      "paymentMessage": "",
+      "title": "Amo vocês mas gastei quase todo meu dinheiro no look",
+      "order": 40,
+      "quantity": 1,
+      "qrCode": ""
+    },
+    {
       "id": "f-sabedoria",
       "link": "",
       "description": "",
@@ -692,7 +707,7 @@
       "qrCode": "",
       "pixLink": "",
       "title": "Cota para decisões sábias e zero pitacos",
-      "order": 40
+      "order": 41
     },
     {
       "id": "g25",
@@ -701,7 +716,7 @@
       "quantity": 1,
       "coverUrl": "https://down-br.img.susercontent.com/file/br-11134207-820mc-mmkwup1h6homff",
       "title": "Mixer ",
-      "order": 41,
+      "order": 42,
       "link": "",
       "description": "",
       "value": 120,
@@ -711,63 +726,48 @@
     },
     {
       "id": "f3",
-      "qrCode": "",
+      "coverUrl": "https://blog.sivale.mx/hubfs/vales-de-gasolina-para-pymes.png",
+      "pixLink": "",
       "availableShares": 0,
+      "qrCode": "",
+      "description": "",
       "title": "Vale gasolina para o casamento",
-      "order": 42,
+      "order": 43,
+      "link": "",
       "quantity": 1,
       "value": 145.67,
-      "coverUrl": "https://blog.sivale.mx/hubfs/vales-de-gasolina-para-pymes.png",
       "totalShares": 0,
-      "link": "",
-      "pixLink": "",
-      "paymentMessage": "",
-      "description": ""
-    },
-    {
-      "id": "g-geladeira",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "description": "",
-      "quantity": 1,
-      "pixLink": "",
-      "availableShares": 0,
-      "title": "Amo vocês mas gastei quase todo meu dinheiro no look",
-      "order": 43,
-      "coverUrl": "https://d.fashiontimes.com/en/full/44622/2025-golden-globe-awards-red-carpet.jpg?w=900&f=a0838e22a146790f964fbd6428449e00",
-      "link": "",
-      "value": 95,
-      "qrCode": ""
+      "paymentMessage": ""
     },
     {
       "id": "f15",
-      "paymentMessage": "",
+      "value": 249.71,
       "quantity": 1,
-      "pixLink": "",
+      "link": "",
       "title": "Vale 1 mês de streamings",
       "order": 44,
-      "coverUrl": "/uploads/admin_media-1796683654508-211151c1-75bd-4ec0-8fb4-61beb702e597.jpg",
-      "description": "",
       "totalShares": 0,
+      "paymentMessage": "",
       "qrCode": "",
-      "value": 249.71,
+      "pixLink": "",
       "availableShares": 0,
-      "link": ""
+      "coverUrl": "/uploads/admin_media-1796683654508-211151c1-75bd-4ec0-8fb4-61beb702e597.jpg",
+      "description": ""
     },
     {
       "id": "g21",
       "link": "",
-      "availableShares": 0,
       "totalShares": 0,
-      "paymentMessage": "",
-      "quantity": 1,
-      "description": "",
-      "value": 160,
-      "qrCode": "",
-      "pixLink": "",
-      "title": "Sanduicheira e grill",
       "coverUrl": "/gifts/sanduicheira-grill.jpg",
-      "order": 45
+      "paymentMessage": "",
+      "description": "",
+      "pixLink": "",
+      "value": 160,
+      "title": "Sanduicheira e grill",
+      "order": 45,
+      "availableShares": 0,
+      "qrCode": "",
+      "quantity": 1
     },
     {
       "id": "g42",
