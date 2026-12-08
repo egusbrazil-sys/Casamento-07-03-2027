@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T11:57:10.333Z",
+  "updatedAt": "2026-12-08T11:57:12.371Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -1010,6 +1010,21 @@
       "pixLink": ""
     },
     {
+      "id": "g-cama-bege",
+      "paymentMessage": "",
+      "coverUrl": "https://i.pinimg.com/736x/60/8c/fa/608cfa2194fef2122f4818377d2e5da6.jpg",
+      "availableShares": 8,
+      "value": 3000,
+      "totalShares": 8,
+      "description": "",
+      "link": "",
+      "order": 62,
+      "pixLink": "",
+      "qrCode": "",
+      "quantity": 1,
+      "title": "Ar condicionado para João não morrer voltando pra Barreiras "
+    },
+    {
       "id": "g24",
       "qrCode": "",
       "description": "",
@@ -1020,7 +1035,7 @@
       "link": "",
       "paymentMessage": "",
       "quantity": 1,
-      "order": 62,
+      "order": 63,
       "pixLink": "",
       "availableShares": 0
     },
@@ -1037,37 +1052,22 @@
       "link": "",
       "pixLink": "",
       "coverUrl": "/IMG_0504.webp",
-      "order": 63
-    },
-    {
-      "id": "g-cama-bege",
-      "pixLink": "",
-      "link": "",
-      "order": 64,
-      "quantity": 1,
-      "title": "Ar condicionado para João não morrer voltando pra Barreiras ",
-      "coverUrl": "https://i.pinimg.com/736x/60/8c/fa/608cfa2194fef2122f4818377d2e5da6.jpg",
-      "availableShares": 8,
-      "paymentMessage": "",
-      "description": "",
-      "totalShares": 8,
-      "qrCode": "",
-      "value": 3000
+      "order": 64
     },
     {
       "id": "g18b",
-      "title": "Cafeteira Espresso & Cappuccino",
-      "qrCode": "",
-      "coverUrl": "/IMG_0507.png",
-      "order": 65,
-      "availableShares": 0,
-      "description": "",
-      "totalShares": 0,
-      "quantity": 1,
-      "value": 480,
       "link": "",
+      "qrCode": "",
+      "paymentMessage": "",
+      "availableShares": 0,
       "pixLink": "",
-      "paymentMessage": ""
+      "value": 480,
+      "quantity": 1,
+      "coverUrl": "/IMG_0507.png",
+      "totalShares": 0,
+      "description": "",
+      "order": 65,
+      "title": "Cafeteira Espresso & Cappuccino"
     },
     {
       "id": "f4",
@@ -1191,18 +1191,18 @@
     },
     {
       "id": "f-julius",
+      "quantity": 1,
       "title": "Desconto do Julius (se não comprar nada, o desconto é maior)",
-      "description": "",
+      "paymentMessage": "",
+      "availableShares": 0,
+      "order": 74,
+      "pixLink": "",
       "value": 75,
-      "coverUrl": "/IMG_0527.jpeg",
       "link": "",
       "qrCode": "",
-      "paymentMessage": "",
       "totalShares": 0,
-      "availableShares": 0,
-      "quantity": 1,
-      "pixLink": "",
-      "order": 74
+      "description": "",
+      "coverUrl": "/IMG_0527.jpeg"
     }
   ],
   "songs": [],
