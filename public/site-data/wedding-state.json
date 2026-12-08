@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:17:35.953Z",
+  "updatedAt": "2026-12-08T12:17:37.795Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -350,6 +350,21 @@
       "link": ""
     },
     {
+      "id": "g27",
+      "value": 650,
+      "quantity": 1,
+      "qrCode": "",
+      "link": "",
+      "paymentMessage": "",
+      "title": "Micro-ondas",
+      "order": 18,
+      "pixLink": "",
+      "totalShares": 0,
+      "availableShares": 0,
+      "coverUrl": "https://a-static.mlcdn.com.br/1500x1500/micro-ondas-electrolux-mec41-31l-inox/magazineluiza/011338500/3eef5bbfd8f7bce84e5b530be753a0c6.jpg",
+      "description": ""
+    },
+    {
       "id": "gift-1796496974604",
       "pixLink": "",
       "coverUrl": "/gifts/filhos.jpg",
@@ -360,24 +375,9 @@
       "totalShares": 0,
       "value": 450,
       "title": "Cota para perguntar quando vem os filhos",
-      "order": 18,
+      "order": 19,
       "description": "",
       "availableShares": 0
-    },
-    {
-      "id": "g27",
-      "qrCode": "",
-      "quantity": 1,
-      "title": "Micro-ondas",
-      "order": 19,
-      "value": 650,
-      "availableShares": 0,
-      "totalShares": 0,
-      "paymentMessage": "",
-      "link": "",
-      "pixLink": "",
-      "description": "",
-      "coverUrl": "https://a-static.mlcdn.com.br/1500x1500/micro-ondas-electrolux-mec41-31l-inox/magazineluiza/011338500/3eef5bbfd8f7bce84e5b530be753a0c6.jpg"
     },
     {
       "id": "gift-1796495658091",
@@ -396,18 +396,18 @@
     },
     {
       "id": "gift-1796497069631",
+      "paymentMessage": "",
       "coverUrl": "/gifts/eu-sou-rica.jpg",
-      "order": 21,
-      "title": "EU SOU RICA",
       "availableShares": 0,
+      "link": "",
       "totalShares": 0,
       "value": 1500,
+      "title": "EU SOU RICA",
+      "order": 21,
       "pixLink": "",
-      "paymentMessage": "",
-      "description": "",
+      "quantity": 100,
       "qrCode": "",
-      "link": "",
-      "quantity": 100
+      "description": ""
     },
     {
       "id": "gift-1796495770427",
