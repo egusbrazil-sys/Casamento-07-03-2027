@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T11:59:50.607Z",
+  "updatedAt": "2026-12-08T11:59:50.609Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -800,11 +800,26 @@
       "link": ""
     },
     {
+      "id": "f4",
+      "pixLink": "",
+      "link": "",
+      "availableShares": 10,
+      "order": 48,
+      "title": "Ajuda na lua de mel",
+      "quantity": 0,
+      "paymentMessage": "",
+      "totalShares": 10,
+      "description": "",
+      "coverUrl": "https://1.bp.blogspot.com/-LlR-3jj5E84/XZ6btFvfjeI/AAAAAAABFSY/n-saMOhcaxAWaCf47vYE_W6bSXEXNvJmACLcBGAsYHQ/s1600/09%2B-%2BREBELDE%2B%25E2%2580%2593%2BTerceira%2BTemporada%2B%2528Parte%2B1%2529.png",
+      "qrCode": "",
+      "value": 3000
+    },
+    {
       "id": "g17",
       "paymentMessage": "",
       "pixLink": "",
       "title": "Frigideira comum antiaderente ",
-      "order": 48,
+      "order": 49,
       "quantity": 1,
       "value": 99,
       "totalShares": 0,
@@ -816,33 +831,18 @@
     },
     {
       "id": "g22",
-      "totalShares": 0,
-      "title": "Conjunto de mesa e cadeira ",
-      "description": "",
-      "paymentMessage": "",
-      "qrCode": "",
       "pixLink": "",
-      "quantity": 1,
-      "order": 49,
-      "coverUrl": "/IMG_0517.jpeg",
       "value": 800,
-      "link": "",
-      "availableShares": 0
-    },
-    {
-      "id": "f4",
-      "link": "",
-      "quantity": 0,
+      "availableShares": 0,
       "paymentMessage": "",
-      "value": 3000,
-      "totalShares": 10,
-      "description": "",
-      "pixLink": "",
-      "qrCode": "",
-      "availableShares": 10,
+      "quantity": 1,
+      "link": "",
       "order": 50,
-      "title": "Ajuda na lua de mel",
-      "coverUrl": "https://1.bp.blogspot.com/-LlR-3jj5E84/XZ6btFvfjeI/AAAAAAABFSY/n-saMOhcaxAWaCf47vYE_W6bSXEXNvJmACLcBGAsYHQ/s1600/09%2B-%2BREBELDE%2B%25E2%2580%2593%2BTerceira%2BTemporada%2B%2528Parte%2B1%2529.png"
+      "totalShares": 0,
+      "coverUrl": "/IMG_0517.jpeg",
+      "description": "",
+      "qrCode": "",
+      "title": "Conjunto de mesa e cadeira "
     },
     {
       "id": "g42",
