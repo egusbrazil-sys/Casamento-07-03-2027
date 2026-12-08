@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T10:50:52.035Z",
+  "updatedAt": "2026-12-08T10:50:55.309Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -336,18 +336,18 @@
     },
     {
       "id": "gift-1796495658091",
-      "description": "",
-      "coverUrl": "/IMG_0521.jpeg",
+      "paymentMessage": "",
+      "qrCode": "",
       "availableShares": 10,
+      "title": "Geladeira",
+      "value": 2000,
+      "quantity": 1,
+      "pixLink": "",
+      "link": "",
       "totalShares": 10,
       "order": 17,
-      "qrCode": "",
-      "quantity": 1,
-      "value": 2000,
-      "link": "",
-      "title": "Geladeira",
-      "pixLink": "",
-      "paymentMessage": ""
+      "description": "",
+      "coverUrl": "/IMG_0521.jpeg"
     },
     {
       "id": "gift-1796497069631",
@@ -365,21 +365,6 @@
       "availableShares": 0
     },
     {
-      "id": "f2",
-      "availableShares": 8,
-      "order": 19,
-      "link": "",
-      "paymentMessage": "",
-      "value": 4500,
-      "quantity": 1,
-      "title": "Robô aspirador (liberar Laianny e João)",
-      "qrCode": "",
-      "description": "",
-      "coverUrl": "/IMG_0515.jpeg",
-      "totalShares": 8,
-      "pixLink": ""
-    },
-    {
       "id": "gift-1796495770427",
       "paymentMessage": "",
       "description": "",
@@ -389,10 +374,25 @@
       "link": "",
       "availableShares": 15,
       "pixLink": "",
-      "order": 20,
+      "order": 19,
       "coverUrl": "/IMG_0522.jpeg",
       "quantity": 1,
       "value": 5000
+    },
+    {
+      "id": "f2",
+      "totalShares": 8,
+      "coverUrl": "/IMG_0515.jpeg",
+      "paymentMessage": "",
+      "description": "",
+      "order": 20,
+      "pixLink": "",
+      "qrCode": "",
+      "link": "",
+      "value": 4500,
+      "quantity": 1,
+      "title": "Robô aspirador (liberar Laianny e João)",
+      "availableShares": 8
     },
     {
       "id": "f16",
