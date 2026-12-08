@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:16:43.938Z",
+  "updatedAt": "2026-12-08T12:16:46.508Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -845,10 +845,25 @@
       "availableShares": 0
     },
     {
+      "id": "g27",
+      "coverUrl": "https://a-static.mlcdn.com.br/1500x1500/micro-ondas-electrolux-mec41-31l-inox/magazineluiza/011338500/3eef5bbfd8f7bce84e5b530be753a0c6.jpg",
+      "pixLink": "",
+      "totalShares": 0,
+      "availableShares": 0,
+      "title": "Micro-ondas",
+      "order": 51,
+      "paymentMessage": "",
+      "link": "",
+      "qrCode": "",
+      "value": 650,
+      "quantity": 1,
+      "description": ""
+    },
+    {
       "id": "g2",
       "quantity": 1,
       "title": "Pano de prato bordado",
-      "order": 51,
+      "order": 52,
       "value": 25,
       "pixLink": "",
       "availableShares": 0,
@@ -858,21 +873,6 @@
       "coverUrl": "https://i.pinimg.com/originals/07/51/b7/0751b7ad57c175528c60326ce4886de6.jpg",
       "description": "",
       "paymentMessage": ""
-    },
-    {
-      "id": "g27",
-      "quantity": 1,
-      "title": "Micro-ondas",
-      "order": 52,
-      "value": 650,
-      "pixLink": "",
-      "availableShares": 0,
-      "paymentMessage": "",
-      "qrCode": "",
-      "link": "",
-      "description": "",
-      "coverUrl": "https://a-static.mlcdn.com.br/1500x1500/micro-ondas-electrolux-mec41-31l-inox/magazineluiza/011338500/3eef5bbfd8f7bce84e5b530be753a0c6.jpg",
-      "totalShares": 0
     },
     {
       "id": "g13",
@@ -891,18 +891,18 @@
     },
     {
       "id": "g11",
-      "totalShares": 0,
       "quantity": 1,
-      "value": 80,
-      "link": "",
-      "title": "Panela de pressão ",
-      "order": 54,
-      "description": "",
-      "availableShares": 0,
-      "paymentMessage": "",
       "qrCode": "",
       "pixLink": "",
-      "coverUrl": "https://http2.mlstatic.com/D_Q_NP_2X_650785-MLA117400925952_102026-AB.webp"
+      "title": "Panela de pressão ",
+      "order": 54,
+      "value": 80,
+      "paymentMessage": "",
+      "totalShares": 0,
+      "link": "",
+      "availableShares": 0,
+      "coverUrl": "https://http2.mlstatic.com/D_Q_NP_2X_650785-MLA117400925952_102026-AB.webp",
+      "description": ""
     },
     {
       "id": "g4",
