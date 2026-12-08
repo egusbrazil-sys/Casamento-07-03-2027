@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:12:35.733Z",
+  "updatedAt": "2026-12-08T12:12:37.648Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -681,32 +681,32 @@
     },
     {
       "id": "g25",
+      "paymentMessage": "",
+      "description": "",
+      "coverUrl": "https://down-br.img.susercontent.com/file/br-11134207-820mc-mmkwup1h6homff",
+      "pixLink": "",
       "totalShares": 0,
+      "qrCode": "",
       "link": "",
       "availableShares": 0,
-      "coverUrl": "https://down-br.img.susercontent.com/file/br-11134207-820mc-mmkwup1h6homff",
-      "qrCode": "",
-      "description": "",
       "value": 120,
-      "paymentMessage": "",
-      "quantity": 1,
-      "pixLink": "",
       "title": "Mixer ",
-      "order": 40
+      "order": 40,
+      "quantity": 1
     },
     {
       "id": "gift-1796495981330",
-      "coverUrl": "/gifts/abajur.jpg",
-      "pixLink": "",
-      "totalShares": 0,
-      "description": "",
       "link": "",
+      "totalShares": 0,
+      "quantity": 1,
+      "pixLink": "",
       "paymentMessage": "",
+      "description": "",
       "qrCode": "",
       "value": 70,
       "availableShares": 0,
+      "coverUrl": "/gifts/abajur.jpg",
       "title": "Abajur",
-      "quantity": 1,
       "order": 41
     },
     {
@@ -980,6 +980,21 @@
       "quantity": 1
     },
     {
+      "id": "g21",
+      "coverUrl": "/gifts/sanduicheira-grill.jpg",
+      "availableShares": 0,
+      "paymentMessage": "",
+      "totalShares": 0,
+      "title": "Sanduicheira e grill",
+      "order": 60,
+      "link": "",
+      "qrCode": "",
+      "description": "",
+      "value": 160,
+      "quantity": 1,
+      "pixLink": ""
+    },
+    {
       "id": "g19",
       "totalShares": 0,
       "paymentMessage": "",
@@ -988,26 +1003,11 @@
       "quantity": 1,
       "pixLink": "",
       "title": "Kit de formas de bolo ",
-      "order": 60,
+      "order": 61,
       "coverUrl": "https://product-hub-prd.madeiramadeira.com.br/801669728/images/555aa398-694b-4caf-9976-bce6ae956bbb81b16f43a7914be9f851480535.jpg",
       "qrCode": "",
       "value": 125,
       "link": ""
-    },
-    {
-      "id": "g21",
-      "coverUrl": "/gifts/sanduicheira-grill.jpg",
-      "availableShares": 0,
-      "paymentMessage": "",
-      "totalShares": 0,
-      "title": "Sanduicheira e grill",
-      "order": 61,
-      "link": "",
-      "qrCode": "",
-      "description": "",
-      "value": 160,
-      "quantity": 1,
-      "pixLink": ""
     },
     {
       "id": "g16",
