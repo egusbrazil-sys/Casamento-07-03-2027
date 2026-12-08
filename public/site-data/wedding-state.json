@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:17:33.629Z",
+  "updatedAt": "2026-12-08T12:17:35.953Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -365,8 +365,23 @@
       "availableShares": 0
     },
     {
-      "id": "gift-1796495658091",
+      "id": "g27",
+      "qrCode": "",
+      "quantity": 1,
+      "title": "Micro-ondas",
       "order": 19,
+      "value": 650,
+      "availableShares": 0,
+      "totalShares": 0,
+      "paymentMessage": "",
+      "link": "",
+      "pixLink": "",
+      "description": "",
+      "coverUrl": "https://a-static.mlcdn.com.br/1500x1500/micro-ondas-electrolux-mec41-31l-inox/magazineluiza/011338500/3eef5bbfd8f7bce84e5b530be753a0c6.jpg"
+    },
+    {
+      "id": "gift-1796495658091",
+      "order": 20,
       "title": "Geladeira",
       "pixLink": "",
       "value": 2000,
@@ -378,21 +393,6 @@
       "description": "",
       "paymentMessage": "",
       "totalShares": 10
-    },
-    {
-      "id": "g27",
-      "link": "",
-      "coverUrl": "https://a-static.mlcdn.com.br/1500x1500/micro-ondas-electrolux-mec41-31l-inox/magazineluiza/011338500/3eef5bbfd8f7bce84e5b530be753a0c6.jpg",
-      "paymentMessage": "",
-      "value": 650,
-      "totalShares": 0,
-      "quantity": 1,
-      "description": "",
-      "title": "Micro-ondas",
-      "pixLink": "",
-      "order": 20,
-      "qrCode": "",
-      "availableShares": 0
     },
     {
       "id": "gift-1796497069631",
@@ -411,18 +411,18 @@
     },
     {
       "id": "gift-1796495770427",
-      "description": "",
-      "link": "",
-      "totalShares": 15,
-      "quantity": 1,
-      "qrCode": "",
-      "coverUrl": "/IMG_0522.jpeg",
-      "pixLink": "",
-      "value": 5000,
-      "order": 22,
       "title": "Máquina de lavar",
-      "availableShares": 15,
-      "paymentMessage": ""
+      "order": 22,
+      "value": 5000,
+      "pixLink": "",
+      "coverUrl": "/IMG_0522.jpeg",
+      "link": "",
+      "qrCode": "",
+      "paymentMessage": "",
+      "quantity": 1,
+      "totalShares": 15,
+      "description": "",
+      "availableShares": 15
     },
     {
       "id": "f16",
