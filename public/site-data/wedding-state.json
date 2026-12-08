@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:21:50.402Z",
+  "updatedAt": "2026-12-08T12:21:52.698Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -1130,34 +1130,34 @@
       "coverUrl": "/IMG_0517.jpeg"
     },
     {
+      "id": "g-geladeira",
+      "title": "Amo vocês mas gastei quase todo meu dinheiro no look",
+      "order": 70,
+      "description": "",
+      "totalShares": 0,
+      "pixLink": "",
+      "quantity": 1,
+      "value": 95,
+      "availableShares": 0,
+      "qrCode": "",
+      "coverUrl": "https://d.fashiontimes.com/en/full/44622/2025-golden-globe-awards-red-carpet.jpg?w=900&f=a0838e22a146790f964fbd6428449e00",
+      "link": "",
+      "paymentMessage": ""
+    },
+    {
       "id": "g-sofa",
       "totalShares": 0,
       "value": 1800,
       "coverUrl": "/IMG_0523.png",
       "link": "",
       "title": "Sofá retrátil dos sonhos",
-      "order": 70,
+      "order": 71,
       "description": "",
       "qrCode": "",
       "pixLink": "",
       "paymentMessage": "",
       "availableShares": 0,
       "quantity": 1
-    },
-    {
-      "id": "g-geladeira",
-      "title": "Amo vocês mas gastei quase todo meu dinheiro no look",
-      "description": "",
-      "value": 95,
-      "coverUrl": "https://d.fashiontimes.com/en/full/44622/2025-golden-globe-awards-red-carpet.jpg?w=900&f=a0838e22a146790f964fbd6428449e00",
-      "link": "",
-      "qrCode": "",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "availableShares": 0,
-      "quantity": 1,
-      "pixLink": "",
-      "order": 71
     },
     {
       "id": "g-cama-box",
@@ -1191,18 +1191,18 @@
     },
     {
       "id": "f-julius",
-      "title": "Desconto do Julius (se não comprar nada, o desconto é maior)",
-      "description": "",
-      "value": 75,
-      "coverUrl": "/IMG_0527.jpeg",
-      "link": "",
-      "qrCode": "",
-      "paymentMessage": "",
-      "totalShares": 0,
       "availableShares": 0,
-      "quantity": 1,
+      "coverUrl": "/IMG_0527.jpeg",
+      "description": "",
+      "link": "",
+      "order": 74,
+      "paymentMessage": "",
       "pixLink": "",
-      "order": 74
+      "qrCode": "",
+      "quantity": 1,
+      "title": "Desconto do Julius (se não comprar nada, o desconto é maior)",
+      "totalShares": 0,
+      "value": 75
     }
   ],
   "songs": [],
