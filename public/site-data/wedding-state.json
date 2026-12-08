@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:15:36.280Z",
+  "updatedAt": "2026-12-08T12:15:38.198Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -741,33 +741,33 @@
     },
     {
       "id": "g42",
-      "quantity": 1,
+      "coverUrl": "/IMG_0524.jpeg",
+      "availableShares": 0,
       "pixLink": "",
-      "value": 550,
       "qrCode": "",
       "title": "Batedeira planetária",
-      "link": "",
       "order": 44,
       "description": "",
+      "quantity": 1,
+      "link": "",
       "paymentMessage": "",
-      "availableShares": 0,
-      "coverUrl": "/IMG_0524.jpeg",
-      "totalShares": 0
+      "totalShares": 0,
+      "value": 550
     },
     {
       "id": "gift-1796495981330",
-      "qrCode": "",
+      "coverUrl": "/gifts/abajur.jpg",
+      "availableShares": 0,
       "pixLink": "",
-      "paymentMessage": "",
+      "qrCode": "",
       "title": "Abajur",
       "order": 45,
-      "value": 70,
-      "coverUrl": "/gifts/abajur.jpg",
-      "totalShares": 0,
-      "link": "",
+      "description": "",
       "quantity": 1,
-      "availableShares": 0,
-      "description": ""
+      "link": "",
+      "paymentMessage": "",
+      "totalShares": 0,
+      "value": 70
     },
     {
       "id": "gift-1796496138574",
@@ -905,26 +905,11 @@
       "availableShares": 0
     },
     {
-      "id": "g11",
-      "link": "",
-      "value": 80,
-      "totalShares": 0,
-      "qrCode": "",
-      "coverUrl": "https://http2.mlstatic.com/D_Q_NP_2X_650785-MLA117400925952_102026-AB.webp",
-      "description": "",
-      "title": "Panela de pressão ",
-      "order": 55,
-      "quantity": 1,
-      "pixLink": "",
-      "paymentMessage": "",
-      "availableShares": 0
-    },
-    {
       "id": "g8",
       "paymentMessage": "",
       "qrCode": "",
       "title": "Kit de taças ",
-      "order": 56,
+      "order": 55,
       "description": "",
       "value": 120,
       "coverUrl": "/IMG_0490.webp",
@@ -933,6 +918,21 @@
       "availableShares": 0,
       "pixLink": "",
       "link": ""
+    },
+    {
+      "id": "g11",
+      "link": "",
+      "value": 80,
+      "totalShares": 0,
+      "qrCode": "",
+      "coverUrl": "https://http2.mlstatic.com/D_Q_NP_2X_650785-MLA117400925952_102026-AB.webp",
+      "description": "",
+      "title": "Panela de pressão ",
+      "order": 56,
+      "quantity": 1,
+      "pixLink": "",
+      "paymentMessage": "",
+      "availableShares": 0
     },
     {
       "id": "g14",
