@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:07:24.651Z",
+  "updatedAt": "2026-12-08T12:07:37.948Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -681,17 +681,17 @@
     },
     {
       "id": "g25",
-      "value": 120,
-      "qrCode": "",
-      "link": "",
-      "coverUrl": "https://down-br.img.susercontent.com/file/br-11134207-820mc-mmkwup1h6homff",
+      "availableShares": 0,
       "title": "Mixer ",
       "order": 40,
-      "availableShares": 0,
-      "quantity": 1,
-      "pixLink": "",
-      "description": "",
+      "value": 120,
       "paymentMessage": "",
+      "pixLink": "",
+      "quantity": 1,
+      "qrCode": "",
+      "description": "",
+      "coverUrl": "https://down-br.img.susercontent.com/file/br-11134207-820mc-mmkwup1h6homff",
+      "link": "",
       "totalShares": 0
     },
     {
@@ -711,18 +711,18 @@
     },
     {
       "id": "gift-1796496180954",
-      "link": "",
       "value": 140,
-      "paymentMessage": "",
       "pixLink": "",
-      "quantity": 1,
-      "title": "Tapete",
-      "order": 42,
+      "coverUrl": "/gifts/tapete.jpg",
       "availableShares": 0,
       "qrCode": "",
-      "coverUrl": "/gifts/tapete.jpg",
-      "description": "",
-      "totalShares": 0
+      "paymentMessage": "",
+      "link": "",
+      "title": "Tapete",
+      "order": 42,
+      "totalShares": 0,
+      "quantity": 1,
+      "description": ""
     },
     {
       "id": "gift-1796496243954",
@@ -1100,21 +1100,6 @@
       "title": "Mesa de jantar 4 cadeiras"
     },
     {
-      "id": "g-sofa",
-      "quantity": 1,
-      "value": 1800,
-      "description": "",
-      "qrCode": "",
-      "link": "",
-      "order": 68,
-      "title": "Sofá retrátil dos sonhos",
-      "totalShares": 0,
-      "paymentMessage": "",
-      "pixLink": "",
-      "availableShares": 0,
-      "coverUrl": "/IMG_0523.png"
-    },
-    {
       "id": "f3",
       "totalShares": 0,
       "availableShares": 0,
@@ -1122,12 +1107,27 @@
       "pixLink": "",
       "quantity": 1,
       "title": "Vale gasolina para o casamento",
-      "order": 69,
+      "order": 68,
       "paymentMessage": "",
       "coverUrl": "https://blog.sivale.mx/hubfs/vales-de-gasolina-para-pymes.png",
       "qrCode": "",
       "value": 145.67,
       "link": ""
+    },
+    {
+      "id": "g-sofa",
+      "quantity": 1,
+      "value": 1800,
+      "description": "",
+      "qrCode": "",
+      "link": "",
+      "order": 69,
+      "title": "Sofá retrátil dos sonhos",
+      "totalShares": 0,
+      "paymentMessage": "",
+      "pixLink": "",
+      "availableShares": 0,
+      "coverUrl": "/IMG_0523.png"
     },
     {
       "id": "g-cama-box",
