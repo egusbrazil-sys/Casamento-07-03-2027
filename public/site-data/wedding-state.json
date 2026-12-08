@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:18:10.249Z",
+  "updatedAt": "2026-12-08T12:18:13.941Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -246,18 +246,18 @@
     },
     {
       "id": "f7",
-      "totalShares": 100,
-      "availableShares": 100,
-      "description": "",
-      "coverUrl": "/gifts/so-nao-dei-nada.jpg",
-      "pixLink": "",
       "link": "",
-      "title": "Só para não dizer que não dei nada",
-      "quantity": 1,
-      "order": 11,
-      "qrCode": "",
       "value": 8300,
-      "paymentMessage": ""
+      "paymentMessage": "",
+      "qrCode": "",
+      "availableShares": 100,
+      "coverUrl": "/gifts/so-nao-dei-nada.jpg",
+      "title": "Só para não dizer que não dei nada",
+      "order": 11,
+      "quantity": 1,
+      "pixLink": "",
+      "description": "",
+      "totalShares": 100
     },
     {
       "id": "gift-1796495592203",
@@ -276,18 +276,18 @@
     },
     {
       "id": "gift-1796495532528",
+      "quantity": 1,
+      "description": "",
+      "totalShares": 0,
+      "qrCode": "",
+      "paymentMessage": "",
+      "availableShares": 0,
+      "title": "Triturador",
+      "order": 13,
+      "pixLink": "",
       "coverUrl": "/uploads/admin_media-1796667841803-75525684-cc2b-4f7f-af5a-3b8f4b797631.webp",
       "link": "",
-      "value": 89,
-      "description": "",
-      "title": "Triturador",
-      "paymentMessage": "",
-      "order": 13,
-      "totalShares": 0,
-      "quantity": 1,
-      "pixLink": "",
-      "availableShares": 0,
-      "qrCode": ""
+      "value": 89
     },
     {
       "id": "gift-1796497094877",
@@ -305,21 +305,6 @@
       "availableShares": 5
     },
     {
-      "id": "g18",
-      "paymentMessage": "",
-      "coverUrl": "/IMG_0488.webp",
-      "title": "Liquidificador ",
-      "order": 15,
-      "availableShares": 0,
-      "totalShares": 0,
-      "quantity": 1,
-      "qrCode": "",
-      "description": "",
-      "value": 150,
-      "link": "",
-      "pixLink": ""
-    },
-    {
       "id": "g-cama-bege",
       "availableShares": 8,
       "coverUrl": "https://i.pinimg.com/736x/60/8c/fa/608cfa2194fef2122f4818377d2e5da6.jpg",
@@ -330,9 +315,24 @@
       "value": 3000,
       "pixLink": "",
       "title": "Ar condicionado para João não morrer voltando pra Barreiras ",
-      "order": 16,
+      "order": 15,
       "quantity": 1,
       "totalShares": 8
+    },
+    {
+      "id": "g18",
+      "paymentMessage": "",
+      "coverUrl": "/IMG_0488.webp",
+      "title": "Liquidificador ",
+      "order": 16,
+      "availableShares": 0,
+      "totalShares": 0,
+      "quantity": 1,
+      "qrCode": "",
+      "description": "",
+      "value": 150,
+      "link": "",
+      "pixLink": ""
     },
     {
       "id": "g1",
