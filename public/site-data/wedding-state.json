@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:13:21.548Z",
+  "updatedAt": "2026-12-08T12:13:23.717Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -920,9 +920,24 @@
       "quantity": 1
     },
     {
+      "id": "g21",
+      "coverUrl": "/gifts/sanduicheira-grill.jpg",
+      "paymentMessage": "",
+      "link": "",
+      "value": 160,
+      "totalShares": 0,
+      "quantity": 1,
+      "availableShares": 0,
+      "title": "Sanduicheira e grill",
+      "description": "",
+      "order": 56,
+      "pixLink": "",
+      "qrCode": ""
+    },
+    {
       "id": "g22",
       "title": "Conjunto de mesa e cadeira ",
-      "order": 56,
+      "order": 57,
       "coverUrl": "/IMG_0517.jpeg",
       "pixLink": "",
       "qrCode": "",
@@ -933,21 +948,6 @@
       "paymentMessage": "",
       "quantity": 1,
       "link": ""
-    },
-    {
-      "id": "g21",
-      "quantity": 1,
-      "link": "",
-      "value": 160,
-      "availableShares": 0,
-      "title": "Sanduicheira e grill",
-      "order": 57,
-      "totalShares": 0,
-      "qrCode": "",
-      "coverUrl": "/gifts/sanduicheira-grill.jpg",
-      "pixLink": "",
-      "paymentMessage": "",
-      "description": ""
     },
     {
       "id": "g42",
@@ -966,18 +966,18 @@
     },
     {
       "id": "g7",
-      "quantity": 1,
-      "qrCode": "",
-      "availableShares": 0,
+      "value": 50,
+      "link": "",
       "title": "Cabides de veludo (kit)",
       "order": 59,
+      "quantity": 1,
+      "availableShares": 0,
       "description": "",
-      "paymentMessage": "",
-      "pixLink": "",
       "coverUrl": "/IMG_0494.jpeg",
-      "value": 50,
-      "totalShares": 0,
-      "link": ""
+      "qrCode": "",
+      "pixLink": "",
+      "paymentMessage": "",
+      "totalShares": 0
     },
     {
       "id": "g9",
