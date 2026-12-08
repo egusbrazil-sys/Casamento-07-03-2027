@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T10:50:34.396Z",
+  "updatedAt": "2026-12-08T10:50:36.960Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -275,25 +275,10 @@
       "value": 1000
     },
     {
-      "id": "f2",
-      "quantity": 1,
-      "title": "Robô aspirador (liberar Laianny e João)",
-      "qrCode": "",
-      "pixLink": "",
-      "link": "",
-      "paymentMessage": "",
-      "coverUrl": "/IMG_0515.jpeg",
-      "availableShares": 8,
-      "order": 13,
-      "totalShares": 8,
-      "value": 4500,
-      "description": ""
-    },
-    {
       "id": "gift-1796495592203",
       "coverUrl": "/gifts/espelho.jpg",
       "description": "",
-      "order": 14,
+      "order": 13,
       "link": "",
       "totalShares": 0,
       "availableShares": 0,
@@ -303,6 +288,21 @@
       "title": "Espelho",
       "qrCode": "",
       "pixLink": ""
+    },
+    {
+      "id": "f2",
+      "quantity": 1,
+      "title": "Robô aspirador (liberar Laianny e João)",
+      "qrCode": "",
+      "pixLink": "",
+      "link": "",
+      "paymentMessage": "",
+      "coverUrl": "/IMG_0515.jpeg",
+      "availableShares": 8,
+      "order": 14,
+      "totalShares": 8,
+      "value": 4500,
+      "description": ""
     },
     {
       "id": "g1",
@@ -1191,18 +1191,18 @@
     },
     {
       "id": "f-julius",
-      "title": "Desconto do Julius (se não comprar nada, o desconto é maior)",
-      "description": "",
-      "value": 75,
-      "coverUrl": "/IMG_0527.jpeg",
-      "link": "",
-      "qrCode": "",
-      "paymentMessage": "",
-      "totalShares": 0,
       "availableShares": 0,
-      "quantity": 1,
+      "coverUrl": "/IMG_0527.jpeg",
+      "description": "",
+      "link": "",
+      "order": 74,
+      "paymentMessage": "",
       "pixLink": "",
-      "order": 74
+      "qrCode": "",
+      "quantity": 1,
+      "title": "Desconto do Julius (se não comprar nada, o desconto é maior)",
+      "totalShares": 0,
+      "value": 75
     }
   ],
   "songs": [],
