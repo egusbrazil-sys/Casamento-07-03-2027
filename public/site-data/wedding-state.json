@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:11:18.174Z",
+  "updatedAt": "2026-12-08T12:11:31.505Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -261,33 +261,33 @@
     },
     {
       "id": "gift-1796495592203",
-      "availableShares": 0,
-      "paymentMessage": "",
-      "link": "",
-      "quantity": 1,
       "value": 180,
+      "availableShares": 0,
+      "pixLink": "",
       "totalShares": 0,
-      "coverUrl": "/gifts/espelho.jpg",
-      "description": "",
+      "paymentMessage": "",
       "qrCode": "",
+      "link": "",
       "title": "Espelho",
+      "description": "",
       "order": 12,
-      "pixLink": ""
+      "coverUrl": "/gifts/espelho.jpg",
+      "quantity": 1
     },
     {
       "id": "gift-1796497094877",
-      "order": 13,
-      "title": "Ajuda no aluguel ",
-      "paymentMessage": "",
-      "description": "",
-      "totalShares": 5,
-      "value": 1000,
-      "coverUrl": "https://aventurasnahistoria.com.br/wp-content/uploads/entretenimento/chaves_1.jpg",
-      "qrCode": "",
       "quantity": 1,
-      "availableShares": 5,
+      "link": "",
+      "qrCode": "",
+      "value": 1000,
       "pixLink": "",
-      "link": ""
+      "description": "",
+      "title": "Ajuda no aluguel ",
+      "order": 13,
+      "totalShares": 5,
+      "coverUrl": "https://aventurasnahistoria.com.br/wp-content/uploads/entretenimento/chaves_1.jpg",
+      "paymentMessage": "",
+      "availableShares": 5
     },
     {
       "id": "g18",
@@ -1010,21 +1010,6 @@
       "pixLink": ""
     },
     {
-      "id": "g5",
-      "coverUrl": "/IMG_0496.jpeg",
-      "paymentMessage": "",
-      "availableShares": 0,
-      "pixLink": "",
-      "totalShares": 0,
-      "link": "",
-      "title": "Porta tempero",
-      "order": 62,
-      "qrCode": "",
-      "value": 40,
-      "quantity": 1,
-      "description": ""
-    },
-    {
       "id": "g26",
       "value": 500,
       "description": "",
@@ -1033,11 +1018,26 @@
       "pixLink": "",
       "totalShares": 0,
       "title": "Panela de pressão elétrica ",
-      "order": 63,
+      "order": 62,
       "paymentMessage": "",
       "availableShares": 0,
       "coverUrl": "/gifts/panela-pressao.jpg",
       "qrCode": ""
+    },
+    {
+      "id": "g5",
+      "coverUrl": "/IMG_0496.jpeg",
+      "paymentMessage": "",
+      "availableShares": 0,
+      "pixLink": "",
+      "totalShares": 0,
+      "link": "",
+      "title": "Porta tempero",
+      "order": 63,
+      "qrCode": "",
+      "value": 40,
+      "quantity": 1,
+      "description": ""
     },
     {
       "id": "g23",
