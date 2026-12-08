@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:14:30.326Z",
+  "updatedAt": "2026-12-08T12:14:32.516Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -710,9 +710,24 @@
       "totalShares": 0
     },
     {
+      "id": "gift-1796495981330",
+      "quantity": 1,
+      "value": 70,
+      "title": "Abajur",
+      "order": 42,
+      "link": "",
+      "totalShares": 0,
+      "qrCode": "",
+      "coverUrl": "/gifts/abajur.jpg",
+      "pixLink": "",
+      "availableShares": 0,
+      "paymentMessage": "",
+      "description": ""
+    },
+    {
       "id": "g21",
       "title": "Sanduicheira e grill",
-      "order": 42,
+      "order": 43,
       "coverUrl": "/gifts/sanduicheira-grill.jpg",
       "pixLink": "",
       "availableShares": 0,
@@ -725,34 +740,19 @@
       "quantity": 1
     },
     {
-      "id": "gift-1796495981330",
-      "availableShares": 0,
-      "quantity": 1,
-      "qrCode": "",
-      "totalShares": 0,
-      "title": "Abajur",
-      "order": 43,
-      "paymentMessage": "",
-      "pixLink": "",
-      "value": 70,
-      "link": "",
-      "coverUrl": "/gifts/abajur.jpg",
-      "description": ""
-    },
-    {
       "id": "g42",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "quantity": 1,
-      "description": "",
-      "pixLink": "",
-      "link": "",
-      "availableShares": 0,
-      "value": 550,
       "title": "Batedeira planetária",
       "order": 44,
       "coverUrl": "/IMG_0524.jpeg",
-      "qrCode": ""
+      "value": 550,
+      "qrCode": "",
+      "link": "",
+      "description": "",
+      "availableShares": 0,
+      "totalShares": 0,
+      "pixLink": "",
+      "paymentMessage": "",
+      "quantity": 1
     },
     {
       "id": "gift-1796496138574",
