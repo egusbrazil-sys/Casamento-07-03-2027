@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:21:42.281Z",
-  "reason": "gift_save",
+  "updatedAt": "2026-12-08T12:21:50.402Z",
+  "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -755,21 +755,6 @@
       "order": 44
     },
     {
-      "id": "rec-penteadeira",
-      "coverUrl": "/gifts/penteadeira.webp",
-      "pixLink": "",
-      "paymentMessage": "",
-      "link": "",
-      "qrCode": "",
-      "value": 350,
-      "description": "",
-      "title": "Penteadeira",
-      "order": 44,
-      "totalShares": 0,
-      "quantity": 1,
-      "availableShares": 0
-    },
-    {
       "id": "g42",
       "value": 550,
       "description": "",
@@ -905,21 +890,6 @@
       "paymentMessage": ""
     },
     {
-      "id": "rec-raque-tv",
-      "totalShares": 0,
-      "link": "",
-      "coverUrl": "/gifts/raque-tv.jpg",
-      "description": "",
-      "qrCode": "",
-      "value": 250,
-      "availableShares": 0,
-      "quantity": 1,
-      "paymentMessage": "",
-      "pixLink": "",
-      "order": 53,
-      "title": "Raque de televisão"
-    },
-    {
       "id": "g11",
       "quantity": 1,
       "qrCode": "",
@@ -1023,21 +993,6 @@
       "coverUrl": "/IMG_0494.jpeg",
       "link": "",
       "availableShares": 0
-    },
-    {
-      "id": "rec-aluguel",
-      "quantity": 1,
-      "paymentMessage": "",
-      "qrCode": "",
-      "description": "",
-      "link": "",
-      "availableShares": 0,
-      "order": 60,
-      "title": "Ajuda no aluguel",
-      "pixLink": "",
-      "value": 100,
-      "coverUrl": "/gifts/aluguel.webp",
-      "totalShares": 0
     },
     {
       "id": "g9",
@@ -1190,21 +1145,6 @@
       "quantity": 1
     },
     {
-      "id": "g-cama-box",
-      "totalShares": 0,
-      "pixLink": "",
-      "description": "",
-      "link": "",
-      "quantity": 1,
-      "qrCode": "",
-      "availableShares": 0,
-      "value": 1600,
-      "paymentMessage": "",
-      "coverUrl": "/IMG_0516.jpeg",
-      "title": "Cama box casal com colchão",
-      "order": 71
-    },
-    {
       "id": "g-geladeira",
       "title": "Amo vocês mas gastei quase todo meu dinheiro no look",
       "description": "",
@@ -1217,6 +1157,21 @@
       "availableShares": 0,
       "quantity": 1,
       "pixLink": "",
+      "order": 71
+    },
+    {
+      "id": "g-cama-box",
+      "totalShares": 0,
+      "pixLink": "",
+      "description": "",
+      "link": "",
+      "quantity": 1,
+      "qrCode": "",
+      "availableShares": 0,
+      "value": 1600,
+      "paymentMessage": "",
+      "coverUrl": "/IMG_0516.jpeg",
+      "title": "Cama box casal com colchão",
       "order": 72
     },
     {
@@ -1233,6 +1188,21 @@
       "coverUrl": "/IMG_0522.jpeg",
       "link": "",
       "description": ""
+    },
+    {
+      "id": "f-julius",
+      "title": "Desconto do Julius (se não comprar nada, o desconto é maior)",
+      "description": "",
+      "value": 75,
+      "coverUrl": "/IMG_0527.jpeg",
+      "link": "",
+      "qrCode": "",
+      "paymentMessage": "",
+      "totalShares": 0,
+      "availableShares": 0,
+      "quantity": 1,
+      "pixLink": "",
+      "order": 74
     }
   ],
   "songs": [],
