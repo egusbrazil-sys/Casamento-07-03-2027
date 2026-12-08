@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T11:57:50.296Z",
+  "updatedAt": "2026-12-08T11:57:52.067Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -500,6 +500,21 @@
       "totalShares": 8
     },
     {
+      "id": "g-cama-bege",
+      "coverUrl": "https://i.pinimg.com/736x/60/8c/fa/608cfa2194fef2122f4818377d2e5da6.jpg",
+      "paymentMessage": "",
+      "title": "Ar condicionado para João não morrer voltando pra Barreiras ",
+      "order": 28,
+      "availableShares": 8,
+      "value": 3000,
+      "totalShares": 8,
+      "description": "",
+      "pixLink": "",
+      "link": "",
+      "qrCode": "",
+      "quantity": 1
+    },
+    {
       "id": "f14",
       "paymentMessage": "",
       "availableShares": 0,
@@ -507,27 +522,12 @@
       "title": "Primeira ida ao supermercado juntos",
       "qrCode": "",
       "pixLink": "",
-      "order": 28,
+      "order": 29,
       "value": 624.28,
       "link": "",
       "totalShares": 0,
       "description": "",
       "quantity": 1
-    },
-    {
-      "id": "g-cama-bege",
-      "link": "",
-      "qrCode": "",
-      "quantity": 1,
-      "paymentMessage": "",
-      "value": 3000,
-      "totalShares": 8,
-      "description": "",
-      "order": 29,
-      "coverUrl": "https://i.pinimg.com/736x/60/8c/fa/608cfa2194fef2122f4818377d2e5da6.jpg",
-      "title": "Ar condicionado para João não morrer voltando pra Barreiras ",
-      "availableShares": 8,
-      "pixLink": ""
     },
     {
       "id": "gift-1796496050811",
@@ -561,18 +561,18 @@
     },
     {
       "id": "gift-1796495981330",
+      "coverUrl": "/gifts/abajur.jpg",
       "paymentMessage": "",
       "title": "Abajur",
       "order": 32,
-      "pixLink": "",
       "availableShares": 0,
-      "qrCode": "",
-      "quantity": 1,
       "value": 70,
-      "coverUrl": "/gifts/abajur.jpg",
       "totalShares": 0,
       "description": "",
-      "link": ""
+      "pixLink": "",
+      "link": "",
+      "qrCode": "",
+      "quantity": 1
     },
     {
       "id": "f-abraco",
