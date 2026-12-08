@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:22:03.784Z",
+  "updatedAt": "2026-12-08T12:22:03.801Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -1085,21 +1085,6 @@
       "description": ""
     },
     {
-      "id": "g-geladeira",
-      "title": "Amo vocês mas gastei quase todo meu dinheiro no look",
-      "order": 67,
-      "availableShares": 0,
-      "paymentMessage": "",
-      "value": 95,
-      "coverUrl": "https://d.fashiontimes.com/en/full/44622/2025-golden-globe-awards-red-carpet.jpg?w=900&f=a0838e22a146790f964fbd6428449e00",
-      "qrCode": "",
-      "quantity": 1,
-      "totalShares": 0,
-      "description": "",
-      "pixLink": "",
-      "link": ""
-    },
-    {
       "id": "g15",
       "availableShares": 0,
       "link": "",
@@ -1110,23 +1095,38 @@
       "coverUrl": "/IMG_0504.webp",
       "description": "",
       "title": "Kit facas de cozinha ",
-      "order": 68,
+      "order": 67,
       "pixLink": "",
       "qrCode": ""
     },
     {
-      "id": "g18b",
+      "id": "g-geladeira",
+      "quantity": 1,
+      "availableShares": 0,
+      "title": "Amo vocês mas gastei quase todo meu dinheiro no look",
       "qrCode": "",
+      "order": 68,
+      "paymentMessage": "",
+      "value": 95,
+      "pixLink": "",
+      "description": "",
+      "coverUrl": "https://d.fashiontimes.com/en/full/44622/2025-golden-globe-awards-red-carpet.jpg?w=900&f=a0838e22a146790f964fbd6428449e00",
+      "totalShares": 0,
+      "link": ""
+    },
+    {
+      "id": "g18b",
+      "totalShares": 0,
+      "value": 480,
+      "qrCode": "",
+      "quantity": 1,
+      "link": "",
       "title": "Cafeteira Espresso & Cappuccino",
+      "paymentMessage": "",
       "order": 69,
       "description": "",
-      "value": 480,
-      "totalShares": 0,
-      "coverUrl": "https://americanas.vtexassets.com/arquivos/ids/534654/7461190862_2_xlarge.jpg?v=638750833386770000",
-      "paymentMessage": "",
-      "quantity": 1,
       "pixLink": "",
-      "link": "",
+      "coverUrl": "https://americanas.vtexassets.com/arquivos/ids/534654/7461190862_2_xlarge.jpg?v=638750833386770000",
       "availableShares": 0
     },
     {
