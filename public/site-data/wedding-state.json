@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:13:48.151Z",
+  "updatedAt": "2026-12-08T12:13:51.999Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -695,21 +695,6 @@
       "order": 40
     },
     {
-      "id": "gift-1796495981330",
-      "value": 70,
-      "totalShares": 0,
-      "link": "",
-      "pixLink": "",
-      "availableShares": 0,
-      "title": "Abajur",
-      "coverUrl": "/gifts/abajur.jpg",
-      "order": 41,
-      "description": "",
-      "quantity": 1,
-      "qrCode": "",
-      "paymentMessage": ""
-    },
-    {
       "id": "f3",
       "totalShares": 0,
       "quantity": 1,
@@ -720,24 +705,39 @@
       "value": 145.67,
       "pixLink": "",
       "title": "Vale gasolina para o casamento",
-      "order": 42,
+      "order": 41,
       "paymentMessage": "",
       "coverUrl": "https://blog.sivale.mx/hubfs/vales-de-gasolina-para-pymes.png"
     },
     {
-      "id": "g21",
-      "coverUrl": "/gifts/sanduicheira-grill.jpg",
-      "availableShares": 0,
-      "description": "",
-      "pixLink": "",
+      "id": "gift-1796495981330",
+      "quantity": 1,
       "totalShares": 0,
-      "qrCode": "",
+      "value": 70,
+      "title": "Abajur",
+      "link": "",
+      "description": "",
       "paymentMessage": "",
+      "order": 42,
+      "availableShares": 0,
+      "qrCode": "",
+      "pixLink": "",
+      "coverUrl": "/gifts/abajur.jpg"
+    },
+    {
+      "id": "g21",
+      "quantity": 1,
+      "value": 160,
+      "qrCode": "",
       "title": "Sanduicheira e grill",
       "order": 43,
       "link": "",
-      "value": 160,
-      "quantity": 1
+      "pixLink": "",
+      "description": "",
+      "paymentMessage": "",
+      "availableShares": 0,
+      "coverUrl": "/gifts/sanduicheira-grill.jpg",
+      "totalShares": 0
     },
     {
       "id": "gift-1796496138574",
