@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:22:16.187Z",
+  "updatedAt": "2026-12-08T12:22:16.190Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -905,13 +905,28 @@
       "description": ""
     },
     {
+      "id": "g14",
+      "totalShares": 0,
+      "title": "Armário aparador",
+      "order": 55,
+      "quantity": 1,
+      "availableShares": 0,
+      "description": "",
+      "value": 200,
+      "paymentMessage": "",
+      "qrCode": "",
+      "coverUrl": "https://http2.mlstatic.com/D_NQ_NP_764062-MLB97116316407_112025-O.webp",
+      "link": "",
+      "pixLink": ""
+    },
+    {
       "id": "g4",
       "value": 89,
       "coverUrl": "/IMG_0498.jpeg",
       "qrCode": "",
       "link": "",
       "title": "Potes ",
-      "order": 55,
+      "order": 56,
       "paymentMessage": "",
       "pixLink": "",
       "availableShares": 0,
@@ -929,25 +944,10 @@
       "link": "",
       "description": "",
       "title": "Kit de taças ",
-      "order": 56,
+      "order": 57,
       "coverUrl": "/IMG_0490.webp",
       "quantity": 1,
       "paymentMessage": ""
-    },
-    {
-      "id": "g14",
-      "totalShares": 0,
-      "title": "Armário aparador",
-      "order": 57,
-      "quantity": 1,
-      "availableShares": 0,
-      "description": "",
-      "value": 200,
-      "paymentMessage": "",
-      "qrCode": "",
-      "coverUrl": "https://http2.mlstatic.com/D_NQ_NP_764062-MLB97116316407_112025-O.webp",
-      "link": "",
-      "pixLink": ""
     },
     {
       "id": "g17",
@@ -965,6 +965,21 @@
       "paymentMessage": ""
     },
     {
+      "id": "g-geladeira",
+      "title": "Amo vocês mas gastei quase todo meu dinheiro no look",
+      "order": 59,
+      "quantity": 1,
+      "availableShares": 0,
+      "pixLink": "",
+      "value": 95,
+      "qrCode": "",
+      "paymentMessage": "",
+      "totalShares": 0,
+      "description": "",
+      "link": "",
+      "coverUrl": "https://d.fashiontimes.com/en/full/44622/2025-golden-globe-awards-red-carpet.jpg?w=900&f=a0838e22a146790f964fbd6428449e00"
+    },
+    {
       "id": "g22",
       "value": 800,
       "link": "",
@@ -973,7 +988,7 @@
       "pixLink": "",
       "totalShares": 0,
       "title": "Conjunto de mesa e cadeira ",
-      "order": 59,
+      "order": 60,
       "qrCode": "",
       "availableShares": 0,
       "paymentMessage": "",
@@ -982,7 +997,7 @@
     {
       "id": "g7",
       "title": "Cabides de veludo (kit)",
-      "order": 60,
+      "order": 61,
       "pixLink": "",
       "qrCode": "",
       "description": "",
@@ -1002,27 +1017,12 @@
       "qrCode": "",
       "coverUrl": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lnhnjeimmifj9a",
       "title": "Kit de xícaras",
-      "order": 61,
+      "order": 62,
       "totalShares": 0,
       "pixLink": "",
       "availableShares": 0,
       "paymentMessage": "",
       "quantity": 1
-    },
-    {
-      "id": "g-geladeira",
-      "quantity": 1,
-      "qrCode": "",
-      "availableShares": 0,
-      "link": "",
-      "paymentMessage": "",
-      "description": "",
-      "title": "Amo vocês mas gastei quase todo meu dinheiro no look",
-      "pixLink": "",
-      "order": 62,
-      "value": 95,
-      "totalShares": 0,
-      "coverUrl": "https://d.fashiontimes.com/en/full/44622/2025-golden-globe-awards-red-carpet.jpg?w=900&f=a0838e22a146790f964fbd6428449e00"
     },
     {
       "id": "g19",
