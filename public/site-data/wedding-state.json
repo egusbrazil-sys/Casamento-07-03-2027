@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T10:51:06.358Z",
+  "updatedAt": "2026-12-08T10:51:08.997Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -411,18 +411,18 @@
     },
     {
       "id": "f8",
-      "coverUrl": "https://img.freepik.com/fotos-premium/momento-candid-de-um-casal-compartilhando-um-banana-split_1022901-94001.jpg",
-      "qrCode": "",
-      "quantity": 0,
-      "title": "1 mês de lanche para noivos",
-      "paymentMessage": "",
-      "pixLink": "",
-      "description": "",
-      "value": 416.19,
       "availableShares": 5,
-      "totalShares": 5,
+      "qrCode": "",
+      "title": "1 mês de lanche para noivos",
       "link": "",
-      "order": 22
+      "pixLink": "",
+      "order": 22,
+      "coverUrl": "https://img.freepik.com/fotos-premium/momento-candid-de-um-casal-compartilhando-um-banana-split_1022901-94001.jpg",
+      "quantity": 0,
+      "description": "",
+      "paymentMessage": "",
+      "value": 416.19,
+      "totalShares": 5
     },
     {
       "id": "gift-1796495815443",
@@ -440,21 +440,6 @@
       "order": 23
     },
     {
-      "id": "f2",
-      "description": "",
-      "paymentMessage": "",
-      "value": 4500,
-      "totalShares": 8,
-      "quantity": 1,
-      "availableShares": 8,
-      "coverUrl": "/IMG_0515.jpeg",
-      "order": 24,
-      "title": "Robô aspirador (liberar Laianny e João)",
-      "pixLink": "",
-      "link": "",
-      "qrCode": ""
-    },
-    {
       "id": "gift-1796480154471",
       "coverUrl": "https://i.pinimg.com/originals/df/a5/c4/dfa5c40f5c6b42c698d0daaf588d2110.jpg",
       "quantity": 1,
@@ -465,9 +450,24 @@
       "qrCode": "",
       "totalShares": 0,
       "pixLink": "",
-      "order": 25,
+      "order": 24,
       "description": "",
       "availableShares": 0
+    },
+    {
+      "id": "f2",
+      "quantity": 1,
+      "value": 4500,
+      "order": 25,
+      "coverUrl": "/IMG_0515.jpeg",
+      "qrCode": "",
+      "totalShares": 8,
+      "pixLink": "",
+      "availableShares": 8,
+      "description": "",
+      "link": "",
+      "paymentMessage": "",
+      "title": "Robô aspirador (liberar Laianny e João)"
     },
     {
       "id": "gift-1796495903021",
