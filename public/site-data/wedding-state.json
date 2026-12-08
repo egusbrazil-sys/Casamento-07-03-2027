@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:13:23.717Z",
+  "updatedAt": "2026-12-08T12:13:26.414Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -905,10 +905,25 @@
       "description": ""
     },
     {
+      "id": "g21",
+      "paymentMessage": "",
+      "coverUrl": "/gifts/sanduicheira-grill.jpg",
+      "availableShares": 0,
+      "pixLink": "",
+      "link": "",
+      "title": "Sanduicheira e grill",
+      "order": 55,
+      "description": "",
+      "totalShares": 0,
+      "qrCode": "",
+      "value": 160,
+      "quantity": 1
+    },
+    {
       "id": "g17",
       "availableShares": 0,
       "title": "Frigideira comum antiaderente ",
-      "order": 55,
+      "order": 56,
       "totalShares": 0,
       "coverUrl": "/IMG_0499.webp",
       "paymentMessage": "",
@@ -918,21 +933,6 @@
       "qrCode": "",
       "link": "",
       "quantity": 1
-    },
-    {
-      "id": "g21",
-      "coverUrl": "/gifts/sanduicheira-grill.jpg",
-      "paymentMessage": "",
-      "link": "",
-      "value": 160,
-      "totalShares": 0,
-      "quantity": 1,
-      "availableShares": 0,
-      "title": "Sanduicheira e grill",
-      "description": "",
-      "order": 56,
-      "pixLink": "",
-      "qrCode": ""
     },
     {
       "id": "g22",
@@ -951,18 +951,18 @@
     },
     {
       "id": "g42",
-      "description": "",
       "coverUrl": "/IMG_0524.jpeg",
+      "value": 550,
+      "link": "",
+      "description": "",
+      "qrCode": "",
       "totalShares": 0,
-      "paymentMessage": "",
       "availableShares": 0,
       "title": "Batedeira planetária",
       "order": 58,
-      "link": "",
-      "value": 550,
-      "qrCode": "",
+      "pixLink": "",
       "quantity": 1,
-      "pixLink": ""
+      "paymentMessage": ""
     },
     {
       "id": "g7",
