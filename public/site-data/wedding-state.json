@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T11:58:00.718Z",
+  "updatedAt": "2026-12-08T11:58:02.183Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -320,8 +320,23 @@
       "pixLink": ""
     },
     {
-      "id": "gift-1796495712110",
+      "id": "g-cama-bege",
+      "link": "",
+      "qrCode": "",
+      "coverUrl": "https://i.pinimg.com/736x/60/8c/fa/608cfa2194fef2122f4818377d2e5da6.jpg",
+      "totalShares": 8,
+      "description": "",
+      "pixLink": "",
+      "value": 3000,
+      "paymentMessage": "",
       "order": 16,
+      "title": "Ar condicionado para João não morrer voltando pra Barreiras ",
+      "quantity": 1,
+      "availableShares": 8
+    },
+    {
+      "id": "gift-1796495712110",
+      "order": 17,
       "link": "",
       "pixLink": "",
       "title": "Lava louça",
@@ -333,21 +348,6 @@
       "description": "",
       "totalShares": 10,
       "value": 4600
-    },
-    {
-      "id": "g-cama-bege",
-      "link": "",
-      "qrCode": "",
-      "coverUrl": "https://i.pinimg.com/736x/60/8c/fa/608cfa2194fef2122f4818377d2e5da6.jpg",
-      "totalShares": 8,
-      "description": "",
-      "pixLink": "",
-      "value": 3000,
-      "paymentMessage": "",
-      "order": 17,
-      "title": "Ar condicionado para João não morrer voltando pra Barreiras ",
-      "quantity": 1,
-      "availableShares": 8
     },
     {
       "id": "gift-1796496974604",
@@ -381,33 +381,33 @@
     },
     {
       "id": "gift-1796497069631",
-      "link": "",
-      "paymentMessage": "",
       "pixLink": "",
-      "quantity": 100,
-      "value": 1500,
-      "availableShares": 0,
-      "qrCode": "",
+      "title": "EU SOU RICA",
       "coverUrl": "/gifts/eu-sou-rica.jpg",
       "order": 20,
-      "title": "EU SOU RICA",
+      "value": 1500,
+      "totalShares": 0,
+      "quantity": 100,
       "description": "",
-      "totalShares": 0
+      "availableShares": 0,
+      "qrCode": "",
+      "link": "",
+      "paymentMessage": ""
     },
     {
       "id": "gift-1796495770427",
-      "quantity": 1,
-      "description": "",
-      "totalShares": 15,
-      "value": 5000,
       "link": "",
-      "order": 21,
-      "paymentMessage": "",
-      "pixLink": "",
-      "qrCode": "",
       "coverUrl": "/IMG_0522.jpeg",
+      "value": 5000,
+      "quantity": 1,
       "availableShares": 15,
-      "title": "Máquina de lavar"
+      "totalShares": 15,
+      "qrCode": "",
+      "description": "",
+      "pixLink": "",
+      "order": 21,
+      "title": "Máquina de lavar",
+      "paymentMessage": ""
     },
     {
       "id": "f16",
