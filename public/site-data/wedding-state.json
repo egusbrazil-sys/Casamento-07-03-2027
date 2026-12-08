@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T10:47:34.714Z",
+  "updatedAt": "2026-12-08T10:47:53.630Z",
   "reason": "gift_delete",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -948,21 +948,6 @@
       "availableShares": 0,
       "totalShares": 0,
       "description": ""
-    },
-    {
-      "id": "rec-massagem",
-      "totalShares": 0,
-      "pixLink": "",
-      "qrCode": "",
-      "title": "Massagem relaxante para o noivo quando ver a conta do casamento",
-      "description": "",
-      "paymentMessage": "",
-      "link": "",
-      "order": 58,
-      "coverUrl": "/gifts/massagem.jpg",
-      "quantity": 1,
-      "value": 40,
-      "availableShares": 0
     },
     {
       "id": "f6",
