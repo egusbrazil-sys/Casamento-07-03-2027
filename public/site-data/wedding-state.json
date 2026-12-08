@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:17:19.268Z",
+  "updatedAt": "2026-12-08T12:17:21.115Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -455,6 +455,21 @@
       "coverUrl": "https://img.freepik.com/fotos-premium/momento-candid-de-um-casal-compartilhando-um-banana-split_1022901-94001.jpg"
     },
     {
+      "id": "g27",
+      "description": "",
+      "link": "",
+      "paymentMessage": "",
+      "totalShares": 0,
+      "pixLink": "",
+      "coverUrl": "https://a-static.mlcdn.com.br/1500x1500/micro-ondas-electrolux-mec41-31l-inox/magazineluiza/011338500/3eef5bbfd8f7bce84e5b530be753a0c6.jpg",
+      "value": 650,
+      "availableShares": 0,
+      "quantity": 1,
+      "qrCode": "",
+      "title": "Micro-ondas",
+      "order": 25
+    },
+    {
       "id": "gift-1796495815443",
       "totalShares": 0,
       "coverUrl": "https://ae01.alicdn.com/kf/S0ac93832806a4c73a73d02fcf00654b8r/Lixeira-de-luxo-com-tampa-do-pedal-Lixeira-leve-para-cozinha-banheiro-sala-de-estar-Wastebasket.jpg",
@@ -462,27 +477,12 @@
       "pixLink": "",
       "paymentMessage": "",
       "link": "",
-      "order": 25,
+      "order": 26,
       "title": "Lixeiro ",
       "availableShares": 0,
       "qrCode": "",
       "value": 35,
       "quantity": 1
-    },
-    {
-      "id": "g27",
-      "description": "",
-      "coverUrl": "https://a-static.mlcdn.com.br/1500x1500/micro-ondas-electrolux-mec41-31l-inox/magazineluiza/011338500/3eef5bbfd8f7bce84e5b530be753a0c6.jpg",
-      "paymentMessage": "",
-      "qrCode": "",
-      "totalShares": 0,
-      "title": "Micro-ondas",
-      "order": 26,
-      "pixLink": "",
-      "quantity": 1,
-      "link": "",
-      "availableShares": 0,
-      "value": 650
     },
     {
       "id": "f2",
@@ -501,18 +501,18 @@
     },
     {
       "id": "gift-1796480154471",
-      "quantity": 1,
-      "link": "",
-      "paymentMessage": "Nossa cozinha agradece profundamente o investimento!",
-      "description": "",
-      "availableShares": 0,
       "value": 120,
+      "coverUrl": "https://i.pinimg.com/originals/df/a5/c4/dfa5c40f5c6b42c698d0daaf588d2110.jpg",
       "title": "Cota para Não Deixar João Cozinhar Sozinho",
-      "order": 28,
       "pixLink": "",
+      "order": 28,
+      "link": "",
       "totalShares": 0,
       "qrCode": "",
-      "coverUrl": "https://i.pinimg.com/originals/df/a5/c4/dfa5c40f5c6b42c698d0daaf588d2110.jpg"
+      "paymentMessage": "Nossa cozinha agradece profundamente o investimento!",
+      "quantity": 1,
+      "description": "",
+      "availableShares": 0
     },
     {
       "id": "gift-1796495903021",
