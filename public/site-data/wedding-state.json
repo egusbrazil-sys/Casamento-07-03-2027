@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:15:11.612Z",
+  "updatedAt": "2026-12-08T12:15:14.626Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -726,23 +726,38 @@
     },
     {
       "id": "g21",
-      "title": "Sanduicheira e grill",
-      "order": 43,
-      "quantity": 1,
+      "coverUrl": "/gifts/sanduicheira-grill.jpg",
+      "description": "",
+      "paymentMessage": "",
       "pixLink": "",
+      "link": "",
+      "totalShares": 0,
+      "qrCode": "",
       "value": 160,
       "availableShares": 0,
-      "paymentMessage": "",
-      "description": "",
+      "quantity": 1,
+      "title": "Sanduicheira e grill",
+      "order": 43
+    },
+    {
+      "id": "f15",
+      "totalShares": 0,
+      "pixLink": "",
+      "coverUrl": "/uploads/admin_media-1796683654508-211151c1-75bd-4ec0-8fb4-61beb702e597.jpg",
       "qrCode": "",
+      "description": "",
+      "availableShares": 0,
+      "title": "Vale 1 mês de streamings",
+      "order": 44,
+      "quantity": 1,
+      "value": 249.71,
       "link": "",
-      "coverUrl": "/gifts/sanduicheira-grill.jpg",
-      "totalShares": 0
+      "paymentMessage": ""
     },
     {
       "id": "g42",
       "title": "Batedeira planetária",
-      "order": 44,
+      "order": 45,
       "paymentMessage": "",
       "availableShares": 0,
       "pixLink": "",
@@ -753,21 +768,6 @@
       "description": "",
       "totalShares": 0,
       "link": ""
-    },
-    {
-      "id": "f15",
-      "qrCode": "",
-      "coverUrl": "/uploads/admin_media-1796683654508-211151c1-75bd-4ec0-8fb4-61beb702e597.jpg",
-      "availableShares": 0,
-      "pixLink": "",
-      "paymentMessage": "",
-      "title": "Vale 1 mês de streamings",
-      "description": "",
-      "order": 45,
-      "totalShares": 0,
-      "value": 249.71,
-      "link": "",
-      "quantity": 1
     },
     {
       "id": "gift-1796496138574",
