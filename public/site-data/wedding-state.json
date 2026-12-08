@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:12:01.104Z",
+  "updatedAt": "2026-12-08T12:12:02.661Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -576,18 +576,18 @@
     },
     {
       "id": "f6",
-      "title": "Cota dos amigos para sempre",
-      "order": 33,
       "value": 728.33,
-      "coverUrl": "https://thumbs.dreamstime.com/b/divertindo-se-com-amigos-ao-ar-livre-excitada-linda-garota-empurrando-namorado-no-skate-enquanto-parque-urbano-247267557.jpg",
-      "availableShares": 0,
-      "qrCode": "",
-      "description": "",
-      "quantity": 1,
-      "link": "",
-      "paymentMessage": "",
+      "title": "Cota dos amigos para sempre",
       "pixLink": "",
-      "totalShares": 0
+      "order": 33,
+      "coverUrl": "https://thumbs.dreamstime.com/b/divertindo-se-com-amigos-ao-ar-livre-excitada-linda-garota-empurrando-namorado-no-skate-enquanto-parque-urbano-247267557.jpg",
+      "link": "",
+      "availableShares": 0,
+      "quantity": 1,
+      "description": "",
+      "qrCode": "",
+      "totalShares": 0,
+      "paymentMessage": ""
     },
     {
       "id": "f-abraco",
@@ -605,24 +605,9 @@
       "description": ""
     },
     {
-      "id": "gift-1796495981330",
-      "availableShares": 0,
-      "paymentMessage": "",
-      "quantity": 1,
-      "pixLink": "",
-      "title": "Abajur",
-      "description": "",
-      "order": 35,
-      "coverUrl": "/gifts/abajur.jpg",
-      "qrCode": "",
-      "link": "",
-      "totalShares": 0,
-      "value": 70
-    },
-    {
       "id": "f4",
       "title": "Ajuda na lua de mel",
-      "order": 36,
+      "order": 35,
       "quantity": 0,
       "description": "",
       "totalShares": 10,
@@ -633,6 +618,21 @@
       "pixLink": "",
       "coverUrl": "https://1.bp.blogspot.com/-LlR-3jj5E84/XZ6btFvfjeI/AAAAAAABFSY/n-saMOhcaxAWaCf47vYE_W6bSXEXNvJmACLcBGAsYHQ/s1600/09%2B-%2BREBELDE%2B%25E2%2580%2593%2BTerceira%2BTemporada%2B%2528Parte%2B1%2529.png",
       "link": ""
+    },
+    {
+      "id": "gift-1796495981330",
+      "link": "",
+      "paymentMessage": "",
+      "coverUrl": "/gifts/abajur.jpg",
+      "qrCode": "",
+      "availableShares": 0,
+      "value": 70,
+      "quantity": 1,
+      "pixLink": "",
+      "description": "",
+      "totalShares": 0,
+      "title": "Abajur",
+      "order": 36
     },
     {
       "id": "gift-1796496095259",
