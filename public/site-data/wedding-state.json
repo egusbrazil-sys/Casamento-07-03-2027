@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T11:59:35.618Z",
+  "updatedAt": "2026-12-08T11:59:35.656Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -830,24 +830,9 @@
       "availableShares": 0
     },
     {
-      "id": "g42",
-      "link": "",
-      "coverUrl": "/IMG_0524.jpeg",
-      "order": 50,
-      "title": "Batedeira planetária",
-      "paymentMessage": "",
-      "pixLink": "",
-      "qrCode": "",
-      "availableShares": 0,
-      "totalShares": 0,
-      "quantity": 1,
-      "description": "",
-      "value": 550
-    },
-    {
       "id": "f4",
       "pixLink": "",
-      "order": 51,
+      "order": 50,
       "link": "",
       "title": "Ajuda na lua de mel",
       "quantity": 0,
@@ -858,6 +843,21 @@
       "paymentMessage": "",
       "value": 3000,
       "qrCode": ""
+    },
+    {
+      "id": "g42",
+      "link": "",
+      "coverUrl": "/IMG_0524.jpeg",
+      "order": 51,
+      "title": "Batedeira planetária",
+      "paymentMessage": "",
+      "pixLink": "",
+      "qrCode": "",
+      "availableShares": 0,
+      "totalShares": 0,
+      "quantity": 1,
+      "description": "",
+      "value": 550
     },
     {
       "id": "g7",
