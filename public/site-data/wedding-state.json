@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:44:32.163Z",
-  "reason": "gifts_reorder",
+  "updatedAt": "2026-12-08T12:55:14.590Z",
+  "reason": "manual_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -560,6 +560,21 @@
       "description": ""
     },
     {
+      "id": "gift-1796496138574",
+      "title": "Por uma intervenção divina e se sentir tocado. ",
+      "description": "",
+      "value": 2000,
+      "coverUrl": "https://i.pinimg.com/736x/04/9d/83/049d838fbcb1f375c3015f0d66a9efaf.jpg",
+      "link": "",
+      "qrCode": "",
+      "paymentMessage": "",
+      "totalShares": 0,
+      "availableShares": 0,
+      "quantity": 1,
+      "pixLink": "",
+      "order": 32
+    },
+    {
       "id": "f1",
       "quantity": 1,
       "title": "Cota para ser o parente favorito",
@@ -567,7 +582,7 @@
       "link": "",
       "description": "",
       "paymentMessage": "",
-      "order": 32,
+      "order": 33,
       "pixLink": "",
       "value": 832.38,
       "totalShares": 0,
@@ -585,7 +600,7 @@
       "description": "",
       "totalShares": 0,
       "title": "Panela de pressão elétrica ",
-      "order": 33,
+      "order": 34,
       "paymentMessage": "",
       "coverUrl": "/gifts/panela-pressao.jpg"
     },
@@ -596,7 +611,7 @@
       "title": "Cota dos amigos para sempre",
       "paymentMessage": "",
       "coverUrl": "https://thumbs.dreamstime.com/b/divertindo-se-com-amigos-ao-ar-livre-excitada-linda-garota-empurrando-namorado-no-skate-enquanto-parque-urbano-247267557.jpg",
-      "order": 34,
+      "order": 35,
       "qrCode": "",
       "description": "",
       "value": 728.33,
@@ -617,7 +632,7 @@
       "qrCode": "",
       "totalShares": 0,
       "paymentMessage": "",
-      "order": 35
+      "order": 36
     },
     {
       "id": "g-geladeira",
@@ -626,7 +641,7 @@
       "description": "",
       "pixLink": "",
       "value": 95,
-      "order": 36,
+      "order": 37,
       "paymentMessage": "",
       "link": "",
       "totalShares": 0,
@@ -646,7 +661,7 @@
       "title": "Ajuda na lua de mel",
       "quantity": 0,
       "totalShares": 10,
-      "order": 37,
+      "order": 38,
       "availableShares": 10
     },
     {
@@ -657,7 +672,7 @@
       "availableShares": 0,
       "quantity": 1,
       "qrCode": "",
-      "order": 38,
+      "order": 39,
       "value": 300,
       "description": "",
       "coverUrl": "/gifts/penteadeira.webp",
@@ -674,7 +689,7 @@
       "description": "",
       "link": "",
       "totalShares": 0,
-      "order": 39,
+      "order": 40,
       "quantity": 1,
       "availableShares": 0,
       "title": "Carinho extra pros noivos"
@@ -692,7 +707,7 @@
       "coverUrl": "/gifts/aspirador-po.jpg",
       "availableShares": 0,
       "totalShares": 0,
-      "order": 40
+      "order": 41
     },
     {
       "id": "f-sabedoria",
@@ -703,7 +718,7 @@
       "link": "",
       "title": "Cota para decisões sábias e zero pitacos",
       "pixLink": "",
-      "order": 41,
+      "order": 42,
       "paymentMessage": "",
       "availableShares": 0,
       "coverUrl": "/IMG_0525.jpeg",
@@ -716,7 +731,7 @@
       "availableShares": 0,
       "description": "",
       "coverUrl": "https://down-br.img.susercontent.com/file/br-11134207-820mc-mmkwup1h6homff",
-      "order": 42,
+      "order": 43,
       "link": "",
       "quantity": 1,
       "totalShares": 0,
@@ -727,7 +742,7 @@
     {
       "id": "f3",
       "totalShares": 0,
-      "order": 43,
+      "order": 44,
       "quantity": 1,
       "title": "Vale gasolina para o casamento",
       "availableShares": 0,
@@ -740,6 +755,21 @@
       "value": 145.67
     },
     {
+      "id": "rec-penteadeira",
+      "value": 350,
+      "coverUrl": "/gifts/penteadeira.webp",
+      "qrCode": "",
+      "link": "",
+      "totalShares": 0,
+      "description": "",
+      "title": "Penteadeira",
+      "paymentMessage": "",
+      "pixLink": "",
+      "order": 44,
+      "availableShares": 0,
+      "quantity": 1
+    },
+    {
       "id": "f15",
       "quantity": 1,
       "link": "",
@@ -747,27 +777,12 @@
       "paymentMessage": "",
       "title": "Vale 1 mês de streamings",
       "availableShares": 0,
-      "order": 44,
+      "order": 45,
       "description": "",
       "value": 249.71,
       "totalShares": 0,
       "coverUrl": "/uploads/admin_media-1796683654508-211151c1-75bd-4ec0-8fb4-61beb702e597.jpg",
       "qrCode": ""
-    },
-    {
-      "id": "g21",
-      "totalShares": 0,
-      "value": 160,
-      "link": "",
-      "quantity": 1,
-      "paymentMessage": "",
-      "coverUrl": "/gifts/sanduicheira-grill.jpg",
-      "pixLink": "",
-      "qrCode": "",
-      "availableShares": 0,
-      "title": "Sanduicheira e grill",
-      "order": 45,
-      "description": ""
     },
     {
       "id": "g42",
@@ -785,6 +800,36 @@
       "qrCode": ""
     },
     {
+      "id": "g21",
+      "totalShares": 0,
+      "value": 160,
+      "link": "",
+      "quantity": 1,
+      "paymentMessage": "",
+      "coverUrl": "/gifts/sanduicheira-grill.jpg",
+      "pixLink": "",
+      "qrCode": "",
+      "availableShares": 0,
+      "title": "Sanduicheira e grill",
+      "order": 47,
+      "description": ""
+    },
+    {
+      "id": "g-lava-seca",
+      "availableShares": 0,
+      "pixLink": "",
+      "quantity": 1,
+      "paymentMessage": "",
+      "description": "",
+      "value": 200,
+      "link": "",
+      "title": "Poltrona confortável para o noivo esperar a noiva chegar ",
+      "qrCode": "",
+      "totalShares": 0,
+      "coverUrl": "https://www.shutterstock.com/image-photo/waiting-concept-human-skeleton-sitting-260nw-2479897853.jpg",
+      "order": 48
+    },
+    {
       "id": "gift-1796495981330",
       "value": 70,
       "coverUrl": "/gifts/abajur.jpg",
@@ -794,31 +839,31 @@
       "paymentMessage": "",
       "title": "Abajur",
       "description": "",
-      "order": 47,
+      "order": 49,
       "availableShares": 0,
       "pixLink": "",
       "quantity": 1
     },
     {
-      "id": "gift-1796496138574",
-      "pixLink": "",
-      "availableShares": 0,
+      "id": "g-mesa-jantar",
+      "title": "Adote um boleto ",
       "description": "",
-      "coverUrl": "/gifts/poltrona.jpg",
-      "value": 280,
-      "paymentMessage": "",
+      "value": 140,
+      "coverUrl": "https://facil123.com.br/wp-content/uploads/boleto-bancário-campos.jpg",
       "link": "",
       "qrCode": "",
-      "order": 48,
-      "quantity": 1,
+      "paymentMessage": "",
       "totalShares": 0,
-      "title": "Poltrona"
+      "availableShares": 0,
+      "quantity": 1,
+      "pixLink": "",
+      "order": 50
     },
     {
       "id": "gift-1796496180954",
       "description": "",
       "coverUrl": "/gifts/tapete.jpg",
-      "order": 49,
+      "order": 51,
       "qrCode": "",
       "paymentMessage": "",
       "title": "Tapete",
@@ -841,7 +886,7 @@
       "totalShares": 0,
       "title": "Mesa de centro",
       "pixLink": "",
-      "order": 50,
+      "order": 52,
       "quantity": 1
     },
     {
@@ -853,11 +898,26 @@
       "link": "",
       "paymentMessage": "",
       "qrCode": "",
-      "order": 51,
+      "order": 53,
       "value": 250,
       "pixLink": "",
       "quantity": 1,
       "totalShares": 0
+    },
+    {
+      "id": "rec-raque-tv",
+      "order": 53,
+      "pixLink": "",
+      "quantity": 1,
+      "title": "Raque de televisão",
+      "description": "",
+      "totalShares": 0,
+      "coverUrl": "/gifts/raque-tv.jpg",
+      "availableShares": 0,
+      "qrCode": "",
+      "paymentMessage": "",
+      "value": 250,
+      "link": ""
     },
     {
       "id": "g12",
@@ -869,7 +929,7 @@
       "coverUrl": "https://down-br.img.susercontent.com/file/sg-11134201-7rd5f-m7twy7rs1n1t51",
       "qrCode": "",
       "description": "",
-      "order": 52,
+      "order": 54,
       "pixLink": "",
       "paymentMessage": "",
       "title": "Kit copos"
@@ -886,7 +946,7 @@
       "qrCode": "",
       "title": "Pano de prato bordado",
       "availableShares": 0,
-      "order": 53,
+      "order": 55,
       "description": ""
     },
     {
@@ -894,7 +954,7 @@
       "description": "",
       "link": "",
       "title": "Pano de mesa ",
-      "order": 54,
+      "order": 56,
       "paymentMessage": "",
       "qrCode": "",
       "coverUrl": "/IMG_0493.jpeg",
@@ -917,11 +977,11 @@
       "totalShares": 0,
       "qrCode": "",
       "title": "Panela de pressão ",
-      "order": 55
+      "order": 57
     },
     {
       "id": "g14",
-      "order": 56,
+      "order": 58,
       "availableShares": 0,
       "pixLink": "",
       "coverUrl": "https://http2.mlstatic.com/D_NQ_NP_764062-MLB97116316407_112025-O.webp",
@@ -940,7 +1000,7 @@
       "pixLink": "",
       "title": "Potes ",
       "totalShares": 0,
-      "order": 57,
+      "order": 59,
       "coverUrl": "/IMG_0498.jpeg",
       "value": 89,
       "paymentMessage": "",
@@ -960,9 +1020,24 @@
       "title": "Kit de taças ",
       "totalShares": 0,
       "pixLink": "",
-      "order": 58,
+      "order": 60,
       "quantity": 1,
       "paymentMessage": ""
+    },
+    {
+      "id": "rec-aluguel",
+      "quantity": 1,
+      "description": "",
+      "paymentMessage": "",
+      "availableShares": 0,
+      "value": 100,
+      "pixLink": "",
+      "qrCode": "",
+      "order": 60,
+      "link": "",
+      "coverUrl": "/gifts/aluguel.webp",
+      "title": "Ajuda no aluguel",
+      "totalShares": 0
     },
     {
       "id": "g17",
@@ -976,7 +1051,7 @@
       "qrCode": "",
       "title": "Frigideira comum antiaderente ",
       "paymentMessage": "",
-      "order": 59,
+      "order": 61,
       "quantity": 1
     },
     {
@@ -992,7 +1067,7 @@
       "title": "Conjunto de mesa e cadeira ",
       "description": "",
       "pixLink": "",
-      "order": 60
+      "order": 62
     },
     {
       "id": "g7",
@@ -1004,7 +1079,7 @@
       "description": "",
       "qrCode": "",
       "availableShares": 0,
-      "order": 61,
+      "order": 63,
       "coverUrl": "/IMG_0494.jpeg",
       "link": "",
       "title": "Cabides de veludo (kit)"
@@ -1022,12 +1097,12 @@
       "availableShares": 0,
       "quantity": 1,
       "totalShares": 0,
-      "order": 62
+      "order": 64
     },
     {
       "id": "g19",
       "quantity": 1,
-      "order": 63,
+      "order": 65,
       "qrCode": "",
       "title": "Kit de formas de bolo ",
       "availableShares": 0,
@@ -1048,7 +1123,7 @@
       "coverUrl": "/IMG_0491.webp",
       "value": 150,
       "description": "",
-      "order": 64,
+      "order": 66,
       "quantity": 1,
       "title": "Jogo de toalha de rosto",
       "pixLink": "",
@@ -1057,7 +1132,7 @@
     {
       "id": "g5",
       "coverUrl": "/IMG_0496.jpeg",
-      "order": 65,
+      "order": 67,
       "title": "Porta tempero",
       "description": "",
       "pixLink": "",
@@ -1072,7 +1147,7 @@
     {
       "id": "g23",
       "description": "",
-      "order": 66,
+      "order": 68,
       "title": "Pipoqueira",
       "coverUrl": "https://a-static.mlcdn.com.br/1500x1500/pipoqueira-eletrica-amvox-apc-027-1200w/magazineluiza/237624300/b03947fbe092c508823c0e90fd788cd4.jpg",
       "availableShares": 0,
@@ -1092,7 +1167,7 @@
       "value": 70,
       "availableShares": 0,
       "pixLink": "",
-      "order": 67,
+      "order": 69,
       "link": "",
       "paymentMessage": "",
       "totalShares": 0,
@@ -1111,23 +1186,8 @@
       "pixLink": "",
       "totalShares": 0,
       "paymentMessage": "",
-      "order": 68,
+      "order": 70,
       "quantity": 1
-    },
-    {
-      "id": "g-lava-seca",
-      "qrCode": "",
-      "totalShares": 0,
-      "coverUrl": "https://www.shutterstock.com/image-photo/waiting-concept-human-skeleton-sitting-260nw-2479897853.jpg",
-      "value": 200,
-      "paymentMessage": "",
-      "order": 69,
-      "availableShares": 0,
-      "title": "Poltrona confortável para o noivo esperar a noiva chegar ",
-      "description": "",
-      "pixLink": "",
-      "quantity": 1,
-      "link": ""
     },
     {
       "id": "g18b",
@@ -1140,24 +1200,9 @@
       "title": "Cafeteira Espresso & Cappuccino",
       "pixLink": "",
       "totalShares": 0,
-      "order": 70,
+      "order": 71,
       "paymentMessage": "",
       "quantity": 1
-    },
-    {
-      "id": "g-mesa-jantar",
-      "link": "",
-      "title": "Mesa de jantar 4 cadeiras",
-      "paymentMessage": "",
-      "order": 71,
-      "quantity": 1,
-      "qrCode": "",
-      "description": "",
-      "totalShares": 0,
-      "value": 1400,
-      "availableShares": 0,
-      "coverUrl": "/IMG_0517.jpeg",
-      "pixLink": ""
     },
     {
       "id": "g-sofa",
@@ -1203,6 +1248,21 @@
       "value": 75,
       "totalShares": 0,
       "paymentMessage": ""
+    },
+    {
+      "id": "rec-poltrona",
+      "availableShares": 0,
+      "coverUrl": "/gifts/poltrona.jpg",
+      "description": "",
+      "link": "",
+      "order": 75,
+      "paymentMessage": "",
+      "pixLink": "",
+      "qrCode": "",
+      "quantity": 1,
+      "title": "Poltrona",
+      "totalShares": 0,
+      "value": 300
     }
   ],
   "songs": [],
