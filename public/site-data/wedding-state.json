@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T10:48:39.848Z",
+  "updatedAt": "2026-12-08T10:48:58.797Z",
   "reason": "gift_delete",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -978,21 +978,6 @@
       "value": 150,
       "link": "",
       "order": 61
-    },
-    {
-      "id": "f-julius",
-      "availableShares": 0,
-      "value": 75,
-      "description": "",
-      "pixLink": "",
-      "order": 62,
-      "totalShares": 0,
-      "coverUrl": "/IMG_0527.jpeg",
-      "paymentMessage": "",
-      "title": "Desconto do Julius (se não comprar nada, o desconto é maior)",
-      "link": "",
-      "quantity": 1,
-      "qrCode": ""
     },
     {
       "id": "g26",
