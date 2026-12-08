@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T10:51:32.899Z",
+  "updatedAt": "2026-12-08T10:51:35.703Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -875,9 +875,24 @@
       "value": 220
     },
     {
+      "id": "g18",
+      "value": 150,
+      "quantity": 1,
+      "pixLink": "",
+      "paymentMessage": "",
+      "availableShares": 0,
+      "order": 53,
+      "coverUrl": "/IMG_0488.webp",
+      "qrCode": "",
+      "link": "",
+      "totalShares": 0,
+      "title": "Liquidificador ",
+      "description": ""
+    },
+    {
       "id": "g21",
       "value": 160,
-      "order": 53,
+      "order": 54,
       "pixLink": "",
       "coverUrl": "/gifts/sanduicheira-grill.jpg",
       "availableShares": 0,
@@ -888,21 +903,6 @@
       "description": "",
       "paymentMessage": "",
       "qrCode": ""
-    },
-    {
-      "id": "g18",
-      "qrCode": "",
-      "title": "Liquidificador ",
-      "quantity": 1,
-      "pixLink": "",
-      "value": 150,
-      "paymentMessage": "",
-      "availableShares": 0,
-      "link": "",
-      "description": "",
-      "order": 54,
-      "totalShares": 0,
-      "coverUrl": "/IMG_0488.webp"
     },
     {
       "id": "g5",
@@ -921,18 +921,18 @@
     },
     {
       "id": "f6",
+      "value": 728.33,
+      "pixLink": "",
+      "order": 56,
+      "description": "",
+      "coverUrl": "https://thumbs.dreamstime.com/b/divertindo-se-com-amigos-ao-ar-livre-excitada-linda-garota-empurrando-namorado-no-skate-enquanto-parque-urbano-247267557.jpg",
+      "totalShares": 0,
+      "availableShares": 0,
+      "paymentMessage": "",
       "link": "",
       "title": "Cota dos amigos para sempre",
-      "order": 56,
-      "qrCode": "",
-      "availableShares": 0,
-      "coverUrl": "https://thumbs.dreamstime.com/b/divertindo-se-com-amigos-ao-ar-livre-excitada-linda-garota-empurrando-namorado-no-skate-enquanto-parque-urbano-247267557.jpg",
-      "value": 728.33,
       "quantity": 1,
-      "pixLink": "",
-      "description": "",
-      "paymentMessage": "",
-      "totalShares": 0
+      "qrCode": ""
     },
     {
       "id": "g26",
