@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:17:26.300Z",
+  "updatedAt": "2026-12-08T12:17:27.722Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -410,6 +410,21 @@
       "paymentMessage": ""
     },
     {
+      "id": "g27",
+      "link": "",
+      "pixLink": "",
+      "paymentMessage": "",
+      "coverUrl": "https://a-static.mlcdn.com.br/1500x1500/micro-ondas-electrolux-mec41-31l-inox/magazineluiza/011338500/3eef5bbfd8f7bce84e5b530be753a0c6.jpg",
+      "qrCode": "",
+      "availableShares": 0,
+      "value": 650,
+      "quantity": 1,
+      "totalShares": 0,
+      "description": "",
+      "title": "Micro-ondas",
+      "order": 22
+    },
+    {
       "id": "f16",
       "link": "",
       "pixLink": "",
@@ -419,25 +434,10 @@
       "availableShares": 0,
       "quantity": 100,
       "title": "Cota para João tirar foto",
-      "order": 22,
+      "order": 23,
       "coverUrl": "/uploads/admin_media-1796680851668-e1248e3c-7634-46a9-ba27-dd17d39badbf.jpg",
       "description": "",
       "totalShares": 0
-    },
-    {
-      "id": "g27",
-      "link": "",
-      "availableShares": 0,
-      "coverUrl": "https://a-static.mlcdn.com.br/1500x1500/micro-ondas-electrolux-mec41-31l-inox/magazineluiza/011338500/3eef5bbfd8f7bce84e5b530be753a0c6.jpg",
-      "value": 650,
-      "description": "",
-      "quantity": 1,
-      "totalShares": 0,
-      "title": "Micro-ondas",
-      "order": 23,
-      "pixLink": "",
-      "qrCode": "",
-      "paymentMessage": ""
     },
     {
       "id": "gift-1796495856673",
@@ -456,18 +456,18 @@
     },
     {
       "id": "f8",
-      "description": "",
-      "quantity": 0,
-      "availableShares": 5,
-      "paymentMessage": "",
-      "value": 416.19,
-      "qrCode": "",
-      "order": 25,
-      "title": "1 mês de lanche para noivos",
-      "totalShares": 5,
       "link": "",
       "pixLink": "",
-      "coverUrl": "https://img.freepik.com/fotos-premium/momento-candid-de-um-casal-compartilhando-um-banana-split_1022901-94001.jpg"
+      "quantity": 0,
+      "value": 416.19,
+      "description": "",
+      "coverUrl": "https://img.freepik.com/fotos-premium/momento-candid-de-um-casal-compartilhando-um-banana-split_1022901-94001.jpg",
+      "availableShares": 5,
+      "title": "1 mês de lanche para noivos",
+      "qrCode": "",
+      "order": 25,
+      "totalShares": 5,
+      "paymentMessage": ""
     },
     {
       "id": "gift-1796495815443",
