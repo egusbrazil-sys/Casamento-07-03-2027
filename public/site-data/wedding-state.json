@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-07T23:57:33.452Z",
+  "updatedAt": "2026-12-08T00:09:13.600Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -1220,10 +1220,25 @@
       "coverUrl": "/IMG_0523.png"
     },
     {
+      "id": "g-cama-bege",
+      "availableShares": 0,
+      "paymentMessage": "",
+      "quantity": 1,
+      "totalShares": 0,
+      "title": "Ar condicionado para João não morrer voltando pra Barreiras ",
+      "value": 200,
+      "qrCode": "",
+      "pixLink": "",
+      "description": "",
+      "order": 76,
+      "link": "",
+      "coverUrl": "https://i.pinimg.com/736x/60/8c/fa/608cfa2194fef2122f4818377d2e5da6.jpg"
+    },
+    {
       "id": "f3",
       "quantity": 1,
       "totalShares": 0,
-      "order": 76,
+      "order": 77,
       "pixLink": "",
       "link": "",
       "paymentMessage": "",
@@ -1233,21 +1248,6 @@
       "qrCode": "",
       "description": "",
       "coverUrl": "/gifts/gasolina.jpg"
-    },
-    {
-      "id": "g-cama-bege",
-      "title": "Ar condicionado para João não morrer voltando pra Barreiras ",
-      "description": "",
-      "value": 200,
-      "coverUrl": "https://i.pinimg.com/736x/60/8c/fa/608cfa2194fef2122f4818377d2e5da6.jpg",
-      "link": "",
-      "qrCode": "",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "availableShares": 0,
-      "quantity": 1,
-      "pixLink": "",
-      "order": 77
     },
     {
       "id": "g-cama-box",
