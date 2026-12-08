@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T00:16:30.763Z",
+  "updatedAt": "2026-12-08T00:18:00.777Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -1160,13 +1160,28 @@
       "order": 71
     },
     {
+      "id": "g-cama-bege",
+      "description": "",
+      "quantity": 1,
+      "qrCode": "",
+      "coverUrl": "https://i.pinimg.com/736x/60/8c/fa/608cfa2194fef2122f4818377d2e5da6.jpg",
+      "totalShares": 0,
+      "pixLink": "",
+      "paymentMessage": "",
+      "title": "Ar condicionado para João não morrer voltando pra Barreiras ",
+      "order": 72,
+      "availableShares": 0,
+      "value": 200,
+      "link": ""
+    },
+    {
       "id": "f4",
       "qrCode": "",
       "description": "",
       "availableShares": 10,
       "coverUrl": "/gifts/lua-de-mel.jpg",
       "title": "Ajuda na lua de mel",
-      "order": 72,
+      "order": 73,
       "pixLink": "",
       "value": 3000,
       "quantity": 0,
@@ -1182,27 +1197,12 @@
       "qrCode": "",
       "coverUrl": "/IMG_0517.jpeg",
       "title": "Mesa de jantar 4 cadeiras",
-      "order": 73,
+      "order": 74,
       "totalShares": 0,
       "value": 1400,
       "quantity": 1,
       "availableShares": 0,
       "description": ""
-    },
-    {
-      "id": "g-cama-bege",
-      "description": "",
-      "quantity": 1,
-      "qrCode": "",
-      "coverUrl": "https://i.pinimg.com/736x/60/8c/fa/608cfa2194fef2122f4818377d2e5da6.jpg",
-      "totalShares": 0,
-      "pixLink": "",
-      "paymentMessage": "",
-      "title": "Ar condicionado para João não morrer voltando pra Barreiras ",
-      "order": 74,
-      "availableShares": 0,
-      "value": 200,
-      "link": ""
     },
     {
       "id": "g28",
