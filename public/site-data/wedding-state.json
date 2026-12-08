@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:17:21.115Z",
+  "updatedAt": "2026-12-08T12:17:24.220Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -440,6 +440,21 @@
       "availableShares": 0
     },
     {
+      "id": "g27",
+      "totalShares": 0,
+      "paymentMessage": "",
+      "value": 650,
+      "pixLink": "",
+      "link": "",
+      "title": "Micro-ondas",
+      "order": 24,
+      "availableShares": 0,
+      "coverUrl": "https://a-static.mlcdn.com.br/1500x1500/micro-ondas-electrolux-mec41-31l-inox/magazineluiza/011338500/3eef5bbfd8f7bce84e5b530be753a0c6.jpg",
+      "description": "",
+      "quantity": 1,
+      "qrCode": ""
+    },
+    {
       "id": "f8",
       "description": "",
       "quantity": 0,
@@ -447,27 +462,12 @@
       "paymentMessage": "",
       "value": 416.19,
       "qrCode": "",
-      "order": 24,
+      "order": 25,
       "title": "1 mês de lanche para noivos",
       "totalShares": 5,
       "link": "",
       "pixLink": "",
       "coverUrl": "https://img.freepik.com/fotos-premium/momento-candid-de-um-casal-compartilhando-um-banana-split_1022901-94001.jpg"
-    },
-    {
-      "id": "g27",
-      "description": "",
-      "link": "",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "pixLink": "",
-      "coverUrl": "https://a-static.mlcdn.com.br/1500x1500/micro-ondas-electrolux-mec41-31l-inox/magazineluiza/011338500/3eef5bbfd8f7bce84e5b530be753a0c6.jpg",
-      "value": 650,
-      "availableShares": 0,
-      "quantity": 1,
-      "qrCode": "",
-      "title": "Micro-ondas",
-      "order": 25
     },
     {
       "id": "gift-1796495815443",
@@ -486,18 +486,18 @@
     },
     {
       "id": "f2",
-      "pixLink": "",
-      "totalShares": 8,
-      "value": 4500,
-      "qrCode": "",
-      "title": "Robô aspirador (liberar Laianny e João)",
-      "description": "",
-      "availableShares": 8,
-      "link": "",
-      "order": 27,
       "quantity": 1,
+      "pixLink": "",
+      "link": "",
+      "availableShares": 8,
+      "qrCode": "",
+      "value": 4500,
+      "paymentMessage": "",
+      "totalShares": 8,
+      "description": "",
       "coverUrl": "/IMG_0515.jpeg",
-      "paymentMessage": ""
+      "title": "Robô aspirador (liberar Laianny e João)",
+      "order": 27
     },
     {
       "id": "gift-1796480154471",
