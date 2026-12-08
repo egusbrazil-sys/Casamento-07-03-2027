@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:04:03.818Z",
+  "updatedAt": "2026-12-08T12:04:03.820Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -680,12 +680,27 @@
       "link": ""
     },
     {
+      "id": "f-carinho-gato",
+      "link": "",
+      "qrCode": "",
+      "totalShares": 0,
+      "paymentMessage": "",
+      "description": "",
+      "coverUrl": "/IMG_0528.jpeg",
+      "value": 60,
+      "quantity": 1,
+      "order": 40,
+      "title": "Carinho extra pros noivos",
+      "availableShares": 0,
+      "pixLink": ""
+    },
+    {
       "id": "gift-1796496243954",
       "totalShares": 0,
       "description": "",
       "coverUrl": "/gifts/mesa-centro.jpg",
       "title": "Mesa de centro",
-      "order": 40,
+      "order": 41,
       "availableShares": 0,
       "pixLink": "",
       "qrCode": "",
@@ -699,7 +714,7 @@
       "totalShares": 0,
       "quantity": 1,
       "description": "",
-      "order": 41,
+      "order": 42,
       "paymentMessage": "",
       "title": "Raque de televisão ",
       "link": "",
@@ -708,21 +723,6 @@
       "value": 250,
       "coverUrl": "/gifts/raque-tv.jpg",
       "qrCode": ""
-    },
-    {
-      "id": "f-carinho-gato",
-      "link": "",
-      "order": 42,
-      "totalShares": 0,
-      "title": "Carinho extra pros noivos",
-      "quantity": 1,
-      "description": "",
-      "pixLink": "",
-      "availableShares": 0,
-      "paymentMessage": "",
-      "qrCode": "",
-      "coverUrl": "/IMG_0528.jpeg",
-      "value": 60
     },
     {
       "id": "g12",
