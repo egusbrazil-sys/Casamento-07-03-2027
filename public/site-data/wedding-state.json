@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:03:33.691Z",
+  "updatedAt": "2026-12-08T12:03:38.104Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -905,34 +905,34 @@
       "qrCode": ""
     },
     {
+      "id": "f-carinho-gato",
+      "value": 60,
+      "quantity": 1,
+      "paymentMessage": "",
+      "pixLink": "",
+      "totalShares": 0,
+      "description": "",
+      "availableShares": 0,
+      "qrCode": "",
+      "title": "Carinho extra pros noivos",
+      "link": "",
+      "coverUrl": "/IMG_0528.jpeg",
+      "order": 55
+    },
+    {
       "id": "g16",
       "qrCode": "",
       "coverUrl": "/IMG_0491.webp",
       "link": "",
       "value": 150,
       "paymentMessage": "",
-      "order": 55,
+      "order": 56,
       "quantity": 1,
       "title": "Jogo de toalha de rosto",
       "availableShares": 0,
       "pixLink": "",
       "totalShares": 0,
       "description": ""
-    },
-    {
-      "id": "f-carinho-gato",
-      "value": 60,
-      "qrCode": "",
-      "coverUrl": "/IMG_0528.jpeg",
-      "pixLink": "",
-      "totalShares": 0,
-      "description": "",
-      "paymentMessage": "",
-      "title": "Carinho extra pros noivos",
-      "quantity": 1,
-      "link": "",
-      "order": 56,
-      "availableShares": 0
     },
     {
       "id": "g19",
@@ -951,18 +951,18 @@
     },
     {
       "id": "g21",
-      "order": 58,
-      "quantity": 1,
       "title": "Sanduicheira e grill",
-      "qrCode": "",
-      "link": "",
-      "paymentMessage": "",
-      "value": 160,
-      "pixLink": "",
-      "totalShares": 0,
-      "description": "",
+      "order": 58,
+      "availableShares": 0,
       "coverUrl": "/gifts/sanduicheira-grill.jpg",
-      "availableShares": 0
+      "value": 160,
+      "quantity": 1,
+      "pixLink": "",
+      "paymentMessage": "",
+      "totalShares": 0,
+      "qrCode": "",
+      "description": "",
+      "link": ""
     },
     {
       "id": "g5",
