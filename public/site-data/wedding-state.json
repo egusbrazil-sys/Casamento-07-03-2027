@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:05:30.596Z",
+  "updatedAt": "2026-12-08T12:05:33.680Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -620,34 +620,19 @@
       "title": "Ajuda na lua de mel"
     },
     {
-      "id": "f-sabedoria",
-      "quantity": 1,
-      "link": "",
-      "order": 36,
-      "paymentMessage": "",
-      "title": "Cota para decisões sábias e zero pitacos",
-      "pixLink": "",
-      "totalShares": 0,
-      "description": "",
-      "qrCode": "",
-      "value": 200,
-      "coverUrl": "/IMG_0525.jpeg",
-      "availableShares": 0
-    },
-    {
       "id": "gift-1796496095259",
-      "link": "",
-      "availableShares": 0,
-      "order": 37,
-      "title": "Penteadeira ",
-      "quantity": 1,
       "totalShares": 0,
-      "description": "",
       "pixLink": "",
-      "coverUrl": "/gifts/penteadeira.webp",
+      "description": "",
+      "order": 36,
+      "quantity": 1,
+      "link": "",
+      "title": "Penteadeira ",
       "paymentMessage": "",
-      "qrCode": "",
-      "value": 300
+      "availableShares": 0,
+      "coverUrl": "/gifts/penteadeira.webp",
+      "value": 300,
+      "qrCode": ""
     },
     {
       "id": "f-carinho-gato",
@@ -662,7 +647,22 @@
       "link": "",
       "description": "",
       "paymentMessage": "",
-      "order": 38
+      "order": 37
+    },
+    {
+      "id": "f-sabedoria",
+      "quantity": 1,
+      "paymentMessage": "",
+      "order": 38,
+      "link": "",
+      "title": "Cota para decisões sábias e zero pitacos",
+      "totalShares": 0,
+      "description": "",
+      "pixLink": "",
+      "availableShares": 0,
+      "value": 200,
+      "coverUrl": "/IMG_0525.jpeg",
+      "qrCode": ""
     },
     {
       "id": "gift-1796495494966",
