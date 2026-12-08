@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T10:51:26.499Z",
+  "updatedAt": "2026-12-08T10:51:28.783Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -456,33 +456,33 @@
     },
     {
       "id": "gift-1796495903021",
-      "title": "Travesseiro ",
       "description": "",
-      "paymentMessage": "",
-      "quantity": 1,
+      "availableShares": 0,
       "totalShares": 0,
-      "coverUrl": "/gifts/travesseiro.jpg",
+      "title": "Travesseiro ",
       "link": "",
       "qrCode": "",
       "order": 25,
-      "pixLink": "",
+      "quantity": 1,
+      "paymentMessage": "",
       "value": 50,
-      "availableShares": 0
+      "pixLink": "",
+      "coverUrl": "/gifts/travesseiro.jpg"
     },
     {
       "id": "f2",
-      "quantity": 1,
-      "title": "Robô aspirador (liberar Laianny e João)",
-      "coverUrl": "/IMG_0515.jpeg",
-      "description": "",
-      "value": 4500,
-      "totalShares": 8,
-      "qrCode": "",
       "availableShares": 8,
-      "paymentMessage": "",
+      "quantity": 1,
       "pixLink": "",
+      "title": "Robô aspirador (liberar Laianny e João)",
+      "paymentMessage": "",
+      "coverUrl": "/IMG_0515.jpeg",
+      "value": 4500,
+      "qrCode": "",
+      "totalShares": 8,
       "link": "",
-      "order": 26
+      "order": 26,
+      "description": ""
     },
     {
       "id": "f14",
@@ -920,8 +920,23 @@
       "totalShares": 0
     },
     {
-      "id": "g26",
+      "id": "g18",
+      "title": "Liquidificador ",
+      "paymentMessage": "",
+      "link": "",
+      "description": "",
+      "totalShares": 0,
+      "qrCode": "",
+      "coverUrl": "/IMG_0488.webp",
       "order": 56,
+      "quantity": 1,
+      "pixLink": "",
+      "value": 150,
+      "availableShares": 0
+    },
+    {
+      "id": "g26",
+      "order": 57,
       "link": "",
       "coverUrl": "/gifts/panela-pressao.jpg",
       "quantity": 1,
@@ -933,21 +948,6 @@
       "paymentMessage": "",
       "totalShares": 0,
       "pixLink": ""
-    },
-    {
-      "id": "g18",
-      "title": "Liquidificador ",
-      "paymentMessage": "",
-      "link": "",
-      "description": "",
-      "totalShares": 0,
-      "qrCode": "",
-      "coverUrl": "/IMG_0488.webp",
-      "order": 57,
-      "quantity": 1,
-      "pixLink": "",
-      "value": 150,
-      "availableShares": 0
     },
     {
       "id": "f-sabedoria",
