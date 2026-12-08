@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:15:04.451Z",
+  "updatedAt": "2026-12-08T12:15:07.560Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -710,24 +710,9 @@
       "totalShares": 0
     },
     {
-      "id": "f15",
-      "coverUrl": "/uploads/admin_media-1796683654508-211151c1-75bd-4ec0-8fb4-61beb702e597.jpg",
-      "title": "Vale 1 mês de streamings",
-      "order": 42,
-      "availableShares": 0,
-      "value": 249.71,
-      "pixLink": "",
-      "totalShares": 0,
-      "qrCode": "",
-      "paymentMessage": "",
-      "link": "",
-      "quantity": 1,
-      "description": ""
-    },
-    {
       "id": "gift-1796495981330",
       "title": "Abajur",
-      "order": 43,
+      "order": 42,
       "description": "",
       "paymentMessage": "",
       "value": 70,
@@ -740,19 +725,34 @@
       "link": ""
     },
     {
+      "id": "f15",
+      "coverUrl": "/uploads/admin_media-1796683654508-211151c1-75bd-4ec0-8fb4-61beb702e597.jpg",
+      "pixLink": "",
+      "value": 249.71,
+      "qrCode": "",
+      "title": "Vale 1 mês de streamings",
+      "order": 43,
+      "link": "",
+      "paymentMessage": "",
+      "description": "",
+      "availableShares": 0,
+      "totalShares": 0,
+      "quantity": 1
+    },
+    {
       "id": "g21",
       "title": "Sanduicheira e grill",
       "order": 44,
-      "coverUrl": "/gifts/sanduicheira-grill.jpg",
-      "qrCode": "",
-      "totalShares": 0,
-      "description": "",
-      "value": 160,
-      "pixLink": "",
-      "availableShares": 0,
       "quantity": 1,
+      "pixLink": "",
+      "value": 160,
+      "availableShares": 0,
       "paymentMessage": "",
-      "link": ""
+      "description": "",
+      "qrCode": "",
+      "link": "",
+      "coverUrl": "/gifts/sanduicheira-grill.jpg",
+      "totalShares": 0
     },
     {
       "id": "g42",
