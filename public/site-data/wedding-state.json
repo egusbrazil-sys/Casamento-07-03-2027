@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:15:02.481Z",
+  "updatedAt": "2026-12-08T12:15:04.451Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -710,9 +710,24 @@
       "totalShares": 0
     },
     {
+      "id": "f15",
+      "coverUrl": "/uploads/admin_media-1796683654508-211151c1-75bd-4ec0-8fb4-61beb702e597.jpg",
+      "title": "Vale 1 mês de streamings",
+      "order": 42,
+      "availableShares": 0,
+      "value": 249.71,
+      "pixLink": "",
+      "totalShares": 0,
+      "qrCode": "",
+      "paymentMessage": "",
+      "link": "",
+      "quantity": 1,
+      "description": ""
+    },
+    {
       "id": "gift-1796495981330",
       "title": "Abajur",
-      "order": 42,
+      "order": 43,
       "description": "",
       "paymentMessage": "",
       "value": 70,
@@ -723,21 +738,6 @@
       "availableShares": 0,
       "pixLink": "",
       "link": ""
-    },
-    {
-      "id": "f15",
-      "totalShares": 0,
-      "coverUrl": "/uploads/admin_media-1796683654508-211151c1-75bd-4ec0-8fb4-61beb702e597.jpg",
-      "pixLink": "",
-      "qrCode": "",
-      "description": "",
-      "title": "Vale 1 mês de streamings",
-      "order": 43,
-      "paymentMessage": "",
-      "link": "",
-      "availableShares": 0,
-      "value": 249.71,
-      "quantity": 1
     },
     {
       "id": "g21",
@@ -757,32 +757,32 @@
     {
       "id": "g42",
       "title": "Batedeira planetária",
-      "pixLink": "",
       "order": 45,
       "paymentMessage": "",
-      "qrCode": "",
-      "totalShares": 0,
-      "quantity": 1,
-      "description": "",
+      "availableShares": 0,
+      "pixLink": "",
       "value": 550,
+      "quantity": 1,
+      "qrCode": "",
       "coverUrl": "/IMG_0524.jpeg",
-      "link": "",
-      "availableShares": 0
+      "description": "",
+      "totalShares": 0,
+      "link": ""
     },
     {
       "id": "gift-1796496138574",
-      "pixLink": "",
-      "value": 280,
-      "link": "",
-      "totalShares": 0,
-      "qrCode": "",
-      "coverUrl": "/gifts/poltrona.jpg",
       "description": "",
-      "title": "Poltrona",
-      "order": 46,
+      "value": 280,
       "quantity": 1,
-      "paymentMessage": "",
-      "availableShares": 0
+      "pixLink": "",
+      "title": "Poltrona",
+      "link": "",
+      "order": 46,
+      "totalShares": 0,
+      "availableShares": 0,
+      "coverUrl": "/gifts/poltrona.jpg",
+      "qrCode": "",
+      "paymentMessage": ""
     },
     {
       "id": "gift-1796496180954",
