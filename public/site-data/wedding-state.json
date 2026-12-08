@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T11:57:17.711Z",
+  "updatedAt": "2026-12-08T11:57:20.440Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -936,18 +936,33 @@
     },
     {
       "id": "f-sabedoria",
-      "availableShares": 0,
-      "paymentMessage": "",
-      "qrCode": "",
       "value": 200,
-      "quantity": 1,
-      "pixLink": "",
-      "link": "",
-      "order": 57,
-      "coverUrl": "/IMG_0525.jpeg",
       "totalShares": 0,
       "description": "",
-      "title": "Cota para decisões sábias e zero pitacos"
+      "coverUrl": "/IMG_0525.jpeg",
+      "availableShares": 0,
+      "qrCode": "",
+      "title": "Cota para decisões sábias e zero pitacos",
+      "quantity": 1,
+      "paymentMessage": "",
+      "link": "",
+      "pixLink": "",
+      "order": 57
+    },
+    {
+      "id": "g-cama-bege",
+      "title": "Ar condicionado para João não morrer voltando pra Barreiras ",
+      "totalShares": 8,
+      "order": 58,
+      "description": "",
+      "availableShares": 8,
+      "coverUrl": "https://i.pinimg.com/736x/60/8c/fa/608cfa2194fef2122f4818377d2e5da6.jpg",
+      "value": 3000,
+      "quantity": 1,
+      "pixLink": "",
+      "qrCode": "",
+      "link": "",
+      "paymentMessage": ""
     },
     {
       "id": "g26",
@@ -962,22 +977,7 @@
       "description": "",
       "totalShares": 0,
       "quantity": 1,
-      "order": 58
-    },
-    {
-      "id": "g-cama-bege",
-      "title": "Ar condicionado para João não morrer voltando pra Barreiras ",
-      "totalShares": 8,
-      "order": 59,
-      "description": "",
-      "availableShares": 8,
-      "coverUrl": "https://i.pinimg.com/736x/60/8c/fa/608cfa2194fef2122f4818377d2e5da6.jpg",
-      "value": 3000,
-      "quantity": 1,
-      "pixLink": "",
-      "qrCode": "",
-      "link": "",
-      "paymentMessage": ""
+      "order": 59
     },
     {
       "id": "g25",
