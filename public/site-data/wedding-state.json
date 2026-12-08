@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T10:52:04.109Z",
+  "updatedAt": "2026-12-08T10:52:04.223Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -605,11 +605,26 @@
       "qrCode": ""
     },
     {
+      "id": "g18",
+      "availableShares": 0,
+      "order": 35,
+      "description": "",
+      "totalShares": 0,
+      "value": 150,
+      "pixLink": "",
+      "link": "",
+      "title": "Liquidificador ",
+      "coverUrl": "/IMG_0488.webp",
+      "qrCode": "",
+      "paymentMessage": "",
+      "quantity": 1
+    },
+    {
       "id": "gift-1796496180954",
       "value": 140,
       "coverUrl": "/gifts/tapete.jpg",
       "paymentMessage": "",
-      "order": 35,
+      "order": 36,
       "totalShares": 0,
       "pixLink": "",
       "quantity": 1,
@@ -618,21 +633,6 @@
       "link": "",
       "qrCode": "",
       "title": "Tapete"
-    },
-    {
-      "id": "g18",
-      "description": "",
-      "totalShares": 0,
-      "title": "Liquidificador ",
-      "quantity": 1,
-      "value": 150,
-      "qrCode": "",
-      "pixLink": "",
-      "coverUrl": "/IMG_0488.webp",
-      "availableShares": 0,
-      "link": "",
-      "order": 36,
-      "paymentMessage": ""
     },
     {
       "id": "gift-1796496243954",
@@ -651,18 +651,18 @@
     },
     {
       "id": "gift-1796496313855",
-      "value": 250,
-      "coverUrl": "/gifts/raque-tv.jpg",
-      "pixLink": "",
       "availableShares": 0,
-      "order": 38,
-      "totalShares": 0,
-      "paymentMessage": "",
-      "quantity": 1,
       "qrCode": "",
+      "title": "Raque de televisão ",
+      "paymentMessage": "",
+      "totalShares": 0,
       "description": "",
+      "pixLink": "",
+      "coverUrl": "/gifts/raque-tv.jpg",
+      "value": 250,
       "link": "",
-      "title": "Raque de televisão "
+      "quantity": 1,
+      "order": 38
     },
     {
       "id": "g12",
