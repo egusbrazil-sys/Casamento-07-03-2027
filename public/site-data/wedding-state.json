@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T16:35:32.670Z",
-  "reason": "gifts_reorder",
+  "updatedAt": "2026-12-08T16:35:38.310Z",
+  "reason": "manual_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -710,9 +710,24 @@
       "qrCode": ""
     },
     {
+      "id": "g-mesa-jantar",
+      "totalShares": 0,
+      "paymentMessage": "",
+      "order": 42,
+      "availableShares": 0,
+      "coverUrl": "https://i.pinimg.com/736x/04/9d/83/049d838fbcb1f375c3015f0d66a9efaf.jpg",
+      "quantity": 1,
+      "link": "",
+      "value": 2000,
+      "title": "Se por intervenção divina Deus tocar seu coração....",
+      "pixLink": "",
+      "description": "",
+      "qrCode": ""
+    },
+    {
       "id": "g25",
       "link": "",
-      "order": 42,
+      "order": 43,
       "availableShares": 0,
       "description": "",
       "coverUrl": "https://down-br.img.susercontent.com/file/br-11134207-820mc-mmkwup1h6homff",
@@ -733,11 +748,26 @@
       "qrCode": "",
       "pixLink": "",
       "availableShares": 0,
-      "order": 43,
+      "order": 44,
       "totalShares": 0,
       "paymentMessage": "",
       "coverUrl": "https://blog.sivale.mx/hubfs/vales-de-gasolina-para-pymes.png",
       "quantity": 1
+    },
+    {
+      "id": "rec-penteadeira",
+      "qrCode": "",
+      "title": "Penteadeira",
+      "value": 350,
+      "totalShares": 0,
+      "pixLink": "",
+      "coverUrl": "/gifts/penteadeira.webp",
+      "quantity": 1,
+      "description": "",
+      "availableShares": 0,
+      "paymentMessage": "",
+      "order": 44,
+      "link": ""
     },
     {
       "id": "f15",
@@ -751,7 +781,7 @@
       "qrCode": "",
       "link": "",
       "description": "",
-      "order": 44,
+      "order": 45,
       "availableShares": 0
     },
     {
@@ -759,7 +789,7 @@
       "totalShares": 0,
       "qrCode": "",
       "paymentMessage": "",
-      "order": 45,
+      "order": 46,
       "link": "",
       "coverUrl": "/gifts/sanduicheira-grill.jpg",
       "quantity": 1,
@@ -767,6 +797,21 @@
       "value": 160,
       "pixLink": "",
       "availableShares": 0,
+      "description": ""
+    },
+    {
+      "id": "g-lava-seca",
+      "pixLink": "",
+      "quantity": 1,
+      "coverUrl": "https://www.shutterstock.com/image-photo/waiting-concept-human-skeleton-sitting-260nw-2479897853.jpg",
+      "paymentMessage": "",
+      "link": "",
+      "title": "Poltrona confortável para o noivo esperar a noiva chegar ",
+      "value": 200,
+      "totalShares": 0,
+      "availableShares": 0,
+      "qrCode": "",
+      "order": 47,
       "description": ""
     },
     {
@@ -778,7 +823,7 @@
       "totalShares": 0,
       "description": "",
       "link": "",
-      "order": 46,
+      "order": 48,
       "pixLink": "",
       "quantity": 1,
       "availableShares": 0,
@@ -791,28 +836,13 @@
       "paymentMessage": "",
       "qrCode": "",
       "description": "",
-      "order": 47,
+      "order": 49,
       "pixLink": "",
       "availableShares": 0,
       "totalShares": 0,
       "title": "Abajur",
       "value": 70,
       "link": ""
-    },
-    {
-      "id": "gift-1796496138574",
-      "availableShares": 0,
-      "link": "",
-      "order": 48,
-      "description": "",
-      "coverUrl": "/gifts/poltrona.jpg",
-      "totalShares": 0,
-      "quantity": 1,
-      "paymentMessage": "",
-      "pixLink": "",
-      "title": "Poltrona",
-      "value": 280,
-      "qrCode": ""
     },
     {
       "id": "gift-1796496180954",
@@ -823,7 +853,7 @@
       "qrCode": "",
       "coverUrl": "/gifts/tapete.jpg",
       "link": "",
-      "order": 49,
+      "order": 50,
       "availableShares": 0,
       "pixLink": "",
       "paymentMessage": "",
@@ -831,7 +861,7 @@
     },
     {
       "id": "gift-1796496243954",
-      "order": 50,
+      "order": 51,
       "pixLink": "",
       "link": "",
       "description": "",
@@ -856,7 +886,7 @@
       "link": "",
       "totalShares": 0,
       "paymentMessage": "",
-      "order": 51,
+      "order": 52,
       "availableShares": 0
     },
     {
@@ -867,7 +897,7 @@
       "availableShares": 0,
       "description": "",
       "paymentMessage": "",
-      "order": 52,
+      "order": 53,
       "link": "",
       "totalShares": 0,
       "qrCode": "",
@@ -875,10 +905,25 @@
       "title": "Kit copos"
     },
     {
+      "id": "rec-raque-tv",
+      "description": "",
+      "coverUrl": "/gifts/raque-tv.jpg",
+      "quantity": 1,
+      "paymentMessage": "",
+      "pixLink": "",
+      "order": 53,
+      "availableShares": 0,
+      "link": "",
+      "qrCode": "",
+      "value": 250,
+      "title": "Raque de televisão",
+      "totalShares": 0
+    },
+    {
       "id": "g2",
       "description": "",
       "qrCode": "",
-      "order": 53,
+      "order": 54,
       "paymentMessage": "",
       "totalShares": 0,
       "availableShares": 0,
@@ -902,11 +947,11 @@
       "pixLink": "",
       "description": "",
       "qrCode": "",
-      "order": 54
+      "order": 55
     },
     {
       "id": "g11",
-      "order": 55,
+      "order": 56,
       "coverUrl": "https://http2.mlstatic.com/D_Q_NP_2X_650785-MLA117400925952_102026-AB.webp",
       "quantity": 1,
       "description": "",
@@ -932,11 +977,11 @@
       "link": "",
       "description": "",
       "pixLink": "",
-      "order": 56
+      "order": 57
     },
     {
       "id": "g4",
-      "order": 57,
+      "order": 58,
       "link": "",
       "totalShares": 0,
       "qrCode": "",
@@ -962,7 +1007,7 @@
       "link": "",
       "description": "",
       "availableShares": 0,
-      "order": 58
+      "order": 59
     },
     {
       "id": "g17",
@@ -975,9 +1020,24 @@
       "qrCode": "",
       "paymentMessage": "",
       "availableShares": 0,
-      "order": 59,
+      "order": 60,
       "link": "",
       "description": ""
+    },
+    {
+      "id": "rec-aluguel",
+      "qrCode": "",
+      "value": 100,
+      "title": "Ajuda no aluguel",
+      "paymentMessage": "",
+      "totalShares": 0,
+      "pixLink": "",
+      "quantity": 1,
+      "coverUrl": "/gifts/aluguel.webp",
+      "description": "",
+      "order": 60,
+      "link": "",
+      "availableShares": 0
     },
     {
       "id": "g22",
@@ -988,7 +1048,7 @@
       "totalShares": 0,
       "paymentMessage": "",
       "qrCode": "",
-      "order": 60,
+      "order": 61,
       "quantity": 1,
       "description": "",
       "availableShares": 0,
@@ -998,7 +1058,7 @@
       "id": "g7",
       "description": "",
       "qrCode": "",
-      "order": 61,
+      "order": 62,
       "paymentMessage": "",
       "availableShares": 0,
       "totalShares": 0,
@@ -1022,7 +1082,7 @@
       "totalShares": 0,
       "link": "",
       "paymentMessage": "",
-      "order": 62
+      "order": 63
     },
     {
       "id": "g19",
@@ -1031,7 +1091,7 @@
       "paymentMessage": "",
       "pixLink": "",
       "quantity": 1,
-      "order": 63,
+      "order": 64,
       "coverUrl": "https://product-hub-prd.madeiramadeira.com.br/801669728/images/555aa398-694b-4caf-9976-bce6ae956bbb81b16f43a7914be9f851480535.jpg",
       "link": "",
       "qrCode": "",
@@ -1049,7 +1109,7 @@
       "availableShares": 0,
       "link": "",
       "description": "",
-      "order": 64,
+      "order": 65,
       "totalShares": 0,
       "pixLink": "",
       "paymentMessage": ""
@@ -1065,7 +1125,7 @@
       "pixLink": "",
       "coverUrl": "/IMG_0496.jpeg",
       "quantity": 1,
-      "order": 65,
+      "order": 66,
       "availableShares": 0,
       "description": ""
     },
@@ -1073,7 +1133,7 @@
       "id": "g23",
       "paymentMessage": "",
       "description": "",
-      "order": 66,
+      "order": 67,
       "qrCode": "",
       "pixLink": "",
       "availableShares": 0,
@@ -1087,7 +1147,7 @@
     {
       "id": "g24",
       "description": "",
-      "order": 67,
+      "order": 68,
       "qrCode": "",
       "paymentMessage": "",
       "value": 70,
@@ -1112,41 +1172,11 @@
       "availableShares": 0,
       "paymentMessage": "",
       "totalShares": 0,
-      "order": 68
-    },
-    {
-      "id": "g-mesa-jantar",
-      "totalShares": 0,
-      "paymentMessage": "",
-      "order": 69,
-      "availableShares": 0,
-      "coverUrl": "https://i.pinimg.com/736x/04/9d/83/049d838fbcb1f375c3015f0d66a9efaf.jpg",
-      "quantity": 1,
-      "link": "",
-      "value": 2000,
-      "title": "Se por intervenção divina Deus tocar seu coração....",
-      "pixLink": "",
-      "description": "",
-      "qrCode": ""
-    },
-    {
-      "id": "g-lava-seca",
-      "pixLink": "",
-      "quantity": 1,
-      "coverUrl": "https://www.shutterstock.com/image-photo/waiting-concept-human-skeleton-sitting-260nw-2479897853.jpg",
-      "paymentMessage": "",
-      "link": "",
-      "title": "Poltrona confortável para o noivo esperar a noiva chegar ",
-      "value": 200,
-      "totalShares": 0,
-      "availableShares": 0,
-      "qrCode": "",
-      "order": 70,
-      "description": ""
+      "order": 69
     },
     {
       "id": "g18b",
-      "order": 71,
+      "order": 70,
       "description": "",
       "paymentMessage": "",
       "availableShares": 0,
@@ -1163,7 +1193,7 @@
       "id": "g-sofa",
       "totalShares": 0,
       "paymentMessage": "",
-      "order": 72,
+      "order": 71,
       "qrCode": "",
       "pixLink": "",
       "title": "Sofá retrátil dos sonhos",
@@ -1177,7 +1207,7 @@
     {
       "id": "g-cama-box",
       "link": "",
-      "order": 73,
+      "order": 72,
       "pixLink": "",
       "qrCode": "",
       "totalShares": 0,
@@ -1200,9 +1230,24 @@
       "description": "",
       "link": "",
       "quantity": 1,
-      "order": 74,
+      "order": 73,
       "paymentMessage": "",
       "coverUrl": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m2vkvu744rgzdc"
+    },
+    {
+      "id": "rec-poltrona",
+      "availableShares": 0,
+      "coverUrl": "/gifts/poltrona.jpg",
+      "description": "",
+      "link": "",
+      "order": 74,
+      "paymentMessage": "",
+      "pixLink": "",
+      "qrCode": "",
+      "quantity": 1,
+      "title": "Poltrona",
+      "totalShares": 0,
+      "value": 300
     }
   ],
   "songs": [],
