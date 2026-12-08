@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:13:27.853Z",
+  "updatedAt": "2026-12-08T12:13:30.699Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -875,6 +875,21 @@
       "description": ""
     },
     {
+      "id": "g21",
+      "quantity": 1,
+      "availableShares": 0,
+      "qrCode": "",
+      "totalShares": 0,
+      "paymentMessage": "",
+      "link": "",
+      "title": "Sanduicheira e grill",
+      "pixLink": "",
+      "order": 53,
+      "value": 160,
+      "coverUrl": "/gifts/sanduicheira-grill.jpg",
+      "description": ""
+    },
+    {
       "id": "g11",
       "quantity": 1,
       "link": "",
@@ -886,23 +901,8 @@
       "availableShares": 0,
       "coverUrl": "https://http2.mlstatic.com/D_Q_NP_2X_650785-MLA117400925952_102026-AB.webp",
       "title": "Panela de pressão ",
-      "order": 53,
+      "order": 54,
       "description": ""
-    },
-    {
-      "id": "g21",
-      "link": "",
-      "description": "",
-      "availableShares": 0,
-      "totalShares": 0,
-      "quantity": 1,
-      "qrCode": "",
-      "paymentMessage": "",
-      "value": 160,
-      "coverUrl": "/gifts/sanduicheira-grill.jpg",
-      "pixLink": "",
-      "title": "Sanduicheira e grill",
-      "order": 54
     },
     {
       "id": "g14",
@@ -921,18 +921,18 @@
     },
     {
       "id": "g17",
-      "availableShares": 0,
-      "title": "Frigideira comum antiaderente ",
-      "order": 56,
       "totalShares": 0,
-      "coverUrl": "/IMG_0499.webp",
-      "paymentMessage": "",
-      "pixLink": "",
       "description": "",
-      "value": 99,
+      "coverUrl": "/IMG_0499.webp",
+      "title": "Frigideira comum antiaderente ",
+      "quantity": 1,
+      "order": 56,
+      "paymentMessage": "",
+      "availableShares": 0,
       "qrCode": "",
       "link": "",
-      "quantity": 1
+      "value": 99,
+      "pixLink": ""
     },
     {
       "id": "g22",
