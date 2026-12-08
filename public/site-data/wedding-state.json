@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:17:12.821Z",
+  "updatedAt": "2026-12-08T12:17:16.321Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -500,6 +500,21 @@
       "link": ""
     },
     {
+      "id": "g27",
+      "qrCode": "",
+      "title": "Micro-ondas",
+      "description": "",
+      "order": 28,
+      "totalShares": 0,
+      "coverUrl": "https://a-static.mlcdn.com.br/1500x1500/micro-ondas-electrolux-mec41-31l-inox/magazineluiza/011338500/3eef5bbfd8f7bce84e5b530be753a0c6.jpg",
+      "value": 650,
+      "availableShares": 0,
+      "quantity": 1,
+      "link": "",
+      "pixLink": "",
+      "paymentMessage": ""
+    },
+    {
       "id": "gift-1796495903021",
       "description": "",
       "pixLink": "",
@@ -510,24 +525,9 @@
       "qrCode": "",
       "value": 50,
       "title": "Travesseiro ",
-      "order": 28,
+      "order": 29,
       "availableShares": 0,
       "quantity": 1
-    },
-    {
-      "id": "g27",
-      "qrCode": "",
-      "title": "Micro-ondas",
-      "description": "",
-      "order": 29,
-      "totalShares": 0,
-      "coverUrl": "https://a-static.mlcdn.com.br/1500x1500/micro-ondas-electrolux-mec41-31l-inox/magazineluiza/011338500/3eef5bbfd8f7bce84e5b530be753a0c6.jpg",
-      "value": 650,
-      "availableShares": 0,
-      "quantity": 1,
-      "link": "",
-      "pixLink": "",
-      "paymentMessage": ""
     },
     {
       "id": "f14",
