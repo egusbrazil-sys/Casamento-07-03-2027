@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:11:48.041Z",
+  "updatedAt": "2026-12-08T12:11:49.938Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -650,25 +650,10 @@
       "quantity": 1
     },
     {
-      "id": "gift-1796495494966",
-      "availableShares": 0,
-      "value": 170,
-      "link": "",
-      "quantity": 1,
-      "order": 38,
-      "title": "Aspirador de pó",
-      "paymentMessage": "",
-      "description": "",
-      "coverUrl": "/gifts/aspirador-po.jpg",
-      "qrCode": "",
-      "pixLink": "",
-      "totalShares": 0
-    },
-    {
       "id": "g26",
       "coverUrl": "/gifts/panela-pressao.jpg",
       "title": "Panela de pressão elétrica ",
-      "order": 39,
+      "order": 38,
       "pixLink": "",
       "qrCode": "",
       "paymentMessage": "",
@@ -678,6 +663,21 @@
       "quantity": 1,
       "link": "",
       "description": ""
+    },
+    {
+      "id": "gift-1796495494966",
+      "availableShares": 0,
+      "value": 170,
+      "link": "",
+      "quantity": 1,
+      "order": 39,
+      "title": "Aspirador de pó",
+      "paymentMessage": "",
+      "description": "",
+      "coverUrl": "/gifts/aspirador-po.jpg",
+      "qrCode": "",
+      "pixLink": "",
+      "totalShares": 0
     },
     {
       "id": "f-sabedoria",
