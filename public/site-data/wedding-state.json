@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:03:49.950Z",
+  "updatedAt": "2026-12-08T12:03:51.933Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -830,6 +830,21 @@
       "pixLink": ""
     },
     {
+      "id": "f-carinho-gato",
+      "value": 60,
+      "quantity": 1,
+      "availableShares": 0,
+      "link": "",
+      "totalShares": 0,
+      "description": "",
+      "order": 50,
+      "paymentMessage": "",
+      "coverUrl": "/IMG_0528.jpeg",
+      "pixLink": "",
+      "qrCode": "",
+      "title": "Carinho extra pros noivos"
+    },
+    {
       "id": "g17",
       "coverUrl": "/IMG_0499.webp",
       "link": "",
@@ -838,26 +853,11 @@
       "totalShares": 0,
       "description": "",
       "value": 99,
-      "order": 50,
+      "order": 51,
       "title": "Frigideira comum antiaderente ",
       "pixLink": "",
       "quantity": 1,
       "availableShares": 0
-    },
-    {
-      "id": "f-carinho-gato",
-      "value": 60,
-      "qrCode": "",
-      "totalShares": 0,
-      "description": "",
-      "quantity": 1,
-      "availableShares": 0,
-      "title": "Carinho extra pros noivos",
-      "coverUrl": "/IMG_0528.jpeg",
-      "link": "",
-      "order": 51,
-      "paymentMessage": "",
-      "pixLink": ""
     },
     {
       "id": "g22",
@@ -876,18 +876,18 @@
     },
     {
       "id": "g42",
-      "availableShares": 0,
-      "title": "Batedeira planetária",
-      "totalShares": 0,
-      "description": "",
       "quantity": 1,
-      "order": 53,
-      "pixLink": "",
       "qrCode": "",
-      "paymentMessage": "",
       "value": 550,
+      "paymentMessage": "",
+      "link": "",
+      "availableShares": 0,
+      "order": 53,
+      "totalShares": 0,
       "coverUrl": "/IMG_0524.jpeg",
-      "link": ""
+      "description": "",
+      "pixLink": "",
+      "title": "Batedeira planetária"
     },
     {
       "id": "g7",
