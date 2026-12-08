@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:15:59.278Z",
-  "reason": "gift_save",
+  "updatedAt": "2026-12-08T12:16:42.040Z",
+  "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -755,21 +755,6 @@
       "value": 550
     },
     {
-      "id": "rec-penteadeira",
-      "coverUrl": "/gifts/penteadeira.webp",
-      "pixLink": "",
-      "paymentMessage": "",
-      "link": "",
-      "qrCode": "",
-      "value": 350,
-      "description": "",
-      "title": "Penteadeira",
-      "order": 44,
-      "totalShares": 0,
-      "quantity": 1,
-      "availableShares": 0
-    },
-    {
       "id": "gift-1796495981330",
       "coverUrl": "/gifts/abajur.jpg",
       "availableShares": 0,
@@ -890,36 +875,6 @@
       "link": ""
     },
     {
-      "id": "g11",
-      "totalShares": 0,
-      "pixLink": "",
-      "description": "",
-      "qrCode": "",
-      "coverUrl": "https://http2.mlstatic.com/D_Q_NP_2X_650785-MLA117400925952_102026-AB.webp",
-      "paymentMessage": "",
-      "availableShares": 0,
-      "title": "Panela de pressão ",
-      "order": 53,
-      "quantity": 1,
-      "value": 80,
-      "link": ""
-    },
-    {
-      "id": "rec-raque-tv",
-      "totalShares": 0,
-      "link": "",
-      "coverUrl": "/gifts/raque-tv.jpg",
-      "description": "",
-      "qrCode": "",
-      "value": 250,
-      "availableShares": 0,
-      "quantity": 1,
-      "paymentMessage": "",
-      "pixLink": "",
-      "order": 53,
-      "title": "Raque de televisão"
-    },
-    {
       "id": "g27",
       "title": "Micro-ondas",
       "description": "",
@@ -932,7 +887,22 @@
       "availableShares": 0,
       "quantity": 1,
       "pixLink": "",
-      "order": 54
+      "order": 53
+    },
+    {
+      "id": "g11",
+      "totalShares": 0,
+      "quantity": 1,
+      "value": 80,
+      "link": "",
+      "title": "Panela de pressão ",
+      "order": 54,
+      "description": "",
+      "availableShares": 0,
+      "paymentMessage": "",
+      "qrCode": "",
+      "pixLink": "",
+      "coverUrl": "https://http2.mlstatic.com/D_Q_NP_2X_650785-MLA117400925952_102026-AB.webp"
     },
     {
       "id": "g4",
@@ -1023,21 +993,6 @@
       "coverUrl": "/IMG_0494.jpeg",
       "link": "",
       "availableShares": 0
-    },
-    {
-      "id": "rec-aluguel",
-      "quantity": 1,
-      "paymentMessage": "",
-      "qrCode": "",
-      "description": "",
-      "link": "",
-      "availableShares": 0,
-      "order": 60,
-      "title": "Ajuda no aluguel",
-      "pixLink": "",
-      "value": 100,
-      "coverUrl": "/gifts/aluguel.webp",
-      "totalShares": 0
     },
     {
       "id": "g9",
