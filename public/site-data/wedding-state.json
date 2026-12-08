@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:07:24.639Z",
+  "updatedAt": "2026-12-08T12:07:24.642Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -680,6 +680,21 @@
       "pixLink": ""
     },
     {
+      "id": "g25",
+      "value": 120,
+      "qrCode": "",
+      "link": "",
+      "coverUrl": "https://down-br.img.susercontent.com/file/br-11134207-820mc-mmkwup1h6homff",
+      "title": "Mixer ",
+      "order": 40,
+      "availableShares": 0,
+      "quantity": 1,
+      "pixLink": "",
+      "description": "",
+      "paymentMessage": "",
+      "totalShares": 0
+    },
+    {
       "id": "gift-1796496138574",
       "coverUrl": "/gifts/poltrona.jpg",
       "paymentMessage": "",
@@ -687,27 +702,12 @@
       "link": "",
       "totalShares": 0,
       "availableShares": 0,
-      "order": 40,
+      "order": 41,
       "title": "Poltrona",
       "qrCode": "",
       "value": 280,
       "description": "",
       "quantity": 1
-    },
-    {
-      "id": "g25",
-      "coverUrl": "https://down-br.img.susercontent.com/file/br-11134207-820mc-mmkwup1h6homff",
-      "pixLink": "",
-      "availableShares": 0,
-      "link": "",
-      "qrCode": "",
-      "value": 120,
-      "description": "",
-      "totalShares": 0,
-      "title": "Mixer ",
-      "order": 41,
-      "quantity": 1,
-      "paymentMessage": ""
     },
     {
       "id": "gift-1796496180954",
@@ -726,18 +726,18 @@
     },
     {
       "id": "gift-1796496243954",
-      "link": "",
-      "quantity": 1,
       "paymentMessage": "",
-      "pixLink": "",
+      "quantity": 1,
       "qrCode": "",
-      "availableShares": 0,
-      "value": 100,
       "totalShares": 0,
-      "description": "",
-      "coverUrl": "/gifts/mesa-centro.jpg",
       "title": "Mesa de centro",
-      "order": 43
+      "availableShares": 0,
+      "order": 43,
+      "link": "",
+      "pixLink": "",
+      "value": 100,
+      "description": "",
+      "coverUrl": "/gifts/mesa-centro.jpg"
     },
     {
       "id": "gift-1796496313855",
