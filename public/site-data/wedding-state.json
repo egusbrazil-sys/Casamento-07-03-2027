@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T11:59:10.329Z",
+  "updatedAt": "2026-12-08T11:59:12.129Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -1040,6 +1040,21 @@
       "availableShares": 0
     },
     {
+      "id": "f4",
+      "title": "Ajuda na lua de mel",
+      "paymentMessage": "",
+      "quantity": 0,
+      "availableShares": 10,
+      "order": 64,
+      "link": "",
+      "pixLink": "",
+      "value": 3000,
+      "qrCode": "",
+      "coverUrl": "https://1.bp.blogspot.com/-LlR-3jj5E84/XZ6btFvfjeI/AAAAAAABFSY/n-saMOhcaxAWaCf47vYE_W6bSXEXNvJmACLcBGAsYHQ/s1600/09%2B-%2BREBELDE%2B%25E2%2580%2593%2BTerceira%2BTemporada%2B%2528Parte%2B1%2529.png",
+      "description": "",
+      "totalShares": 10
+    },
+    {
       "id": "g15",
       "value": 130,
       "quantity": 1,
@@ -1050,39 +1065,24 @@
       "link": "",
       "totalShares": 0,
       "description": "",
-      "order": 64,
+      "order": 65,
       "coverUrl": "/IMG_0504.webp",
       "availableShares": 0
     },
     {
-      "id": "f4",
-      "title": "Ajuda na lua de mel",
-      "paymentMessage": "",
-      "quantity": 0,
-      "availableShares": 10,
-      "order": 65,
-      "link": "",
-      "pixLink": "",
-      "value": 3000,
-      "qrCode": "",
-      "coverUrl": "https://1.bp.blogspot.com/-LlR-3jj5E84/XZ6btFvfjeI/AAAAAAABFSY/n-saMOhcaxAWaCf47vYE_W6bSXEXNvJmACLcBGAsYHQ/s1600/09%2B-%2BREBELDE%2B%25E2%2580%2593%2BTerceira%2BTemporada%2B%2528Parte%2B1%2529.png",
-      "description": "",
-      "totalShares": 10
-    },
-    {
       "id": "g18b",
-      "title": "Cafeteira Espresso & Cappuccino",
-      "description": "",
       "value": 480,
-      "coverUrl": "https://americanas.vtexassets.com/arquivos/ids/534654/7461190862_2_xlarge.jpg?v=638750833386770000",
-      "link": "",
       "qrCode": "",
-      "paymentMessage": "",
       "totalShares": 0,
-      "availableShares": 0,
+      "description": "",
       "quantity": 1,
-      "pixLink": "",
-      "order": 66
+      "coverUrl": "https://americanas.vtexassets.com/arquivos/ids/534654/7461190862_2_xlarge.jpg?v=638750833386770000",
+      "availableShares": 0,
+      "title": "Cafeteira Espresso & Cappuccino",
+      "order": 66,
+      "paymentMessage": "",
+      "link": "",
+      "pixLink": ""
     },
     {
       "id": "g-mesa-jantar",
@@ -1191,18 +1191,18 @@
     },
     {
       "id": "f-julius",
-      "title": "Desconto do Julius (se não comprar nada, o desconto é maior)",
-      "description": "",
-      "value": 75,
-      "coverUrl": "/IMG_0527.jpeg",
-      "link": "",
-      "qrCode": "",
-      "paymentMessage": "",
-      "totalShares": 0,
       "availableShares": 0,
-      "quantity": 1,
+      "coverUrl": "/IMG_0527.jpeg",
+      "description": "",
+      "link": "",
+      "order": 74,
+      "paymentMessage": "",
       "pixLink": "",
-      "order": 74
+      "qrCode": "",
+      "quantity": 1,
+      "title": "Desconto do Julius (se não comprar nada, o desconto é maior)",
+      "totalShares": 0,
+      "value": 75
     }
   ],
   "songs": [],
