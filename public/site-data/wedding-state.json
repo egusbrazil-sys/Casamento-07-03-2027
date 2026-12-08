@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:39:17.015Z",
+  "updatedAt": "2026-12-08T12:41:56.607Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -1130,21 +1130,6 @@
       "quantity": 1
     },
     {
-      "id": "g-mesa-jantar",
-      "link": "",
-      "title": "Mesa de jantar 4 cadeiras",
-      "paymentMessage": "",
-      "order": 70,
-      "quantity": 1,
-      "qrCode": "",
-      "description": "",
-      "totalShares": 0,
-      "value": 1400,
-      "availableShares": 0,
-      "coverUrl": "/IMG_0517.jpeg",
-      "pixLink": ""
-    },
-    {
       "id": "g-lava-seca",
       "pixLink": "",
       "quantity": 1,
@@ -1153,11 +1138,26 @@
       "value": 200,
       "coverUrl": "https://www.shutterstock.com/image-photo/waiting-concept-human-skeleton-sitting-260nw-2479897853.jpg",
       "qrCode": "",
-      "order": 71,
+      "order": 70,
       "totalShares": 0,
       "availableShares": 0,
       "title": "Poltrona confortável para o noivo esperar a noiva chegar ",
       "link": ""
+    },
+    {
+      "id": "g-mesa-jantar",
+      "link": "",
+      "title": "Mesa de jantar 4 cadeiras",
+      "paymentMessage": "",
+      "order": 71,
+      "quantity": 1,
+      "qrCode": "",
+      "description": "",
+      "totalShares": 0,
+      "value": 1400,
+      "availableShares": 0,
+      "coverUrl": "/IMG_0517.jpeg",
+      "pixLink": ""
     },
     {
       "id": "g-sofa",
