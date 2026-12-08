@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:14:32.555Z",
+  "updatedAt": "2026-12-08T12:14:35.874Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -711,18 +711,18 @@
     },
     {
       "id": "gift-1796495981330",
-      "quantity": 1,
-      "value": 70,
+      "paymentMessage": "",
       "title": "Abajur",
       "order": 42,
-      "link": "",
+      "description": "",
+      "value": 70,
       "totalShares": 0,
+      "quantity": 1,
       "qrCode": "",
-      "coverUrl": "/gifts/abajur.jpg",
-      "pixLink": "",
       "availableShares": 0,
-      "paymentMessage": "",
-      "description": ""
+      "coverUrl": "/gifts/abajur.jpg",
+      "link": "",
+      "pixLink": ""
     },
     {
       "id": "g21",
@@ -742,17 +742,17 @@
     {
       "id": "g42",
       "title": "Batedeira planetária",
-      "order": 44,
-      "coverUrl": "/IMG_0524.jpeg",
-      "value": 550,
-      "qrCode": "",
-      "link": "",
-      "description": "",
-      "availableShares": 0,
-      "totalShares": 0,
       "pixLink": "",
+      "order": 44,
       "paymentMessage": "",
-      "quantity": 1
+      "qrCode": "",
+      "totalShares": 0,
+      "quantity": 1,
+      "description": "",
+      "value": 550,
+      "coverUrl": "/IMG_0524.jpeg",
+      "link": "",
+      "availableShares": 0
     },
     {
       "id": "gift-1796496138574",
@@ -1160,21 +1160,6 @@
       "link": ""
     },
     {
-      "id": "g-lava-seca",
-      "availableShares": 0,
-      "qrCode": "",
-      "pixLink": "",
-      "title": "Máquina de lavar e secar",
-      "order": 72,
-      "value": 2200,
-      "quantity": 1,
-      "paymentMessage": "",
-      "link": "",
-      "totalShares": 0,
-      "coverUrl": "/IMG_0522.jpeg",
-      "description": ""
-    },
-    {
       "id": "f15",
       "totalShares": 0,
       "link": "",
@@ -1187,7 +1172,22 @@
       "availableShares": 0,
       "qrCode": "",
       "title": "Vale 1 mês de streamings",
-      "order": 73
+      "order": 72
+    },
+    {
+      "id": "g-lava-seca",
+      "availableShares": 0,
+      "qrCode": "",
+      "pixLink": "",
+      "title": "Máquina de lavar e secar",
+      "order": 73,
+      "value": 2200,
+      "quantity": 1,
+      "paymentMessage": "",
+      "link": "",
+      "totalShares": 0,
+      "coverUrl": "/IMG_0522.jpeg",
+      "description": ""
     },
     {
       "id": "f-julius",
