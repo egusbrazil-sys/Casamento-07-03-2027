@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:36:04.624Z",
-  "reason": "gift_save",
+  "updatedAt": "2026-12-08T12:37:31.779Z",
+  "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -755,21 +755,6 @@
       "qrCode": ""
     },
     {
-      "id": "rec-penteadeira",
-      "value": 350,
-      "coverUrl": "/gifts/penteadeira.webp",
-      "qrCode": "",
-      "link": "",
-      "totalShares": 0,
-      "description": "",
-      "title": "Penteadeira",
-      "paymentMessage": "",
-      "pixLink": "",
-      "order": 44,
-      "availableShares": 0,
-      "quantity": 1
-    },
-    {
       "id": "g21",
       "totalShares": 0,
       "value": 160,
@@ -905,21 +890,6 @@
       "description": ""
     },
     {
-      "id": "rec-raque-tv",
-      "order": 53,
-      "pixLink": "",
-      "quantity": 1,
-      "title": "Raque de televisão",
-      "description": "",
-      "totalShares": 0,
-      "coverUrl": "/gifts/raque-tv.jpg",
-      "availableShares": 0,
-      "qrCode": "",
-      "paymentMessage": "",
-      "value": 250,
-      "link": ""
-    },
-    {
       "id": "g13",
       "description": "",
       "link": "",
@@ -1023,21 +993,6 @@
       "description": "",
       "pixLink": "",
       "order": 60
-    },
-    {
-      "id": "rec-aluguel",
-      "quantity": 1,
-      "description": "",
-      "paymentMessage": "",
-      "availableShares": 0,
-      "value": 100,
-      "pixLink": "",
-      "qrCode": "",
-      "order": 60,
-      "link": "",
-      "coverUrl": "/gifts/aluguel.webp",
-      "title": "Ajuda no aluguel",
-      "totalShares": 0
     },
     {
       "id": "g7",
@@ -1205,21 +1160,6 @@
       "title": "Sofá retrátil dos sonhos"
     },
     {
-      "id": "g-cama-box",
-      "order": 72,
-      "totalShares": 0,
-      "coverUrl": "/IMG_0516.jpeg",
-      "title": "Cama box casal com colchão",
-      "availableShares": 0,
-      "pixLink": "",
-      "paymentMessage": "",
-      "description": "",
-      "qrCode": "",
-      "link": "",
-      "quantity": 1,
-      "value": 1600
-    },
-    {
       "id": "g-lava-seca",
       "title": "Poltrona confortável para o noivo esperar a noiva chegar ",
       "description": "",
@@ -1232,7 +1172,22 @@
       "availableShares": 0,
       "quantity": 1,
       "pixLink": "",
-      "order": 73
+      "order": 72
+    },
+    {
+      "id": "g-cama-box",
+      "order": 73,
+      "totalShares": 0,
+      "coverUrl": "/IMG_0516.jpeg",
+      "title": "Cama box casal com colchão",
+      "availableShares": 0,
+      "pixLink": "",
+      "paymentMessage": "",
+      "description": "",
+      "qrCode": "",
+      "link": "",
+      "quantity": 1,
+      "value": 1600
     },
     {
       "id": "f-julius",
