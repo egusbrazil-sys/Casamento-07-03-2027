@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:05:33.680Z",
+  "updatedAt": "2026-12-08T12:05:36.269Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -621,18 +621,18 @@
     },
     {
       "id": "gift-1796496095259",
-      "totalShares": 0,
-      "pixLink": "",
-      "description": "",
-      "order": 36,
-      "quantity": 1,
-      "link": "",
       "title": "Penteadeira ",
+      "quantity": 1,
+      "order": 36,
       "paymentMessage": "",
+      "value": 300,
+      "pixLink": "",
       "availableShares": 0,
       "coverUrl": "/gifts/penteadeira.webp",
-      "value": 300,
-      "qrCode": ""
+      "link": "",
+      "qrCode": "",
+      "totalShares": 0,
+      "description": ""
     },
     {
       "id": "f-carinho-gato",
@@ -650,21 +650,6 @@
       "order": 37
     },
     {
-      "id": "f-sabedoria",
-      "quantity": 1,
-      "paymentMessage": "",
-      "order": 38,
-      "link": "",
-      "title": "Cota para decisões sábias e zero pitacos",
-      "totalShares": 0,
-      "description": "",
-      "pixLink": "",
-      "availableShares": 0,
-      "value": 200,
-      "coverUrl": "/IMG_0525.jpeg",
-      "qrCode": ""
-    },
-    {
       "id": "gift-1796495494966",
       "totalShares": 0,
       "description": "",
@@ -675,9 +660,24 @@
       "link": "",
       "quantity": 1,
       "coverUrl": "/gifts/aspirador-po.jpg",
-      "order": 39,
+      "order": 38,
       "title": "Aspirador de pó",
       "pixLink": ""
+    },
+    {
+      "id": "f-sabedoria",
+      "totalShares": 0,
+      "description": "",
+      "qrCode": "",
+      "coverUrl": "/IMG_0525.jpeg",
+      "link": "",
+      "value": 200,
+      "availableShares": 0,
+      "order": 39,
+      "quantity": 1,
+      "title": "Cota para decisões sábias e zero pitacos",
+      "pixLink": "",
+      "paymentMessage": ""
     },
     {
       "id": "gift-1796496138574",
