@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:41:56.607Z",
+  "updatedAt": "2026-12-08T12:44:32.163Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -1115,6 +1115,21 @@
       "quantity": 1
     },
     {
+      "id": "g-lava-seca",
+      "qrCode": "",
+      "totalShares": 0,
+      "coverUrl": "https://www.shutterstock.com/image-photo/waiting-concept-human-skeleton-sitting-260nw-2479897853.jpg",
+      "value": 200,
+      "paymentMessage": "",
+      "order": 69,
+      "availableShares": 0,
+      "title": "Poltrona confortável para o noivo esperar a noiva chegar ",
+      "description": "",
+      "pixLink": "",
+      "quantity": 1,
+      "link": ""
+    },
+    {
       "id": "g18b",
       "value": 480,
       "link": "",
@@ -1125,24 +1140,9 @@
       "title": "Cafeteira Espresso & Cappuccino",
       "pixLink": "",
       "totalShares": 0,
-      "order": 69,
+      "order": 70,
       "paymentMessage": "",
       "quantity": 1
-    },
-    {
-      "id": "g-lava-seca",
-      "pixLink": "",
-      "quantity": 1,
-      "description": "",
-      "paymentMessage": "",
-      "value": 200,
-      "coverUrl": "https://www.shutterstock.com/image-photo/waiting-concept-human-skeleton-sitting-260nw-2479897853.jpg",
-      "qrCode": "",
-      "order": 70,
-      "totalShares": 0,
-      "availableShares": 0,
-      "title": "Poltrona confortável para o noivo esperar a noiva chegar ",
-      "link": ""
     },
     {
       "id": "g-mesa-jantar",
