@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:05:03.796Z",
+  "updatedAt": "2026-12-08T12:05:05.734Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -980,6 +980,21 @@
       "order": 59
     },
     {
+      "id": "g25",
+      "quantity": 1,
+      "title": "Mixer ",
+      "totalShares": 0,
+      "description": "",
+      "order": 60,
+      "paymentMessage": "",
+      "availableShares": 0,
+      "pixLink": "",
+      "value": 120,
+      "link": "",
+      "qrCode": "",
+      "coverUrl": "https://down-br.img.susercontent.com/file/br-11134207-820mc-mmkwup1h6homff"
+    },
+    {
       "id": "f-sabedoria",
       "value": 200,
       "pixLink": "",
@@ -992,21 +1007,6 @@
       "paymentMessage": "",
       "coverUrl": "/IMG_0525.jpeg",
       "link": "",
-      "order": 60
-    },
-    {
-      "id": "g25",
-      "title": "Mixer ",
-      "description": "",
-      "value": 120,
-      "coverUrl": "https://down-br.img.susercontent.com/file/br-11134207-820mc-mmkwup1h6homff",
-      "link": "",
-      "qrCode": "",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "availableShares": 0,
-      "quantity": 1,
-      "pixLink": "",
       "order": 61
     },
     {
