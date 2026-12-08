@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:12:23.908Z",
+  "updatedAt": "2026-12-08T12:12:35.733Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -667,17 +667,17 @@
     {
       "id": "f-sabedoria",
       "availableShares": 0,
-      "qrCode": "",
+      "link": "",
       "coverUrl": "/IMG_0525.jpeg",
+      "paymentMessage": "",
+      "value": 200,
+      "quantity": 1,
+      "description": "",
       "totalShares": 0,
       "title": "Cota para decisões sábias e zero pitacos",
       "order": 39,
-      "value": 200,
-      "description": "",
-      "paymentMessage": "",
       "pixLink": "",
-      "link": "",
-      "quantity": 1
+      "qrCode": ""
     },
     {
       "id": "g25",
@@ -696,18 +696,18 @@
     },
     {
       "id": "gift-1796495981330",
-      "title": "Abajur",
-      "order": 41,
-      "qrCode": "",
-      "availableShares": 0,
-      "pixLink": "",
-      "paymentMessage": "",
       "coverUrl": "/gifts/abajur.jpg",
-      "value": 70,
-      "quantity": 1,
-      "description": "",
+      "pixLink": "",
       "totalShares": 0,
-      "link": ""
+      "description": "",
+      "link": "",
+      "paymentMessage": "",
+      "qrCode": "",
+      "value": 70,
+      "availableShares": 0,
+      "title": "Abajur",
+      "quantity": 1,
+      "order": 41
     },
     {
       "id": "f3",
@@ -995,6 +995,21 @@
       "link": ""
     },
     {
+      "id": "g21",
+      "coverUrl": "/gifts/sanduicheira-grill.jpg",
+      "availableShares": 0,
+      "paymentMessage": "",
+      "totalShares": 0,
+      "title": "Sanduicheira e grill",
+      "order": 61,
+      "link": "",
+      "qrCode": "",
+      "description": "",
+      "value": 160,
+      "quantity": 1,
+      "pixLink": ""
+    },
+    {
       "id": "g16",
       "paymentMessage": "",
       "quantity": 1,
@@ -1002,27 +1017,12 @@
       "qrCode": "",
       "title": "Jogo de toalha de rosto",
       "description": "",
-      "order": 61,
+      "order": 62,
       "availableShares": 0,
       "link": "",
       "value": 150,
       "totalShares": 0,
       "coverUrl": "/IMG_0491.webp"
-    },
-    {
-      "id": "g21",
-      "coverUrl": "/gifts/sanduicheira-grill.jpg",
-      "availableShares": 0,
-      "paymentMessage": "",
-      "totalShares": 0,
-      "title": "Sanduicheira e grill",
-      "order": 62,
-      "link": "",
-      "qrCode": "",
-      "description": "",
-      "value": 160,
-      "quantity": 1,
-      "pixLink": ""
     },
     {
       "id": "g5",
