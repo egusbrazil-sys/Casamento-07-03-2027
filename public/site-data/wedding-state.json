@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T10:51:11.312Z",
+  "updatedAt": "2026-12-08T10:51:26.499Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -441,18 +441,18 @@
     },
     {
       "id": "gift-1796480154471",
-      "coverUrl": "https://i.pinimg.com/originals/df/a5/c4/dfa5c40f5c6b42c698d0daaf588d2110.jpg",
-      "quantity": 1,
-      "paymentMessage": "Nossa cozinha agradece profundamente o investimento!",
       "title": "Cota para Não Deixar João Cozinhar Sozinho",
-      "value": 120,
-      "link": "",
-      "qrCode": "",
-      "totalShares": 0,
       "pixLink": "",
-      "order": 24,
+      "qrCode": "",
+      "quantity": 1,
+      "link": "",
+      "coverUrl": "https://i.pinimg.com/originals/df/a5/c4/dfa5c40f5c6b42c698d0daaf588d2110.jpg",
       "description": "",
-      "availableShares": 0
+      "totalShares": 0,
+      "availableShares": 0,
+      "paymentMessage": "Nossa cozinha agradece profundamente o investimento!",
+      "order": 24,
+      "value": 120
     },
     {
       "id": "gift-1796495903021",
@@ -471,18 +471,18 @@
     },
     {
       "id": "f2",
-      "order": 26,
-      "totalShares": 8,
-      "link": "",
-      "qrCode": "",
-      "value": 4500,
-      "description": "",
-      "paymentMessage": "",
-      "title": "Robô aspirador (liberar Laianny e João)",
       "quantity": 1,
+      "title": "Robô aspirador (liberar Laianny e João)",
+      "coverUrl": "/IMG_0515.jpeg",
+      "description": "",
+      "value": 4500,
+      "totalShares": 8,
+      "qrCode": "",
       "availableShares": 8,
+      "paymentMessage": "",
       "pixLink": "",
-      "coverUrl": "/IMG_0515.jpeg"
+      "link": "",
+      "order": 26
     },
     {
       "id": "f14",
@@ -920,23 +920,8 @@
       "totalShares": 0
     },
     {
-      "id": "g18",
-      "title": "Liquidificador ",
-      "paymentMessage": "",
-      "link": "",
-      "description": "",
-      "totalShares": 0,
-      "qrCode": "",
-      "coverUrl": "/IMG_0488.webp",
-      "order": 56,
-      "quantity": 1,
-      "pixLink": "",
-      "value": 150,
-      "availableShares": 0
-    },
-    {
       "id": "g26",
-      "order": 57,
+      "order": 56,
       "link": "",
       "coverUrl": "/gifts/panela-pressao.jpg",
       "quantity": 1,
@@ -948,6 +933,21 @@
       "paymentMessage": "",
       "totalShares": 0,
       "pixLink": ""
+    },
+    {
+      "id": "g18",
+      "title": "Liquidificador ",
+      "paymentMessage": "",
+      "link": "",
+      "description": "",
+      "totalShares": 0,
+      "qrCode": "",
+      "coverUrl": "/IMG_0488.webp",
+      "order": 57,
+      "quantity": 1,
+      "pixLink": "",
+      "value": 150,
+      "availableShares": 0
     },
     {
       "id": "f-sabedoria",
