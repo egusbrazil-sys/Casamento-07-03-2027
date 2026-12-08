@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:01:08.927Z",
+  "updatedAt": "2026-12-08T12:01:08.930Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -575,21 +575,6 @@
       "quantity": 1
     },
     {
-      "id": "f6",
-      "value": 728.33,
-      "totalShares": 0,
-      "description": "",
-      "coverUrl": "https://thumbs.dreamstime.com/b/divertindo-se-com-amigos-ao-ar-livre-excitada-linda-garota-empurrando-namorado-no-skate-enquanto-parque-urbano-247267557.jpg",
-      "pixLink": "",
-      "availableShares": 0,
-      "qrCode": "",
-      "title": "Cota dos amigos para sempre",
-      "order": 33,
-      "quantity": 1,
-      "paymentMessage": "",
-      "link": ""
-    },
-    {
       "id": "f-abraco",
       "value": 90,
       "quantity": 1,
@@ -600,24 +585,39 @@
       "qrCode": "",
       "title": "Abraço apertado e bênçãos para a vida a dois",
       "pixLink": "",
-      "order": 34,
+      "order": 33,
       "coverUrl": "/IMG_0529.jpeg",
       "link": ""
     },
     {
-      "id": "gift-1796496095259",
-      "totalShares": 0,
-      "quantity": 1,
-      "description": "",
-      "value": 300,
+      "id": "f6",
       "pixLink": "",
-      "paymentMessage": "",
-      "title": "Penteadeira ",
-      "qrCode": "",
+      "coverUrl": "https://thumbs.dreamstime.com/b/divertindo-se-com-amigos-ao-ar-livre-excitada-linda-garota-empurrando-namorado-no-skate-enquanto-parque-urbano-247267557.jpg",
       "link": "",
+      "order": 34,
+      "totalShares": 0,
+      "description": "",
+      "title": "Cota dos amigos para sempre",
       "availableShares": 0,
+      "value": 728.33,
+      "quantity": 1,
+      "qrCode": "",
+      "paymentMessage": ""
+    },
+    {
+      "id": "gift-1796496095259",
+      "value": 300,
+      "qrCode": "",
       "coverUrl": "/gifts/penteadeira.webp",
-      "order": 35
+      "pixLink": "",
+      "quantity": 1,
+      "title": "Penteadeira ",
+      "order": 35,
+      "totalShares": 0,
+      "availableShares": 0,
+      "description": "",
+      "paymentMessage": "",
+      "link": ""
     },
     {
       "id": "f4",
