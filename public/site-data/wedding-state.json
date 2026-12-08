@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:17:03.497Z",
+  "updatedAt": "2026-12-08T12:17:03.502Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -755,34 +755,34 @@
       "value": 550
     },
     {
+      "id": "g27",
+      "availableShares": 0,
+      "coverUrl": "https://a-static.mlcdn.com.br/1500x1500/micro-ondas-electrolux-mec41-31l-inox/magazineluiza/011338500/3eef5bbfd8f7bce84e5b530be753a0c6.jpg",
+      "pixLink": "",
+      "title": "Micro-ondas",
+      "order": 45,
+      "paymentMessage": "",
+      "description": "",
+      "totalShares": 0,
+      "qrCode": "",
+      "value": 650,
+      "quantity": 1,
+      "link": ""
+    },
+    {
       "id": "gift-1796495981330",
       "coverUrl": "/gifts/abajur.jpg",
       "availableShares": 0,
       "pixLink": "",
       "qrCode": "",
       "title": "Abajur",
-      "order": 45,
+      "order": 46,
       "description": "",
       "quantity": 1,
       "link": "",
       "paymentMessage": "",
       "totalShares": 0,
       "value": 70
-    },
-    {
-      "id": "g27",
-      "totalShares": 0,
-      "value": 650,
-      "pixLink": "",
-      "title": "Micro-ondas",
-      "link": "",
-      "order": 46,
-      "quantity": 1,
-      "description": "",
-      "coverUrl": "https://a-static.mlcdn.com.br/1500x1500/micro-ondas-electrolux-mec41-31l-inox/magazineluiza/011338500/3eef5bbfd8f7bce84e5b530be753a0c6.jpg",
-      "availableShares": 0,
-      "qrCode": "",
-      "paymentMessage": ""
     },
     {
       "id": "gift-1796496138574",
@@ -801,18 +801,18 @@
     },
     {
       "id": "gift-1796496180954",
-      "quantity": 1,
-      "qrCode": "",
-      "totalShares": 0,
-      "title": "Tapete",
-      "order": 48,
-      "availableShares": 0,
-      "value": 140,
       "description": "",
       "paymentMessage": "",
-      "pixLink": "",
+      "value": 140,
+      "availableShares": 0,
+      "title": "Tapete",
+      "order": 48,
+      "coverUrl": "/gifts/tapete.jpg",
+      "totalShares": 0,
       "link": "",
-      "coverUrl": "/gifts/tapete.jpg"
+      "quantity": 1,
+      "qrCode": "",
+      "pixLink": ""
     },
     {
       "id": "gift-1796496243954",
