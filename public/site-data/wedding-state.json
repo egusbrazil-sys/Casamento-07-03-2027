@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T10:50:59.575Z",
+  "updatedAt": "2026-12-08T10:51:04.510Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -381,18 +381,18 @@
     },
     {
       "id": "f16",
-      "paymentMessage": "",
-      "coverUrl": "/uploads/admin_media-1796680851668-e1248e3c-7634-46a9-ba27-dd17d39badbf.jpg",
-      "pixLink": "",
-      "value": 104.05,
+      "title": "Cota para João tirar foto",
       "quantity": 100,
       "availableShares": 0,
-      "order": 20,
-      "qrCode": "",
-      "totalShares": 0,
+      "link": "",
       "description": "",
-      "title": "Cota para João tirar foto",
-      "link": ""
+      "pixLink": "",
+      "totalShares": 0,
+      "coverUrl": "/uploads/admin_media-1796680851668-e1248e3c-7634-46a9-ba27-dd17d39badbf.jpg",
+      "paymentMessage": "",
+      "qrCode": "",
+      "order": 20,
+      "value": 104.05
     },
     {
       "id": "gift-1796495856673",
@@ -410,21 +410,6 @@
       "coverUrl": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lu0oygqgm74k04"
     },
     {
-      "id": "f2",
-      "totalShares": 8,
-      "title": "Robô aspirador (liberar Laianny e João)",
-      "pixLink": "",
-      "qrCode": "",
-      "description": "",
-      "coverUrl": "/IMG_0515.jpeg",
-      "quantity": 1,
-      "link": "",
-      "paymentMessage": "",
-      "order": 22,
-      "availableShares": 8,
-      "value": 4500
-    },
-    {
       "id": "f8",
       "coverUrl": "https://img.freepik.com/fotos-premium/momento-candid-de-um-casal-compartilhando-um-banana-split_1022901-94001.jpg",
       "qrCode": "",
@@ -437,7 +422,22 @@
       "availableShares": 5,
       "totalShares": 5,
       "link": "",
-      "order": 23
+      "order": 22
+    },
+    {
+      "id": "f2",
+      "qrCode": "",
+      "link": "",
+      "pixLink": "",
+      "title": "Robô aspirador (liberar Laianny e João)",
+      "order": 23,
+      "totalShares": 8,
+      "coverUrl": "/IMG_0515.jpeg",
+      "paymentMessage": "",
+      "description": "",
+      "availableShares": 8,
+      "value": 4500,
+      "quantity": 1
     },
     {
       "id": "gift-1796495815443",
