@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T11:00:44.503Z",
+  "updatedAt": "2026-12-08T11:02:05.221Z",
   "reason": "gift_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -276,33 +276,33 @@
     },
     {
       "id": "gift-1796495592203",
-      "coverUrl": "/gifts/espelho.jpg",
-      "description": "",
-      "totalShares": 0,
-      "order": 13,
       "value": 180,
+      "order": 13,
+      "availableShares": 0,
+      "qrCode": "",
+      "totalShares": 0,
       "quantity": 1,
       "paymentMessage": "",
       "link": "",
       "pixLink": "",
-      "title": "Espelho",
-      "qrCode": "",
-      "availableShares": 0
+      "description": "",
+      "coverUrl": "/gifts/espelho.jpg",
+      "title": "Espelho"
     },
     {
       "id": "g18",
+      "availableShares": 0,
+      "link": "",
       "title": "Liquidificador ",
-      "qrCode": "",
       "paymentMessage": "",
       "totalShares": 0,
-      "link": "",
-      "description": "",
-      "quantity": 1,
-      "pixLink": "",
       "order": 14,
-      "availableShares": 0,
+      "qrCode": "",
+      "quantity": 1,
+      "description": "",
       "value": 150,
-      "coverUrl": "/IMG_0488.webp"
+      "coverUrl": "/IMG_0488.webp",
+      "pixLink": ""
     },
     {
       "id": "g1",
@@ -1117,17 +1117,17 @@
     {
       "id": "f4",
       "title": "Ajuda na lua de mel",
-      "quantity": 0,
-      "coverUrl": "/gifts/lua-de-mel.jpg",
-      "link": "",
-      "totalShares": 10,
-      "paymentMessage": "",
-      "qrCode": "",
       "description": "",
-      "order": 66,
-      "pixLink": "",
+      "value": 3000,
+      "coverUrl": "https://1.bp.blogspot.com/-LlR-3jj5E84/XZ6btFvfjeI/AAAAAAABFSY/n-saMOhcaxAWaCf47vYE_W6bSXEXNvJmACLcBGAsYHQ/s1600/09%2B-%2BREBELDE%2B%25E2%2580%2593%2BTerceira%2BTemporada%2B%2528Parte%2B1%2529.png",
+      "link": "",
+      "qrCode": "",
+      "paymentMessage": "",
+      "totalShares": 10,
       "availableShares": 10,
-      "value": 3000
+      "quantity": 0,
+      "pixLink": "",
+      "order": 66
     },
     {
       "id": "g-mesa-jantar",
