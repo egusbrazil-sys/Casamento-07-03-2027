@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:04:16.216Z",
+  "updatedAt": "2026-12-08T12:04:25.491Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -606,18 +606,33 @@
     },
     {
       "id": "f4",
-      "coverUrl": "https://1.bp.blogspot.com/-LlR-3jj5E84/XZ6btFvfjeI/AAAAAAABFSY/n-saMOhcaxAWaCf47vYE_W6bSXEXNvJmACLcBGAsYHQ/s1600/09%2B-%2BREBELDE%2B%25E2%2580%2593%2BTerceira%2BTemporada%2B%2528Parte%2B1%2529.png",
-      "order": 35,
-      "link": "",
-      "pixLink": "",
-      "title": "Ajuda na lua de mel",
-      "qrCode": "",
-      "totalShares": 10,
-      "description": "",
-      "availableShares": 10,
       "value": 3000,
+      "availableShares": 10,
+      "coverUrl": "https://1.bp.blogspot.com/-LlR-3jj5E84/XZ6btFvfjeI/AAAAAAABFSY/n-saMOhcaxAWaCf47vYE_W6bSXEXNvJmACLcBGAsYHQ/s1600/09%2B-%2BREBELDE%2B%25E2%2580%2593%2BTerceira%2BTemporada%2B%2528Parte%2B1%2529.png",
+      "paymentMessage": "",
+      "qrCode": "",
+      "title": "Ajuda na lua de mel",
+      "pixLink": "",
+      "link": "",
       "quantity": 0,
-      "paymentMessage": ""
+      "order": 35,
+      "totalShares": 10,
+      "description": ""
+    },
+    {
+      "id": "gift-1796496095259",
+      "quantity": 1,
+      "value": 300,
+      "pixLink": "",
+      "title": "Penteadeira ",
+      "availableShares": 0,
+      "qrCode": "",
+      "totalShares": 0,
+      "link": "",
+      "description": "",
+      "paymentMessage": "",
+      "coverUrl": "/gifts/penteadeira.webp",
+      "order": 36
     },
     {
       "id": "f-carinho-gato",
@@ -629,25 +644,10 @@
       "quantity": 1,
       "description": "",
       "coverUrl": "/IMG_0528.jpeg",
-      "order": 36,
+      "order": 37,
       "availableShares": 0,
       "title": "Carinho extra pros noivos",
       "pixLink": ""
-    },
-    {
-      "id": "gift-1796496095259",
-      "quantity": 1,
-      "link": "",
-      "pixLink": "",
-      "value": 300,
-      "paymentMessage": "",
-      "totalShares": 0,
-      "description": "",
-      "qrCode": "",
-      "order": 37,
-      "title": "Penteadeira ",
-      "coverUrl": "/gifts/penteadeira.webp",
-      "availableShares": 0
     },
     {
       "id": "gift-1796495494966",
