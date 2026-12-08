@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T11:59:28.244Z",
+  "updatedAt": "2026-12-08T11:59:31.548Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -875,6 +875,21 @@
       "coverUrl": "/gifts/kit-xicaras.jpg"
     },
     {
+      "id": "f4",
+      "pixLink": "",
+      "title": "Ajuda na lua de mel",
+      "order": 53,
+      "coverUrl": "https://1.bp.blogspot.com/-LlR-3jj5E84/XZ6btFvfjeI/AAAAAAABFSY/n-saMOhcaxAWaCf47vYE_W6bSXEXNvJmACLcBGAsYHQ/s1600/09%2B-%2BREBELDE%2B%25E2%2580%2593%2BTerceira%2BTemporada%2B%2528Parte%2B1%2529.png",
+      "value": 3000,
+      "totalShares": 10,
+      "quantity": 0,
+      "description": "",
+      "availableShares": 10,
+      "paymentMessage": "",
+      "qrCode": "",
+      "link": ""
+    },
+    {
       "id": "g16",
       "totalShares": 0,
       "description": "",
@@ -887,22 +902,7 @@
       "coverUrl": "/IMG_0491.webp",
       "availableShares": 0,
       "pixLink": "",
-      "order": 53
-    },
-    {
-      "id": "f4",
-      "quantity": 0,
-      "pixLink": "",
-      "link": "",
-      "value": 3000,
-      "paymentMessage": "",
-      "availableShares": 10,
-      "qrCode": "",
-      "order": 54,
-      "totalShares": 10,
-      "description": "",
-      "title": "Ajuda na lua de mel",
-      "coverUrl": "https://1.bp.blogspot.com/-LlR-3jj5E84/XZ6btFvfjeI/AAAAAAABFSY/n-saMOhcaxAWaCf47vYE_W6bSXEXNvJmACLcBGAsYHQ/s1600/09%2B-%2BREBELDE%2B%25E2%2580%2593%2BTerceira%2BTemporada%2B%2528Parte%2B1%2529.png"
+      "order": 54
     },
     {
       "id": "g19",
@@ -921,32 +921,32 @@
     },
     {
       "id": "g21",
-      "link": "",
-      "order": 56,
-      "title": "Sanduicheira e grill",
-      "qrCode": "",
-      "coverUrl": "/gifts/sanduicheira-grill.jpg",
-      "quantity": 1,
-      "paymentMessage": "",
-      "availableShares": 0,
       "pixLink": "",
       "value": 160,
+      "quantity": 1,
+      "availableShares": 0,
       "totalShares": 0,
-      "description": ""
+      "description": "",
+      "link": "",
+      "order": 56,
+      "paymentMessage": "",
+      "coverUrl": "/gifts/sanduicheira-grill.jpg",
+      "qrCode": "",
+      "title": "Sanduicheira e grill"
     },
     {
       "id": "g5",
-      "quantity": 1,
-      "qrCode": "",
-      "value": 40,
-      "link": "",
-      "order": 57,
-      "paymentMessage": "",
-      "coverUrl": "/IMG_0496.jpeg",
-      "totalShares": 0,
-      "title": "Porta tempero",
       "pixLink": "",
+      "link": "",
       "availableShares": 0,
+      "value": 40,
+      "coverUrl": "/IMG_0496.jpeg",
+      "quantity": 1,
+      "order": 57,
+      "qrCode": "",
+      "paymentMessage": "",
+      "title": "Porta tempero",
+      "totalShares": 0,
       "description": ""
     },
     {
