@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:03:19.081Z",
+  "updatedAt": "2026-12-08T12:03:21.215Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -980,6 +980,21 @@
       "title": "Cota para decisões sábias e zero pitacos"
     },
     {
+      "id": "f-carinho-gato",
+      "pixLink": "",
+      "title": "Carinho extra pros noivos",
+      "quantity": 1,
+      "order": 60,
+      "paymentMessage": "",
+      "value": 60,
+      "totalShares": 0,
+      "description": "",
+      "coverUrl": "/IMG_0528.jpeg",
+      "availableShares": 0,
+      "qrCode": "",
+      "link": ""
+    },
+    {
       "id": "g26",
       "link": "",
       "pixLink": "",
@@ -990,24 +1005,9 @@
       "paymentMessage": "",
       "coverUrl": "/gifts/panela-pressao.jpg",
       "qrCode": "",
-      "order": 60,
+      "order": 61,
       "title": "Panela de pressão elétrica ",
       "availableShares": 0
-    },
-    {
-      "id": "f-carinho-gato",
-      "title": "Carinho extra pros noivos",
-      "description": "",
-      "value": 60,
-      "coverUrl": "/IMG_0528.jpeg",
-      "link": "",
-      "qrCode": "",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "availableShares": 0,
-      "quantity": 1,
-      "pixLink": "",
-      "order": 61
     },
     {
       "id": "g25",
