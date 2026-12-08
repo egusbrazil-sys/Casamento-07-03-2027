@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:00:27.096Z",
+  "updatedAt": "2026-12-08T12:00:27.109Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -606,33 +606,33 @@
     },
     {
       "id": "f4",
-      "order": 35,
-      "pixLink": "",
       "link": "",
       "paymentMessage": "",
-      "title": "Ajuda na lua de mel",
+      "pixLink": "",
       "quantity": 0,
+      "value": 3000,
+      "totalShares": 10,
+      "description": "",
       "qrCode": "",
       "coverUrl": "https://1.bp.blogspot.com/-LlR-3jj5E84/XZ6btFvfjeI/AAAAAAABFSY/n-saMOhcaxAWaCf47vYE_W6bSXEXNvJmACLcBGAsYHQ/s1600/09%2B-%2BREBELDE%2B%25E2%2580%2593%2BTerceira%2BTemporada%2B%2528Parte%2B1%2529.png",
-      "totalShares": 10,
       "availableShares": 10,
-      "description": "",
-      "value": 3000
+      "order": 35,
+      "title": "Ajuda na lua de mel"
     },
     {
       "id": "gift-1796495494966",
-      "title": "Aspirador de pó",
-      "qrCode": "",
-      "coverUrl": "/gifts/aspirador-po.jpg",
-      "paymentMessage": "",
-      "order": 36,
-      "availableShares": 0,
-      "value": 170,
-      "quantity": 1,
       "link": "",
+      "pixLink": "",
+      "paymentMessage": "",
+      "quantity": 1,
+      "value": 170,
       "totalShares": 0,
       "description": "",
-      "pixLink": ""
+      "qrCode": "",
+      "coverUrl": "/gifts/aspirador-po.jpg",
+      "availableShares": 0,
+      "order": 36,
+      "title": "Aspirador de pó"
     },
     {
       "id": "gift-1796496138574",
@@ -920,25 +920,10 @@
       "quantity": 1
     },
     {
-      "id": "g21",
-      "pixLink": "",
-      "value": 160,
-      "quantity": 1,
-      "availableShares": 0,
-      "totalShares": 0,
-      "description": "",
-      "link": "",
-      "order": 56,
-      "paymentMessage": "",
-      "coverUrl": "/gifts/sanduicheira-grill.jpg",
-      "qrCode": "",
-      "title": "Sanduicheira e grill"
-    },
-    {
       "id": "f6",
       "link": "",
       "paymentMessage": "",
-      "order": 57,
+      "order": 56,
       "title": "Cota dos amigos para sempre",
       "quantity": 1,
       "qrCode": "",
@@ -948,6 +933,21 @@
       "coverUrl": "https://thumbs.dreamstime.com/b/divertindo-se-com-amigos-ao-ar-livre-excitada-linda-garota-empurrando-namorado-no-skate-enquanto-parque-urbano-247267557.jpg",
       "pixLink": "",
       "value": 728.33
+    },
+    {
+      "id": "g21",
+      "pixLink": "",
+      "value": 160,
+      "quantity": 1,
+      "availableShares": 0,
+      "totalShares": 0,
+      "description": "",
+      "link": "",
+      "order": 57,
+      "paymentMessage": "",
+      "coverUrl": "/gifts/sanduicheira-grill.jpg",
+      "qrCode": "",
+      "title": "Sanduicheira e grill"
     },
     {
       "id": "g5",
