@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T10:47:53.630Z",
+  "updatedAt": "2026-12-08T10:48:21.270Z",
   "reason": "gift_delete",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -828,21 +828,6 @@
       "availableShares": 0,
       "quantity": 1,
       "link": ""
-    },
-    {
-      "id": "g6",
-      "quantity": 1,
-      "qrCode": "",
-      "paymentMessage": "",
-      "title": "Toalha de rosto",
-      "availableShares": 0,
-      "coverUrl": "/IMG_0491.webp",
-      "pixLink": "",
-      "value": 45,
-      "description": "",
-      "link": "",
-      "totalShares": 0,
-      "order": 50
     },
     {
       "id": "g7",
