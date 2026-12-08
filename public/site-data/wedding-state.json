@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:03:29.015Z",
+  "updatedAt": "2026-12-08T12:03:31.656Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -935,8 +935,23 @@
       "qrCode": ""
     },
     {
+      "id": "f-carinho-gato",
+      "totalShares": 0,
+      "description": "",
+      "value": 60,
+      "coverUrl": "/IMG_0528.jpeg",
+      "pixLink": "",
+      "paymentMessage": "",
+      "qrCode": "",
+      "title": "Carinho extra pros noivos",
+      "availableShares": 0,
+      "link": "",
+      "quantity": 1,
+      "order": 57
+    },
+    {
       "id": "g21",
-      "order": 57,
+      "order": 58,
       "quantity": 1,
       "title": "Sanduicheira e grill",
       "qrCode": "",
@@ -948,21 +963,6 @@
       "description": "",
       "coverUrl": "/gifts/sanduicheira-grill.jpg",
       "availableShares": 0
-    },
-    {
-      "id": "f-carinho-gato",
-      "paymentMessage": "",
-      "qrCode": "",
-      "value": 60,
-      "pixLink": "",
-      "quantity": 1,
-      "link": "",
-      "coverUrl": "/IMG_0528.jpeg",
-      "order": 58,
-      "availableShares": 0,
-      "totalShares": 0,
-      "description": "",
-      "title": "Carinho extra pros noivos"
     },
     {
       "id": "g5",
@@ -981,18 +981,18 @@
     },
     {
       "id": "f-sabedoria",
-      "paymentMessage": "",
-      "qrCode": "",
       "value": 200,
-      "totalShares": 0,
-      "description": "",
-      "link": "",
       "pixLink": "",
       "quantity": 1,
-      "coverUrl": "/IMG_0525.jpeg",
-      "order": 60,
       "availableShares": 0,
-      "title": "Cota para decisões sábias e zero pitacos"
+      "qrCode": "",
+      "totalShares": 0,
+      "title": "Cota para decisões sábias e zero pitacos",
+      "description": "",
+      "paymentMessage": "",
+      "coverUrl": "/IMG_0525.jpeg",
+      "link": "",
+      "order": 60
     },
     {
       "id": "g26",
