@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T10:50:50.023Z",
+  "updatedAt": "2026-12-08T10:50:52.035Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -321,18 +321,18 @@
     },
     {
       "id": "gift-1796496974604",
-      "pixLink": "",
-      "paymentMessage": "",
-      "title": "Cota para perguntar quando vem os filhos",
-      "availableShares": 0,
-      "value": 450,
       "coverUrl": "/gifts/filhos.jpg",
-      "qrCode": "",
-      "link": "",
+      "value": 450,
+      "pixLink": "",
       "totalShares": 0,
       "order": 16,
+      "description": "",
+      "qrCode": "",
       "quantity": 10,
-      "description": ""
+      "availableShares": 0,
+      "link": "",
+      "title": "Cota para perguntar quando vem os filhos",
+      "paymentMessage": ""
     },
     {
       "id": "gift-1796495658091",
@@ -350,24 +350,9 @@
       "paymentMessage": ""
     },
     {
-      "id": "f2",
-      "order": 18,
-      "link": "",
-      "qrCode": "",
-      "value": 4500,
-      "paymentMessage": "",
-      "totalShares": 8,
-      "title": "Robô aspirador (liberar Laianny e João)",
-      "availableShares": 8,
-      "coverUrl": "/IMG_0515.jpeg",
-      "description": "",
-      "pixLink": "",
-      "quantity": 1
-    },
-    {
       "id": "gift-1796497069631",
       "totalShares": 0,
-      "order": 19,
+      "order": 18,
       "link": "",
       "description": "",
       "pixLink": "",
@@ -378,6 +363,21 @@
       "coverUrl": "/gifts/eu-sou-rica.jpg",
       "quantity": 100,
       "availableShares": 0
+    },
+    {
+      "id": "f2",
+      "availableShares": 8,
+      "order": 19,
+      "link": "",
+      "paymentMessage": "",
+      "value": 4500,
+      "quantity": 1,
+      "title": "Robô aspirador (liberar Laianny e João)",
+      "qrCode": "",
+      "description": "",
+      "coverUrl": "/IMG_0515.jpeg",
+      "totalShares": 8,
+      "pixLink": ""
     },
     {
       "id": "gift-1796495770427",
