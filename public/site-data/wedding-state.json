@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:13:59.962Z",
+  "updatedAt": "2026-12-08T12:14:07.786Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -711,33 +711,33 @@
     },
     {
       "id": "g21",
-      "link": "",
-      "coverUrl": "/gifts/sanduicheira-grill.jpg",
-      "pixLink": "",
-      "value": 160,
-      "qrCode": "",
-      "description": "",
-      "totalShares": 0,
-      "availableShares": 0,
       "title": "Sanduicheira e grill",
       "order": 42,
+      "quantity": 1,
+      "availableShares": 0,
       "paymentMessage": "",
-      "quantity": 1
+      "value": 160,
+      "totalShares": 0,
+      "qrCode": "",
+      "link": "",
+      "pixLink": "",
+      "coverUrl": "/gifts/sanduicheira-grill.jpg",
+      "description": ""
     },
     {
       "id": "gift-1796495981330",
       "quantity": 1,
+      "value": 70,
       "link": "",
       "qrCode": "",
-      "totalShares": 0,
-      "paymentMessage": "",
-      "pixLink": "",
-      "value": 70,
       "availableShares": 0,
+      "paymentMessage": "",
       "title": "Abajur",
-      "coverUrl": "/gifts/abajur.jpg",
       "order": 43,
-      "description": ""
+      "pixLink": "",
+      "description": "",
+      "coverUrl": "/gifts/abajur.jpg",
+      "totalShares": 0
     },
     {
       "id": "gift-1796496138574",
@@ -935,21 +935,6 @@
       "pixLink": ""
     },
     {
-      "id": "g22",
-      "totalShares": 0,
-      "quantity": 1,
-      "qrCode": "",
-      "title": "Conjunto de mesa e cadeira ",
-      "order": 57,
-      "value": 800,
-      "paymentMessage": "",
-      "description": "",
-      "pixLink": "",
-      "link": "",
-      "availableShares": 0,
-      "coverUrl": "/IMG_0517.jpeg"
-    },
-    {
       "id": "g42",
       "coverUrl": "/IMG_0524.jpeg",
       "value": 550,
@@ -959,10 +944,25 @@
       "totalShares": 0,
       "availableShares": 0,
       "title": "Batedeira planetária",
-      "order": 58,
+      "order": 57,
       "pixLink": "",
       "quantity": 1,
       "paymentMessage": ""
+    },
+    {
+      "id": "g22",
+      "totalShares": 0,
+      "quantity": 1,
+      "qrCode": "",
+      "title": "Conjunto de mesa e cadeira ",
+      "order": 58,
+      "value": 800,
+      "paymentMessage": "",
+      "description": "",
+      "pixLink": "",
+      "link": "",
+      "availableShares": 0,
+      "coverUrl": "/IMG_0517.jpeg"
     },
     {
       "id": "g7",
