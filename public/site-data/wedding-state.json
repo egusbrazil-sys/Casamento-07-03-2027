@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T10:51:31.041Z",
+  "updatedAt": "2026-12-08T10:51:32.861Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -890,6 +890,21 @@
       "qrCode": ""
     },
     {
+      "id": "g18",
+      "qrCode": "",
+      "title": "Liquidificador ",
+      "quantity": 1,
+      "pixLink": "",
+      "value": 150,
+      "paymentMessage": "",
+      "availableShares": 0,
+      "link": "",
+      "description": "",
+      "order": 54,
+      "totalShares": 0,
+      "coverUrl": "/IMG_0488.webp"
+    },
+    {
       "id": "g5",
       "title": "Porta tempero",
       "qrCode": "",
@@ -898,26 +913,11 @@
       "availableShares": 0,
       "link": "",
       "pixLink": "",
-      "order": 54,
+      "order": 55,
       "description": "",
       "paymentMessage": "",
       "value": 40,
       "totalShares": 0
-    },
-    {
-      "id": "g18",
-      "coverUrl": "/IMG_0488.webp",
-      "order": 55,
-      "link": "",
-      "value": 150,
-      "quantity": 1,
-      "pixLink": "",
-      "title": "Liquidificador ",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "qrCode": "",
-      "availableShares": 0,
-      "description": ""
     },
     {
       "id": "f6",
@@ -937,17 +937,17 @@
     {
       "id": "g26",
       "coverUrl": "/gifts/panela-pressao.jpg",
-      "order": 57,
-      "link": "",
-      "value": 500,
       "quantity": 1,
+      "description": "",
       "pixLink": "",
       "title": "Panela de pressão elétrica ",
       "paymentMessage": "",
       "totalShares": 0,
-      "qrCode": "",
       "availableShares": 0,
-      "description": ""
+      "value": 500,
+      "qrCode": "",
+      "link": "",
+      "order": 57
     },
     {
       "id": "f-sabedoria",
