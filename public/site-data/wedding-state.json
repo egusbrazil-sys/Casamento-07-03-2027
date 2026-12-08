@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:14:24.126Z",
+  "updatedAt": "2026-12-08T12:14:26.936Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -740,12 +740,27 @@
       "description": ""
     },
     {
+      "id": "g42",
+      "coverUrl": "/IMG_0524.jpeg",
+      "pixLink": "",
+      "qrCode": "",
+      "title": "Batedeira planetária",
+      "description": "",
+      "order": 44,
+      "paymentMessage": "",
+      "value": 550,
+      "totalShares": 0,
+      "quantity": 1,
+      "link": "",
+      "availableShares": 0
+    },
+    {
       "id": "gift-1796496138574",
       "totalShares": 0,
       "paymentMessage": "",
       "coverUrl": "/gifts/poltrona.jpg",
       "title": "Poltrona",
-      "order": 44,
+      "order": 45,
       "availableShares": 0,
       "value": 280,
       "pixLink": "",
@@ -753,21 +768,6 @@
       "qrCode": "",
       "link": "",
       "quantity": 1
-    },
-    {
-      "id": "g42",
-      "coverUrl": "/IMG_0524.jpeg",
-      "pixLink": "",
-      "qrCode": "",
-      "availableShares": 0,
-      "link": "",
-      "title": "Batedeira planetária",
-      "description": "",
-      "order": 45,
-      "totalShares": 0,
-      "value": 550,
-      "quantity": 1,
-      "paymentMessage": ""
     },
     {
       "id": "gift-1796496180954",
@@ -801,18 +801,18 @@
     },
     {
       "id": "gift-1796496313855",
-      "quantity": 1,
-      "availableShares": 0,
-      "paymentMessage": "",
-      "totalShares": 0,
       "description": "",
-      "pixLink": "",
+      "totalShares": 0,
+      "quantity": 1,
       "title": "Raque de televisão ",
-      "link": "",
       "order": 48,
-      "value": 250,
+      "paymentMessage": "",
+      "coverUrl": "/gifts/raque-tv.jpg",
       "qrCode": "",
-      "coverUrl": "/gifts/raque-tv.jpg"
+      "availableShares": 0,
+      "value": 250,
+      "link": "",
+      "pixLink": ""
     },
     {
       "id": "g12",
