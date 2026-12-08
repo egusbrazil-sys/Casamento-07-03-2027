@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:00:53.467Z",
+  "updatedAt": "2026-12-08T12:01:08.881Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -620,6 +620,21 @@
       "title": "Ajuda na lua de mel"
     },
     {
+      "id": "f6",
+      "totalShares": 0,
+      "description": "",
+      "value": 728.33,
+      "qrCode": "",
+      "quantity": 1,
+      "pixLink": "",
+      "coverUrl": "https://thumbs.dreamstime.com/b/divertindo-se-com-amigos-ao-ar-livre-excitada-linda-garota-empurrando-namorado-no-skate-enquanto-parque-urbano-247267557.jpg",
+      "paymentMessage": "",
+      "title": "Cota dos amigos para sempre",
+      "availableShares": 0,
+      "link": "",
+      "order": 36
+    },
+    {
       "id": "gift-1796495494966",
       "link": "",
       "pixLink": "",
@@ -631,7 +646,7 @@
       "qrCode": "",
       "coverUrl": "/gifts/aspirador-po.jpg",
       "availableShares": 0,
-      "order": 36,
+      "order": 37,
       "title": "Aspirador de pó"
     },
     {
@@ -639,7 +654,7 @@
       "availableShares": 0,
       "coverUrl": "/gifts/poltrona.jpg",
       "title": "Poltrona",
-      "order": 37,
+      "order": 38,
       "qrCode": "",
       "value": 280,
       "totalShares": 0,
@@ -651,48 +666,33 @@
     },
     {
       "id": "gift-1796496180954",
-      "pixLink": "",
-      "link": "",
-      "totalShares": 0,
-      "description": "",
       "paymentMessage": "",
-      "order": 38,
       "title": "Tapete",
-      "coverUrl": "/gifts/tapete.jpg",
-      "quantity": 1,
-      "availableShares": 0,
+      "order": 39,
       "qrCode": "",
-      "value": 140
-    },
-    {
-      "id": "f6",
+      "quantity": 1,
+      "value": 140,
       "totalShares": 0,
       "description": "",
+      "coverUrl": "/gifts/tapete.jpg",
       "pixLink": "",
-      "paymentMessage": "",
-      "value": 728.33,
-      "link": "",
-      "quantity": 1,
-      "coverUrl": "https://thumbs.dreamstime.com/b/divertindo-se-com-amigos-ao-ar-livre-excitada-linda-garota-empurrando-namorado-no-skate-enquanto-parque-urbano-247267557.jpg",
-      "order": 39,
       "availableShares": 0,
-      "qrCode": "",
-      "title": "Cota dos amigos para sempre"
+      "link": ""
     },
     {
       "id": "gift-1796496243954",
-      "order": 40,
-      "quantity": 1,
-      "pixLink": "",
-      "link": "",
-      "title": "Mesa de centro",
-      "qrCode": "",
       "totalShares": 0,
       "description": "",
-      "value": 100,
       "coverUrl": "/gifts/mesa-centro.jpg",
-      "paymentMessage": "",
-      "availableShares": 0
+      "title": "Mesa de centro",
+      "order": 40,
+      "availableShares": 0,
+      "pixLink": "",
+      "qrCode": "",
+      "value": 100,
+      "quantity": 1,
+      "link": "",
+      "paymentMessage": ""
     },
     {
       "id": "gift-1796496313855",
