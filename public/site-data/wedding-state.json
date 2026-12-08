@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:04:50.807Z",
-  "reason": "gift_save",
+  "updatedAt": "2026-12-08T12:05:03.796Z",
+  "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -621,33 +621,33 @@
     },
     {
       "id": "gift-1796496095259",
-      "quantity": 1,
+      "paymentMessage": "",
       "value": 300,
-      "pixLink": "",
+      "coverUrl": "/gifts/penteadeira.webp",
+      "totalShares": 0,
+      "qrCode": "",
+      "description": "",
       "title": "Penteadeira ",
       "availableShares": 0,
-      "qrCode": "",
-      "totalShares": 0,
       "link": "",
-      "description": "",
-      "paymentMessage": "",
-      "coverUrl": "/gifts/penteadeira.webp",
+      "pixLink": "",
+      "quantity": 1,
       "order": 36
     },
     {
       "id": "f-carinho-gato",
-      "qrCode": "",
-      "coverUrl": "/IMG_0528.jpeg",
-      "value": 60,
       "link": "",
-      "order": 37,
-      "totalShares": 0,
-      "description": "",
+      "coverUrl": "/IMG_0528.jpeg",
       "availableShares": 0,
-      "quantity": 1,
+      "order": 37,
+      "title": "Carinho extra pros noivos",
       "pixLink": "",
+      "qrCode": "",
       "paymentMessage": "",
-      "title": "Carinho extra pros noivos"
+      "totalShares": 0,
+      "quantity": 1,
+      "description": "",
+      "value": 60
     },
     {
       "id": "gift-1796495494966",
@@ -753,21 +753,6 @@
       "link": "",
       "pixLink": "",
       "coverUrl": "https://i.pinimg.com/originals/07/51/b7/0751b7ad57c175528c60326ce4886de6.jpg"
-    },
-    {
-      "id": "rec-penteadeira",
-      "order": 44,
-      "coverUrl": "/gifts/penteadeira.webp",
-      "totalShares": 0,
-      "description": "",
-      "link": "",
-      "title": "Penteadeira",
-      "qrCode": "",
-      "pixLink": "",
-      "availableShares": 0,
-      "paymentMessage": "",
-      "value": 350,
-      "quantity": 1
     },
     {
       "id": "g13",
@@ -905,21 +890,6 @@
       "title": "Batedeira planetária"
     },
     {
-      "id": "rec-raque-tv",
-      "paymentMessage": "",
-      "link": "",
-      "availableShares": 0,
-      "order": 53,
-      "pixLink": "",
-      "title": "Raque de televisão",
-      "coverUrl": "/gifts/raque-tv.jpg",
-      "qrCode": "",
-      "totalShares": 0,
-      "description": "",
-      "quantity": 1,
-      "value": 250
-    },
-    {
       "id": "g7",
       "availableShares": 0,
       "order": 54,
@@ -1025,36 +995,6 @@
       "order": 60
     },
     {
-      "id": "rec-aluguel",
-      "qrCode": "",
-      "availableShares": 0,
-      "paymentMessage": "",
-      "value": 100,
-      "link": "",
-      "coverUrl": "/gifts/aluguel.webp",
-      "order": 60,
-      "quantity": 1,
-      "description": "",
-      "totalShares": 0,
-      "title": "Ajuda no aluguel",
-      "pixLink": ""
-    },
-    {
-      "id": "g26",
-      "value": 500,
-      "qrCode": "",
-      "availableShares": 0,
-      "coverUrl": "/gifts/panela-pressao.jpg",
-      "quantity": 1,
-      "title": "Panela de pressão elétrica ",
-      "link": "",
-      "totalShares": 0,
-      "description": "",
-      "order": 61,
-      "pixLink": "",
-      "paymentMessage": ""
-    },
-    {
       "id": "g25",
       "title": "Mixer ",
       "description": "",
@@ -1067,7 +1007,22 @@
       "availableShares": 0,
       "quantity": 1,
       "pixLink": "",
-      "order": 62
+      "order": 61
+    },
+    {
+      "id": "g26",
+      "value": 500,
+      "qrCode": "",
+      "availableShares": 0,
+      "coverUrl": "/gifts/panela-pressao.jpg",
+      "quantity": 1,
+      "title": "Panela de pressão elétrica ",
+      "link": "",
+      "totalShares": 0,
+      "description": "",
+      "order": 62,
+      "pixLink": "",
+      "paymentMessage": ""
     },
     {
       "id": "g23",
