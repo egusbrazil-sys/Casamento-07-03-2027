@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:14:56.525Z",
+  "updatedAt": "2026-12-08T12:14:58.344Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -770,9 +770,24 @@
       "availableShares": 0
     },
     {
+      "id": "f15",
+      "title": "Vale 1 mês de streamings",
+      "order": 46,
+      "qrCode": "",
+      "pixLink": "",
+      "description": "",
+      "totalShares": 0,
+      "coverUrl": "/uploads/admin_media-1796683654508-211151c1-75bd-4ec0-8fb4-61beb702e597.jpg",
+      "value": 249.71,
+      "availableShares": 0,
+      "quantity": 1,
+      "paymentMessage": "",
+      "link": ""
+    },
+    {
       "id": "gift-1796496180954",
       "title": "Tapete",
-      "order": 46,
+      "order": 47,
       "value": 140,
       "coverUrl": "/gifts/tapete.jpg",
       "paymentMessage": "",
@@ -783,21 +798,6 @@
       "availableShares": 0,
       "description": "",
       "pixLink": ""
-    },
-    {
-      "id": "f15",
-      "paymentMessage": "",
-      "value": 249.71,
-      "qrCode": "",
-      "title": "Vale 1 mês de streamings",
-      "order": 47,
-      "coverUrl": "/uploads/admin_media-1796683654508-211151c1-75bd-4ec0-8fb4-61beb702e597.jpg",
-      "link": "",
-      "pixLink": "",
-      "description": "",
-      "quantity": 1,
-      "availableShares": 0,
-      "totalShares": 0
     },
     {
       "id": "gift-1796496243954",
