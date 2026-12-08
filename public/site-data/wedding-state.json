@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T11:58:08.694Z",
-  "reason": "gifts_reorder",
+  "updatedAt": "2026-12-08T11:58:14.518Z",
+  "reason": "gift_delete",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -277,32 +277,32 @@
     {
       "id": "gift-1796495592203",
       "title": "Espelho",
-      "pixLink": "",
       "paymentMessage": "",
       "quantity": 1,
+      "qrCode": "",
+      "pixLink": "",
+      "order": 13,
       "totalShares": 0,
       "description": "",
-      "order": 13,
       "link": "",
-      "availableShares": 0,
-      "coverUrl": "/gifts/espelho.jpg",
       "value": 180,
-      "qrCode": ""
+      "availableShares": 0,
+      "coverUrl": "/gifts/espelho.jpg"
     },
     {
       "id": "g-cama-bege",
       "qrCode": "",
+      "coverUrl": "https://i.pinimg.com/736x/60/8c/fa/608cfa2194fef2122f4818377d2e5da6.jpg",
       "value": 3000,
-      "availableShares": 8,
+      "link": "",
+      "order": 14,
       "paymentMessage": "",
       "quantity": 1,
-      "pixLink": "",
-      "coverUrl": "https://i.pinimg.com/736x/60/8c/fa/608cfa2194fef2122f4818377d2e5da6.jpg",
       "title": "Ar condicionado para João não morrer voltando pra Barreiras ",
-      "link": "",
+      "pixLink": "",
       "totalShares": 8,
       "description": "",
-      "order": 14
+      "availableShares": 8
     },
     {
       "id": "g18",
@@ -755,6 +755,21 @@
       "pixLink": ""
     },
     {
+      "id": "rec-penteadeira",
+      "order": 44,
+      "coverUrl": "/gifts/penteadeira.webp",
+      "totalShares": 0,
+      "description": "",
+      "link": "",
+      "title": "Penteadeira",
+      "qrCode": "",
+      "pixLink": "",
+      "availableShares": 0,
+      "paymentMessage": "",
+      "value": 350,
+      "quantity": 1
+    },
+    {
       "id": "g8",
       "value": 120,
       "pixLink": "",
@@ -890,6 +905,21 @@
       "order": 53
     },
     {
+      "id": "rec-raque-tv",
+      "paymentMessage": "",
+      "link": "",
+      "availableShares": 0,
+      "order": 53,
+      "pixLink": "",
+      "title": "Raque de televisão",
+      "coverUrl": "/gifts/raque-tv.jpg",
+      "qrCode": "",
+      "totalShares": 0,
+      "description": "",
+      "quantity": 1,
+      "value": 250
+    },
+    {
       "id": "g19",
       "pixLink": "",
       "order": 54,
@@ -993,6 +1023,21 @@
       "qrCode": "",
       "title": "Mixer ",
       "coverUrl": "/gifts/mixer.jpg"
+    },
+    {
+      "id": "rec-aluguel",
+      "qrCode": "",
+      "availableShares": 0,
+      "paymentMessage": "",
+      "value": 100,
+      "link": "",
+      "coverUrl": "/gifts/aluguel.webp",
+      "order": 60,
+      "quantity": 1,
+      "description": "",
+      "totalShares": 0,
+      "title": "Ajuda no aluguel",
+      "pixLink": ""
     },
     {
       "id": "g23",
@@ -1188,21 +1233,6 @@
       "link": "",
       "pixLink": "",
       "order": 73
-    },
-    {
-      "id": "f-julius",
-      "quantity": 1,
-      "title": "Desconto do Julius (se não comprar nada, o desconto é maior)",
-      "paymentMessage": "",
-      "availableShares": 0,
-      "order": 74,
-      "pixLink": "",
-      "value": 75,
-      "link": "",
-      "qrCode": "",
-      "totalShares": 0,
-      "description": "",
-      "coverUrl": "/IMG_0527.jpeg"
     }
   ],
   "songs": [],
