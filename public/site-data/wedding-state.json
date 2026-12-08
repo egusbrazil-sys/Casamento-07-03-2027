@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:11:51.900Z",
+  "updatedAt": "2026-12-08T12:11:54.706Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -590,6 +590,21 @@
       "value": 728.33
     },
     {
+      "id": "g26",
+      "coverUrl": "/gifts/panela-pressao.jpg",
+      "availableShares": 0,
+      "totalShares": 0,
+      "description": "",
+      "qrCode": "",
+      "paymentMessage": "",
+      "title": "Panela de pressão elétrica ",
+      "order": 34,
+      "pixLink": "",
+      "quantity": 1,
+      "value": 500,
+      "link": ""
+    },
+    {
       "id": "f-abraco",
       "link": "",
       "pixLink": "",
@@ -600,7 +615,7 @@
       "totalShares": 0,
       "coverUrl": "/IMG_0529.jpeg",
       "title": "Abraço apertado e bênçãos para a vida a dois",
-      "order": 34,
+      "order": 35,
       "quantity": 1,
       "availableShares": 0
     },
@@ -611,7 +626,7 @@
       "coverUrl": "https://1.bp.blogspot.com/-LlR-3jj5E84/XZ6btFvfjeI/AAAAAAABFSY/n-saMOhcaxAWaCf47vYE_W6bSXEXNvJmACLcBGAsYHQ/s1600/09%2B-%2BREBELDE%2B%25E2%2580%2593%2BTerceira%2BTemporada%2B%2528Parte%2B1%2529.png",
       "totalShares": 10,
       "title": "Ajuda na lua de mel",
-      "order": 35,
+      "order": 36,
       "availableShares": 10,
       "quantity": 0,
       "qrCode": "",
@@ -629,25 +644,10 @@
       "quantity": 1,
       "totalShares": 0,
       "value": 300,
-      "order": 36,
+      "order": 37,
       "title": "Penteadeira ",
       "description": "",
       "availableShares": 0
-    },
-    {
-      "id": "g26",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "title": "Panela de pressão elétrica ",
-      "coverUrl": "/gifts/panela-pressao.jpg",
-      "order": 37,
-      "value": 500,
-      "description": "",
-      "availableShares": 0,
-      "qrCode": "",
-      "link": "",
-      "pixLink": "",
-      "quantity": 1
     },
     {
       "id": "f-carinho-gato",
@@ -666,18 +666,18 @@
     },
     {
       "id": "gift-1796495494966",
-      "availableShares": 0,
-      "value": 170,
+      "totalShares": 0,
       "link": "",
-      "quantity": 1,
-      "order": 39,
-      "title": "Aspirador de pó",
-      "paymentMessage": "",
-      "description": "",
       "coverUrl": "/gifts/aspirador-po.jpg",
-      "qrCode": "",
+      "description": "",
+      "value": 170,
+      "quantity": 1,
+      "availableShares": 0,
+      "title": "Aspirador de pó",
+      "order": 39,
       "pixLink": "",
-      "totalShares": 0
+      "qrCode": "",
+      "paymentMessage": ""
     },
     {
       "id": "f-sabedoria",
