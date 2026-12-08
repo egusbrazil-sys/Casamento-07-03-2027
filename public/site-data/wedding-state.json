@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T10:48:21.270Z",
+  "updatedAt": "2026-12-08T10:48:39.848Z",
   "reason": "gift_delete",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -993,21 +993,6 @@
       "link": "",
       "quantity": 1,
       "qrCode": ""
-    },
-    {
-      "id": "g20",
-      "quantity": 1,
-      "order": 63,
-      "link": "",
-      "coverUrl": "/gifts/jogo-de-cama.jpg",
-      "paymentMessage": "",
-      "value": 250,
-      "pixLink": "",
-      "availableShares": 0,
-      "title": "Jogo de cama ",
-      "description": "",
-      "qrCode": "",
-      "totalShares": 0
     },
     {
       "id": "g26",
