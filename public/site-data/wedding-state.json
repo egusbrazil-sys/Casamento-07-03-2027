@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:12:02.666Z",
+  "updatedAt": "2026-12-08T12:12:06.466Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -591,18 +591,18 @@
     },
     {
       "id": "f-abraco",
-      "quantity": 1,
-      "pixLink": "",
-      "totalShares": 0,
-      "title": "Abraço apertado e bênçãos para a vida a dois",
-      "order": 34,
       "availableShares": 0,
       "paymentMessage": "",
-      "qrCode": "",
-      "value": 90,
-      "link": "",
       "coverUrl": "/IMG_0529.jpeg",
-      "description": ""
+      "title": "Abraço apertado e bênçãos para a vida a dois",
+      "order": 34,
+      "totalShares": 0,
+      "quantity": 1,
+      "link": "",
+      "qrCode": "",
+      "description": "",
+      "value": 90,
+      "pixLink": ""
     },
     {
       "id": "f4",
@@ -620,24 +620,9 @@
       "link": ""
     },
     {
-      "id": "gift-1796495981330",
-      "link": "",
-      "paymentMessage": "",
-      "coverUrl": "/gifts/abajur.jpg",
-      "qrCode": "",
-      "availableShares": 0,
-      "value": 70,
-      "quantity": 1,
-      "pixLink": "",
-      "description": "",
-      "totalShares": 0,
-      "title": "Abajur",
-      "order": 36
-    },
-    {
       "id": "gift-1796496095259",
       "title": "Penteadeira ",
-      "order": 37,
+      "order": 36,
       "value": 300,
       "coverUrl": "/gifts/penteadeira.webp",
       "paymentMessage": "",
@@ -648,6 +633,21 @@
       "availableShares": 0,
       "pixLink": "",
       "totalShares": 0
+    },
+    {
+      "id": "gift-1796495981330",
+      "totalShares": 0,
+      "coverUrl": "/gifts/abajur.jpg",
+      "link": "",
+      "availableShares": 0,
+      "qrCode": "",
+      "description": "",
+      "value": 70,
+      "paymentMessage": "",
+      "pixLink": "",
+      "quantity": 1,
+      "title": "Abajur",
+      "order": 37
     },
     {
       "id": "f-carinho-gato",
