@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T10:52:14.530Z",
+  "updatedAt": "2026-12-08T10:52:14.532Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -470,6 +470,21 @@
       "coverUrl": "/gifts/travesseiro.jpg"
     },
     {
+      "id": "g18",
+      "paymentMessage": "",
+      "order": 26,
+      "availableShares": 0,
+      "quantity": 1,
+      "coverUrl": "/IMG_0488.webp",
+      "link": "",
+      "totalShares": 0,
+      "value": 150,
+      "description": "",
+      "pixLink": "",
+      "title": "Liquidificador ",
+      "qrCode": ""
+    },
+    {
       "id": "f2",
       "availableShares": 8,
       "quantity": 1,
@@ -481,23 +496,8 @@
       "qrCode": "",
       "totalShares": 8,
       "link": "",
-      "order": 26,
-      "description": ""
-    },
-    {
-      "id": "g18",
-      "availableShares": 0,
       "order": 27,
-      "link": "",
-      "quantity": 1,
-      "paymentMessage": "",
-      "coverUrl": "/IMG_0488.webp",
-      "value": 150,
-      "title": "Liquidificador ",
-      "qrCode": "",
-      "description": "",
-      "totalShares": 0,
-      "pixLink": ""
+      "description": ""
     },
     {
       "id": "f14",
@@ -517,17 +517,17 @@
     {
       "id": "gift-1796496050811",
       "value": 150,
-      "availableShares": 0,
+      "description": "",
+      "paymentMessage": "",
+      "totalShares": 0,
       "order": 29,
       "pixLink": "",
-      "totalShares": 0,
-      "description": "",
       "link": "",
       "quantity": 1,
-      "paymentMessage": "",
       "coverUrl": "/gifts/mesa-cabeceira.jpg",
-      "title": "Mesa de cabeceira ",
-      "qrCode": ""
+      "qrCode": "",
+      "availableShares": 0,
+      "title": "Mesa de cabeceira "
     },
     {
       "id": "f1",
