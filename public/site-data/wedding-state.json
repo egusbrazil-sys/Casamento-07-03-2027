@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:15:09.419Z",
+  "updatedAt": "2026-12-08T12:15:11.612Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -711,18 +711,18 @@
     },
     {
       "id": "gift-1796495981330",
-      "availableShares": 0,
-      "title": "Abajur",
-      "order": 42,
-      "paymentMessage": "",
       "qrCode": "",
-      "pixLink": "",
-      "quantity": 1,
-      "value": 70,
-      "totalShares": 0,
       "coverUrl": "/gifts/abajur.jpg",
+      "availableShares": 0,
+      "pixLink": "",
+      "paymentMessage": "",
+      "title": "Abajur",
+      "description": "",
+      "order": 42,
+      "totalShares": 0,
+      "value": 70,
       "link": "",
-      "description": ""
+      "quantity": 1
     },
     {
       "id": "g21",
@@ -740,24 +740,9 @@
       "totalShares": 0
     },
     {
-      "id": "f15",
-      "totalShares": 0,
-      "title": "Vale 1 mês de streamings",
-      "order": 44,
-      "quantity": 1,
-      "pixLink": "",
-      "description": "",
-      "value": 249.71,
-      "availableShares": 0,
-      "paymentMessage": "",
-      "coverUrl": "/uploads/admin_media-1796683654508-211151c1-75bd-4ec0-8fb4-61beb702e597.jpg",
-      "qrCode": "",
-      "link": ""
-    },
-    {
       "id": "g42",
       "title": "Batedeira planetária",
-      "order": 45,
+      "order": 44,
       "paymentMessage": "",
       "availableShares": 0,
       "pixLink": "",
@@ -768,6 +753,21 @@
       "description": "",
       "totalShares": 0,
       "link": ""
+    },
+    {
+      "id": "f15",
+      "qrCode": "",
+      "coverUrl": "/uploads/admin_media-1796683654508-211151c1-75bd-4ec0-8fb4-61beb702e597.jpg",
+      "availableShares": 0,
+      "pixLink": "",
+      "paymentMessage": "",
+      "title": "Vale 1 mês de streamings",
+      "description": "",
+      "order": 45,
+      "totalShares": 0,
+      "value": 249.71,
+      "link": "",
+      "quantity": 1
     },
     {
       "id": "gift-1796496138574",
