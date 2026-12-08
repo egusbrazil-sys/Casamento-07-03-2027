@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T12:22:55.816Z",
+  "updatedAt": "2026-12-08T12:25:12.123Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -650,9 +650,24 @@
       "pixLink": ""
     },
     {
+      "id": "g-geladeira",
+      "quantity": 1,
+      "title": "Amo vocês mas gastei quase todo meu dinheiro no look",
+      "order": 38,
+      "value": 95,
+      "totalShares": 0,
+      "qrCode": "",
+      "link": "",
+      "pixLink": "",
+      "paymentMessage": "",
+      "coverUrl": "https://d.fashiontimes.com/en/full/44622/2025-golden-globe-awards-red-carpet.jpg?w=900&f=a0838e22a146790f964fbd6428449e00",
+      "description": "",
+      "availableShares": 0
+    },
+    {
       "id": "f-carinho-gato",
       "title": "Carinho extra pros noivos",
-      "order": 38,
+      "order": 39,
       "pixLink": "",
       "qrCode": "",
       "coverUrl": "/IMG_0528.jpeg",
@@ -663,21 +678,6 @@
       "quantity": 1,
       "availableShares": 0,
       "link": ""
-    },
-    {
-      "id": "g-geladeira",
-      "quantity": 1,
-      "pixLink": "",
-      "paymentMessage": "",
-      "value": 95,
-      "qrCode": "",
-      "title": "Amo vocês mas gastei quase todo meu dinheiro no look",
-      "order": 39,
-      "link": "",
-      "availableShares": 0,
-      "totalShares": 0,
-      "coverUrl": "https://d.fashiontimes.com/en/full/44622/2025-golden-globe-awards-red-carpet.jpg?w=900&f=a0838e22a146790f964fbd6428449e00",
-      "description": ""
     },
     {
       "id": "gift-1796495494966",
@@ -696,18 +696,18 @@
     },
     {
       "id": "f-sabedoria",
-      "link": "",
-      "description": "",
-      "totalShares": 0,
-      "paymentMessage": "",
-      "coverUrl": "/IMG_0525.jpeg",
       "value": 200,
-      "quantity": 1,
-      "availableShares": 0,
-      "qrCode": "",
-      "pixLink": "",
+      "link": "",
+      "coverUrl": "/IMG_0525.jpeg",
       "title": "Cota para decisões sábias e zero pitacos",
-      "order": 41
+      "order": 41,
+      "totalShares": 0,
+      "qrCode": "",
+      "availableShares": 0,
+      "pixLink": "",
+      "paymentMessage": "",
+      "description": "",
+      "quantity": 1
     },
     {
       "id": "g25",
