@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T15:34:51.747Z",
-  "reason": "settings_update",
+  "updatedAt": "2026-12-08T15:34:56.897Z",
+  "reason": "manual_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -30,27 +30,27 @@
     "useWhitelist": false,
     "visualStyles": {},
     "thankYouImage": "",
-    "thankYouDesktopFocusY": 35,
+    "thankYouDesktopFocusY": 87,
     "thankYouText": "Algumas pessoas passam por nossa vida. Outras ajudam a construir nossa história. Obrigado por fazer parte da nossa — por cada palavra, cada presença e cada lembrança que construímos juntos até aqui.",
     "dressCodeText": "Queremos que você esteja confortável para curtir uma manhã leve ao ar livre. Sugerimos o traje Esporte Fino / Semi Social.",
     "dressCodeLooksImage": "",
     "dressCodeColorsImage": "",
     "restrictedColors": [
       {
-        "color": "#FFFFFF",
-        "name": "Branco"
+        "name": "Branco",
+        "color": "#FFFFFF"
       },
       {
         "color": "#F3F4F6",
         "name": "Off White"
       },
       {
-        "color": "#E5DBC7",
-        "name": "Bege"
+        "name": "Bege",
+        "color": "#E5DBC7"
       },
       {
-        "color": "#E8D0D4",
-        "name": "Rosa Apagado"
+        "name": "Rosa Apagado",
+        "color": "#E8D0D4"
       }
     ],
     "eventLocationTitle": "Local e Informações",
