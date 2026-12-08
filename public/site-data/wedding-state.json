@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T11:59:26.690Z",
+  "updatedAt": "2026-12-08T11:59:28.241Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -890,9 +890,24 @@
       "order": 53
     },
     {
+      "id": "f4",
+      "quantity": 0,
+      "pixLink": "",
+      "link": "",
+      "value": 3000,
+      "paymentMessage": "",
+      "availableShares": 10,
+      "qrCode": "",
+      "order": 54,
+      "totalShares": 10,
+      "description": "",
+      "title": "Ajuda na lua de mel",
+      "coverUrl": "https://1.bp.blogspot.com/-LlR-3jj5E84/XZ6btFvfjeI/AAAAAAABFSY/n-saMOhcaxAWaCf47vYE_W6bSXEXNvJmACLcBGAsYHQ/s1600/09%2B-%2BREBELDE%2B%25E2%2580%2593%2BTerceira%2BTemporada%2B%2528Parte%2B1%2529.png"
+    },
+    {
       "id": "g19",
       "pixLink": "",
-      "order": 54,
+      "order": 55,
       "availableShares": 0,
       "quantity": 1,
       "link": "",
@@ -902,21 +917,6 @@
       "paymentMessage": "",
       "coverUrl": "/IMG_0508.webp",
       "value": 220,
-      "qrCode": ""
-    },
-    {
-      "id": "f4",
-      "order": 55,
-      "paymentMessage": "",
-      "link": "",
-      "title": "Ajuda na lua de mel",
-      "coverUrl": "https://1.bp.blogspot.com/-LlR-3jj5E84/XZ6btFvfjeI/AAAAAAABFSY/n-saMOhcaxAWaCf47vYE_W6bSXEXNvJmACLcBGAsYHQ/s1600/09%2B-%2BREBELDE%2B%25E2%2580%2593%2BTerceira%2BTemporada%2B%2528Parte%2B1%2529.png",
-      "quantity": 0,
-      "pixLink": "",
-      "availableShares": 10,
-      "value": 3000,
-      "totalShares": 10,
-      "description": "",
       "qrCode": ""
     },
     {
@@ -951,18 +951,18 @@
     },
     {
       "id": "f6",
-      "value": 728.33,
       "link": "",
-      "coverUrl": "https://thumbs.dreamstime.com/b/divertindo-se-com-amigos-ao-ar-livre-excitada-linda-garota-empurrando-namorado-no-skate-enquanto-parque-urbano-247267557.jpg",
       "paymentMessage": "",
-      "quantity": 1,
       "order": 58,
-      "pixLink": "",
+      "title": "Cota dos amigos para sempre",
+      "quantity": 1,
       "qrCode": "",
-      "totalShares": 0,
       "availableShares": 0,
+      "totalShares": 0,
       "description": "",
-      "title": "Cota dos amigos para sempre"
+      "coverUrl": "https://thumbs.dreamstime.com/b/divertindo-se-com-amigos-ao-ar-livre-excitada-linda-garota-empurrando-namorado-no-skate-enquanto-parque-urbano-247267557.jpg",
+      "pixLink": "",
+      "value": 728.33
     },
     {
       "id": "f-sabedoria",
