@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-08T10:50:57.345Z",
+  "updatedAt": "2026-12-08T10:50:59.575Z",
   "reason": "gifts_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -366,18 +366,18 @@
     },
     {
       "id": "gift-1796495770427",
-      "paymentMessage": "",
-      "description": "",
+      "pixLink": "",
+      "quantity": 1,
       "qrCode": "",
       "title": "Máquina de lavar",
-      "totalShares": 15,
-      "link": "",
-      "availableShares": 15,
-      "pixLink": "",
-      "order": 19,
       "coverUrl": "/IMG_0522.jpeg",
-      "quantity": 1,
-      "value": 5000
+      "availableShares": 15,
+      "totalShares": 15,
+      "value": 5000,
+      "paymentMessage": "",
+      "description": "",
+      "link": "",
+      "order": 19
     },
     {
       "id": "f16",
@@ -395,21 +395,6 @@
       "link": ""
     },
     {
-      "id": "f2",
-      "qrCode": "",
-      "title": "Robô aspirador (liberar Laianny e João)",
-      "paymentMessage": "",
-      "link": "",
-      "quantity": 1,
-      "order": 21,
-      "pixLink": "",
-      "value": 4500,
-      "description": "",
-      "totalShares": 8,
-      "coverUrl": "/IMG_0515.jpeg",
-      "availableShares": 8
-    },
-    {
       "id": "gift-1796495856673",
       "title": "Utensílios para banheiro ",
       "description": "",
@@ -421,8 +406,23 @@
       "qrCode": "",
       "pixLink": "",
       "link": "",
-      "order": 22,
+      "order": 21,
       "coverUrl": "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lu0oygqgm74k04"
+    },
+    {
+      "id": "f2",
+      "totalShares": 8,
+      "title": "Robô aspirador (liberar Laianny e João)",
+      "pixLink": "",
+      "qrCode": "",
+      "description": "",
+      "coverUrl": "/IMG_0515.jpeg",
+      "quantity": 1,
+      "link": "",
+      "paymentMessage": "",
+      "order": 22,
+      "availableShares": 8,
+      "value": 4500
     },
     {
       "id": "f8",
