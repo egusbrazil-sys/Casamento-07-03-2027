@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-09T16:37:30.266Z",
+  "updatedAt": "2026-12-09T16:40:06.121Z",
   "reason": "settings_update",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -66,7 +66,7 @@
     "albumTitle": "Álbum do Casal",
     "albumSubtitle": "Nossos momentos favoritos em fotos e vídeos.",
     "albumLayout": "video-horizontal",
-    "albumLayoutMobile": "editorial-mosaic",
+    "albumLayoutMobile": "video-horizontal",
     "invitationImageUrl": "",
     "invitationPhotoUrl": "",
     "invitationHeadline": "",
