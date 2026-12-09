@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-09T16:36:07.844Z",
-  "reason": "album_batch_save",
+  "updatedAt": "2026-12-09T16:37:30.266Z",
+  "reason": "settings_update",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -65,7 +65,7 @@
     "openLetterSectionSubtitle": "Um pequeno gesto de gratidão por estar aqui.",
     "albumTitle": "Álbum do Casal",
     "albumSubtitle": "Nossos momentos favoritos em fotos e vídeos.",
-    "albumLayout": "editorial-mosaic",
+    "albumLayout": "video-horizontal",
     "albumLayoutMobile": "editorial-mosaic",
     "invitationImageUrl": "",
     "invitationPhotoUrl": "",
@@ -1297,9 +1297,9 @@
     {
       "id": "album-1796834163322-0-6fic",
       "url": "/uploads/couple_album-1796834162027-a947b3ca-6058-4529-b743-24edc3f48c72.webp",
-      "posterUrl": "",
       "mediaType": "image",
       "caption": "",
+      "posterUrl": "",
       "order": 5,
       "createdAt": "2026-12-09T16:36:03.322Z"
     }
