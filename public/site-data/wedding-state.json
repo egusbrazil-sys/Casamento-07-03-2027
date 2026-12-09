@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-09T16:33:22.590Z",
-  "reason": "album_delete",
+  "updatedAt": "2026-12-09T16:36:07.844Z",
+  "reason": "album_batch_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -1261,38 +1261,47 @@
     {
       "id": "album-init-1",
       "url": "/assets/aistudio/lv_0_20241118145403_1b28b27f.mp4",
-      "mediaType": "video",
+      "createdAt": "2026-01-01T00:00:00.000Z",
       "caption": "Nossa corrida e alegria juntos",
+      "mediaType": "video",
       "posterUrl": "/src/assets/images/hero-couple.jpeg",
-      "order": 0,
-      "createdAt": "2026-01-01T00:00:00.000Z"
+      "order": 0
     },
     {
       "id": "album-init-2",
-      "url": "/src/assets/images/hero-couple.jpeg",
-      "mediaType": "image",
-      "caption": "Nosso ensaio ao entardecer",
       "posterUrl": "",
+      "url": "/src/assets/images/hero-couple.jpeg",
       "order": 1,
-      "createdAt": "2026-01-01T00:00:01.000Z"
+      "caption": "Nosso ensaio ao entardecer",
+      "createdAt": "2026-01-01T00:00:01.000Z",
+      "mediaType": "image"
     },
     {
       "id": "album-init-3",
-      "url": "/src/assets/images/couple-favorite.jpeg",
-      "mediaType": "image",
-      "caption": "Momentos que guardamos no coração",
       "posterUrl": "",
-      "order": 2,
-      "createdAt": "2026-01-01T00:00:02.000Z"
+      "caption": "Momentos que guardamos no coração",
+      "url": "/src/assets/images/couple-favorite.jpeg",
+      "createdAt": "2026-01-01T00:00:02.000Z",
+      "mediaType": "image",
+      "order": 2
     },
     {
       "id": "album-init-5",
       "url": "/src/assets/images/img_0507.jpeg",
-      "mediaType": "image",
-      "caption": "Contando os dias para o sim",
       "posterUrl": "",
       "order": 4,
-      "createdAt": "2026-01-01T00:00:04.000Z"
+      "createdAt": "2026-01-01T00:00:04.000Z",
+      "mediaType": "image",
+      "caption": "Contando os dias para o sim"
+    },
+    {
+      "id": "album-1796834163322-0-6fic",
+      "url": "/uploads/couple_album-1796834162027-a947b3ca-6058-4529-b743-24edc3f48c72.webp",
+      "posterUrl": "",
+      "mediaType": "image",
+      "caption": "",
+      "order": 5,
+      "createdAt": "2026-12-09T16:36:03.322Z"
     }
   ],
   "whitelist": [
