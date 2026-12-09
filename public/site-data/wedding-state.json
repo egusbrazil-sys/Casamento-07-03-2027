@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-09T16:40:06.121Z",
-  "reason": "settings_update",
+  "updatedAt": "2026-12-09T16:41:34.056Z",
+  "reason": "gift_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -37,8 +37,8 @@
     "dressCodeColorsImage": "",
     "restrictedColors": [
       {
-        "color": "#FFFFFF",
-        "name": "Branco"
+        "name": "Branco",
+        "color": "#FFFFFF"
       },
       {
         "color": "#F3F4F6",
@@ -1254,6 +1254,21 @@
       "description": "",
       "availableShares": 0,
       "value": 130
+    },
+    {
+      "id": "gift-1796834489084",
+      "title": "Jogo de pratos",
+      "description": "",
+      "value": 90,
+      "coverUrl": "https://i.pinimg.com/originals/3b/db/14/3bdb1451f3f49af125283577c88e8cc5.jpg",
+      "link": "",
+      "qrCode": "",
+      "paymentMessage": "",
+      "totalShares": 0,
+      "availableShares": 0,
+      "quantity": 1,
+      "pixLink": "",
+      "order": 75
     }
   ],
   "songs": [],
