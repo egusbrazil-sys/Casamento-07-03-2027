@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-09T16:33:13.913Z",
-  "reason": "album_batch_save",
+  "updatedAt": "2026-12-09T16:33:22.590Z",
+  "reason": "album_delete",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -1262,8 +1262,8 @@
       "id": "album-init-1",
       "url": "/assets/aistudio/lv_0_20241118145403_1b28b27f.mp4",
       "mediaType": "video",
-      "posterUrl": "/src/assets/images/hero-couple.jpeg",
       "caption": "Nossa corrida e alegria juntos",
+      "posterUrl": "/src/assets/images/hero-couple.jpeg",
       "order": 0,
       "createdAt": "2026-01-01T00:00:00.000Z"
     },
@@ -1272,6 +1272,7 @@
       "url": "/src/assets/images/hero-couple.jpeg",
       "mediaType": "image",
       "caption": "Nosso ensaio ao entardecer",
+      "posterUrl": "",
       "order": 1,
       "createdAt": "2026-01-01T00:00:01.000Z"
     },
@@ -1280,22 +1281,16 @@
       "url": "/src/assets/images/couple-favorite.jpeg",
       "mediaType": "image",
       "caption": "Momentos que guardamos no coração",
+      "posterUrl": "",
       "order": 2,
       "createdAt": "2026-01-01T00:00:02.000Z"
-    },
-    {
-      "id": "album-init-4",
-      "url": "/src/assets/images/couple-favorite2.jpeg",
-      "mediaType": "image",
-      "caption": "Caminhando lado a lado",
-      "order": 3,
-      "createdAt": "2026-01-01T00:00:03.000Z"
     },
     {
       "id": "album-init-5",
       "url": "/src/assets/images/img_0507.jpeg",
       "mediaType": "image",
       "caption": "Contando os dias para o sim",
+      "posterUrl": "",
       "order": 4,
       "createdAt": "2026-01-01T00:00:04.000Z"
     }
