@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-10T18:59:29.858Z",
-  "reason": "settings_update",
+  "updatedAt": "2026-12-10T19:03:54.068Z",
+  "reason": "album_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -1274,22 +1274,22 @@
   "songs": [],
   "albumItems": [
     {
+      "id": "album-init-2",
+      "mediaType": "image",
+      "posterUrl": "",
+      "caption": "Nosso ensaio ao entardecer",
+      "order": 0,
+      "url": "/album-defaults/hero-couple.jpeg",
+      "createdAt": "2026-01-01T00:00:01.000Z"
+    },
+    {
       "id": "album-init-1",
       "createdAt": "2026-01-01T00:00:00.000Z",
       "posterUrl": "/album-defaults/hero-couple.jpeg",
       "mediaType": "video",
       "caption": "Nossa corrida e alegria juntos",
-      "order": 0,
-      "url": "/assets/aistudio/lv_0_20241118145403_1b28b27f.mp4"
-    },
-    {
-      "id": "album-init-2",
-      "mediaType": "image",
-      "posterUrl": "",
-      "caption": "Nosso ensaio ao entardecer",
       "order": 1,
-      "url": "/album-defaults/hero-couple.jpeg",
-      "createdAt": "2026-01-01T00:00:01.000Z"
+      "url": "/assets/aistudio/lv_0_20241118145403_1b28b27f.mp4"
     },
     {
       "id": "album-init-3",
@@ -1307,11 +1307,11 @@
       "posterUrl": "",
       "mediaType": "image",
       "url": "/album-defaults/img_0507.jpeg",
-      "order": 4
+      "order": 3
     },
     {
       "id": "album-1796834163322-0-6fic",
-      "order": 5,
+      "order": 4,
       "posterUrl": "",
       "mediaType": "image",
       "caption": "",
