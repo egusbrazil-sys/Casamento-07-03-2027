@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-10T19:03:56.084Z",
-  "reason": "album_reorder",
+  "updatedAt": "2026-12-10T19:10:42.654Z",
+  "reason": "manual_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -1275,21 +1275,21 @@
   "albumItems": [
     {
       "id": "album-init-1",
-      "createdAt": "2026-01-01T00:00:00.000Z",
-      "posterUrl": "/album-defaults/hero-couple.jpeg",
-      "mediaType": "video",
-      "caption": "Nossa corrida e alegria juntos",
       "order": 0,
-      "url": "/assets/aistudio/lv_0_20241118145403_1b28b27f.mp4"
+      "url": "/assets/aistudio/lv_0_20241118145403_1b28b27f.mp4",
+      "posterUrl": "/album-defaults/hero-couple.jpeg",
+      "caption": "Nossa corrida e alegria juntos",
+      "mediaType": "video",
+      "createdAt": "2026-01-01T00:00:00.000Z"
     },
     {
       "id": "album-init-2",
-      "mediaType": "image",
       "posterUrl": "",
-      "caption": "Nosso ensaio ao entardecer",
-      "order": 1,
       "url": "/album-defaults/hero-couple.jpeg",
-      "createdAt": "2026-01-01T00:00:01.000Z"
+      "caption": "Nosso ensaio ao entardecer",
+      "createdAt": "2026-01-01T00:00:01.000Z",
+      "order": 1,
+      "mediaType": "image"
     },
     {
       "id": "album-init-3",
@@ -1302,21 +1302,21 @@
     },
     {
       "id": "album-init-5",
-      "caption": "Contando os dias para o sim",
       "createdAt": "2026-01-01T00:00:04.000Z",
-      "posterUrl": "",
       "mediaType": "image",
+      "caption": "Contando os dias para o sim",
       "url": "/album-defaults/img_0507.jpeg",
-      "order": 3
+      "order": 3,
+      "posterUrl": ""
     },
     {
       "id": "album-1796834163322-0-6fic",
-      "order": 4,
-      "posterUrl": "",
+      "createdAt": "2026-12-09T16:36:03.322Z",
       "mediaType": "image",
       "caption": "",
       "url": "/uploads/couple_album-1796834162027-a947b3ca-6058-4529-b743-24edc3f48c72.webp",
-      "createdAt": "2026-12-09T16:36:03.322Z"
+      "order": 4,
+      "posterUrl": ""
     }
   ],
   "whitelist": [
