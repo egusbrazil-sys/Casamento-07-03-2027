@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13T01:00:44.505Z",
+  "updatedAt": "2026-12-13T01:01:04.478Z",
   "reason": "settings_update",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -43,7 +43,7 @@
       },
       {
         "name": "Off White",
-        "color": "#ffffdb"
+        "color": "#fff8cc"
       },
       {
         "color": "#E5DBC7",
