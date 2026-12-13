@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T17:15:41.115Z",
-  "reason": "whitelist_preset_seed",
+  "updatedAt": "2026-12-13T01:00:44.505Z",
+  "reason": "settings_update",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -38,20 +38,20 @@
     "dressCodeColorsImage": "",
     "restrictedColors": [
       {
-        "color": "#FFFFFF",
-        "name": "Branco"
+        "name": "Branco",
+        "color": "#FFFFFF"
       },
       {
-        "color": "#F3F4F6",
-        "name": "Off White"
+        "name": "Off White",
+        "color": "#ffffdb"
       },
       {
-        "name": "Bege",
-        "color": "#E5DBC7"
+        "color": "#E5DBC7",
+        "name": "Bege"
       },
       {
-        "color": "#E8D0D4",
-        "name": "Rosa Apagado"
+        "name": "Rosa Apagado",
+        "color": "#E8D0D4"
       }
     ],
     "eventLocationTitle": "Local e Informações",
