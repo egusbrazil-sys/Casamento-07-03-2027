@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13T01:07:05.589Z",
-  "reason": "gifts_reorder",
+  "updatedAt": "2026-12-13T14:43:17.277Z",
+  "reason": "album_delete",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -42,8 +42,8 @@
         "name": "Branco"
       },
       {
-        "color": "#fff9e0",
-        "name": "Off White"
+        "name": "Off White",
+        "color": "#fff9e0"
       },
       {
         "color": "#E5DBC7",
@@ -148,76 +148,65 @@
   "gifts": [
     {
       "id": "f14",
-      "title": "Primeira ida ao supermercado juntos",
-      "description": "",
-      "value": 624.28,
-      "coverUrl": "https://raw.githubusercontent.com/egusbrazil-sys/Casamento-07-03-2027/main/public/uploads/gifts-1797124008413-2f8cf785-f669-4ec3-8a23-2ca8db209403.webp",
       "link": "",
-      "qrCode": "",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "availableShares": 0,
+      "description": "",
+      "order": 0,
+      "coverUrl": "/uploads/gifts-1797124008413-2f8cf785-f669-4ec3-8a23-2ca8db209403.webp",
       "quantity": 1,
+      "qrCode": "",
+      "totalShares": 0,
       "pixLink": "",
-      "order": 10
+      "title": "Primeira ida ao supermercado juntos",
+      "paymentMessage": "",
+      "availableShares": 0,
+      "value": 624.28
     }
   ],
   "songs": [],
   "albumItems": [
     {
       "id": "album-init-1",
-      "posterUrl": "/album-defaults/hero-couple.jpeg",
-      "mediaType": "video",
-      "createdAt": "2026-01-01T00:00:00.000Z",
       "order": 0,
       "focusY": 45,
-      "focusX": 50,
+      "createdAt": "2026-01-01T00:00:00.000Z",
       "caption": "Nossa corrida e alegria juntos",
-      "url": "/assets/aistudio/lv_0_20241118145403_1b28b27f.mp4"
+      "url": "/assets/aistudio/lv_0_20241118145403_1b28b27f.mp4",
+      "posterUrl": "/album-defaults/hero-couple.jpeg",
+      "focusX": 50,
+      "mediaType": "video"
     },
     {
       "id": "album-init-2",
-      "focusY": 25,
-      "url": "/album-defaults/hero-couple.jpeg",
-      "caption": "Nosso ensaio ao entardecer",
       "order": 1,
-      "mediaType": "image",
+      "url": "/album-defaults/hero-couple.jpeg",
       "createdAt": "2026-01-01T00:00:01.000Z",
+      "focusY": 25,
+      "caption": "Nosso ensaio ao entardecer",
+      "focusX": 50,
       "posterUrl": "",
-      "focusX": 50
+      "mediaType": "image"
     },
     {
       "id": "album-init-3",
-      "url": "/album-defaults/couple-favorite.jpeg",
+      "order": 2,
+      "focusY": 25,
+      "createdAt": "2026-01-01T00:00:02.000Z",
       "caption": "Momentos que guardamos no coração",
       "focusX": 50,
-      "focusY": 25,
+      "url": "/album-defaults/couple-favorite.jpeg",
       "posterUrl": "",
-      "order": 2,
-      "mediaType": "image",
-      "createdAt": "2026-01-01T00:00:02.000Z"
-    },
-    {
-      "id": "album-init-4",
-      "focusX": 50,
-      "url": "/album-defaults/couple-favorite2.jpeg",
-      "caption": "Caminhando lado a lado",
-      "focusY": 42,
-      "order": 3,
-      "posterUrl": "",
-      "mediaType": "image",
-      "createdAt": "2026-01-01T00:00:03.000Z"
+      "mediaType": "image"
     },
     {
       "id": "album-init-5",
-      "mediaType": "image",
-      "createdAt": "2026-01-01T00:00:04.000Z",
-      "posterUrl": "",
-      "focusY": 25,
       "url": "/album-defaults/img_0507.jpeg",
+      "posterUrl": "",
+      "focusX": 50,
       "order": 4,
+      "mediaType": "image",
       "caption": "Contando os dias para o sim",
-      "focusX": 50
+      "createdAt": "2026-01-01T00:00:04.000Z",
+      "focusY": 25
     }
   ],
   "whitelist": [
