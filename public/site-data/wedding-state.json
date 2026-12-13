@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13T01:04:21.230Z",
+  "updatedAt": "2026-12-13T01:04:22.789Z",
   "reason": "settings_update",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -46,12 +46,12 @@
         "color": "#fff9e0"
       },
       {
-        "color": "#E5DBC7",
-        "name": "Bege"
+        "name": "Bege",
+        "color": "#E5DBC7"
       },
       {
-        "name": "Rosa Apagado",
-        "color": "#E8D0D4"
+        "color": "#E8D0D4",
+        "name": "Rosa Apagado"
       }
     ],
     "eventLocationTitle": "Local e Informações",
