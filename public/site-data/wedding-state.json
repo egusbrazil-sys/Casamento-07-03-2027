@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13T01:01:25.126Z",
-  "reason": "settings_update",
+  "updatedAt": "2026-12-13T01:02:34.862Z",
+  "reason": "album_batch_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -164,7 +164,59 @@
   },
   "gifts": [],
   "songs": [],
-  "albumItems": [],
+  "albumItems": [
+    {
+      "id": "album-init-1",
+      "url": "/assets/aistudio/lv_0_20241118145403_1b28b27f.mp4",
+      "mediaType": "video",
+      "posterUrl": "/album-defaults/hero-couple.jpeg",
+      "caption": "Nossa corrida e alegria juntos",
+      "order": 0,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "focusX": 50,
+      "focusY": 45
+    },
+    {
+      "id": "album-init-2",
+      "url": "/album-defaults/hero-couple.jpeg",
+      "mediaType": "image",
+      "caption": "Nosso ensaio ao entardecer",
+      "order": 1,
+      "createdAt": "2026-01-01T00:00:01.000Z",
+      "focusX": 50,
+      "focusY": 25
+    },
+    {
+      "id": "album-init-3",
+      "url": "/album-defaults/couple-favorite.jpeg",
+      "mediaType": "image",
+      "caption": "Momentos que guardamos no coração",
+      "order": 2,
+      "createdAt": "2026-01-01T00:00:02.000Z",
+      "focusX": 50,
+      "focusY": 25
+    },
+    {
+      "id": "album-init-4",
+      "url": "/album-defaults/couple-favorite2.jpeg",
+      "mediaType": "image",
+      "caption": "Caminhando lado a lado",
+      "order": 3,
+      "createdAt": "2026-01-01T00:00:03.000Z",
+      "focusX": 50,
+      "focusY": 25
+    },
+    {
+      "id": "album-init-5",
+      "url": "/album-defaults/img_0507.jpeg",
+      "mediaType": "image",
+      "caption": "Contando os dias para o sim",
+      "order": 4,
+      "createdAt": "2026-01-01T00:00:04.000Z",
+      "focusX": 50,
+      "focusY": 25
+    }
+  ],
   "whitelist": [
     "Sabryne",
     "Marlon",
