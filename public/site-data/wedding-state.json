@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-14T15:34:09.297Z",
-  "reason": "album_save",
+  "updatedAt": "2026-12-14T15:34:33.703Z",
+  "reason": "manual_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -211,9 +211,9 @@
     {
       "id": "album-1797262443704-2-gbbv",
       "url": "/uploads/images/couple_album-1797262445149-7bdcc427-2492-445b-b151-0f5987ed648d.jpg",
-      "posterUrl": "",
       "mediaType": "image",
       "caption": "",
+      "posterUrl": "",
       "order": 5,
       "createdAt": "2026-12-14T15:34:03.706Z",
       "focusX": 50,
