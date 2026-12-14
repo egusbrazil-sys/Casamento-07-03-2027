@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-14T10:54:12.090Z",
-  "reason": "manual_save",
+  "updatedAt": "2026-12-14T15:30:38.060Z",
+  "reason": "settings_update",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -38,12 +38,12 @@
     "dressCodeColorsImage": "",
     "restrictedColors": [
       {
-        "name": "Branco",
-        "color": "#FFFFFF"
+        "color": "#FFFFFF",
+        "name": "Branco"
       },
       {
-        "name": "Off White",
-        "color": "#fff9e0"
+        "color": "#fff9e0",
+        "name": "Off White"
       },
       {
         "name": "Bege",
@@ -66,7 +66,7 @@
     "openLetterSectionSubtitle": "Um pequeno gesto de gratidão por estar aqui.",
     "albumTitle": "Álbum do Casal",
     "albumSubtitle": "Nossos momentos favoritos em fotos e vídeos.",
-    "albumLayout": "cinema-horizontal",
+    "albumLayout": "video-vertical",
     "albumLayoutMobile": "editorial-mosaic",
     "invitationImageUrl": "",
     "invitationPhotoUrl": "",
@@ -141,9 +141,6 @@
       "sug-paciencia",
       "g6"
     ],
-    "loungeTitle": "Lounge",
-    "loungeSubtitle": "Inspirações, destaques e detalhes especiais do nosso grande dia.",
-    "loungeDescription": "Um cantinho com referências, itens especiais e memórias preparadas com carinho.",
     "rsvpSectionTitle": "Sua Presença",
     "rsvpSectionSubtitle": "Por favor, confirme até 07 de fevereiro de 2027.",
     "rsvpDeadline": "07 de fevereiro de 2027"
@@ -151,64 +148,64 @@
   "gifts": [
     {
       "id": "f14",
-      "paymentMessage": "",
-      "qrCode": "",
+      "link": "",
       "title": "Primeira ida ao supermercado juntos",
-      "pixLink": "",
+      "value": 624.28,
+      "paymentMessage": "",
+      "quantity": 1,
       "coverUrl": "/uploads/gifts-1797124008413-2f8cf785-f669-4ec3-8a23-2ca8db209403.webp",
       "order": 0,
+      "availableShares": 0,
+      "qrCode": "",
       "totalShares": 0,
-      "value": 624.28,
       "description": "",
-      "quantity": 1,
-      "link": "",
-      "availableShares": 0
+      "pixLink": ""
     }
   ],
   "songs": [],
   "albumItems": [
     {
       "id": "album-init-1",
-      "url": "/assets/aistudio/lv_0_20241118145403_1b28b27f.mp4",
       "posterUrl": "/album-defaults/hero-couple.jpeg",
       "mediaType": "video",
-      "focusY": 45,
-      "order": 0,
-      "createdAt": "2026-01-01T00:00:00.000Z",
+      "focusX": 50,
+      "url": "/assets/aistudio/lv_0_20241118145403_1b28b27f.mp4",
       "caption": "Nossa corrida e alegria juntos",
-      "focusX": 50
+      "focusY": 45,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "order": 0
     },
     {
       "id": "album-init-2",
+      "focusY": 25,
+      "url": "/album-defaults/hero-couple.jpeg",
       "order": 1,
+      "focusX": 50,
       "mediaType": "image",
       "posterUrl": "",
-      "focusX": 50,
-      "createdAt": "2026-01-01T00:00:01.000Z",
-      "url": "/album-defaults/hero-couple.jpeg",
-      "focusY": 25,
-      "caption": "Nosso ensaio ao entardecer"
+      "caption": "Nosso ensaio ao entardecer",
+      "createdAt": "2026-01-01T00:00:01.000Z"
     },
     {
       "id": "album-init-3",
+      "caption": "Momentos que guardamos no coração",
+      "order": 2,
       "posterUrl": "",
       "mediaType": "image",
-      "order": 2,
-      "focusX": 50,
       "focusY": 25,
-      "caption": "Momentos que guardamos no coração",
       "createdAt": "2026-01-01T00:00:02.000Z",
-      "url": "/album-defaults/couple-favorite.jpeg"
+      "url": "/album-defaults/couple-favorite.jpeg",
+      "focusX": 50
     },
     {
       "id": "album-init-5",
       "mediaType": "image",
-      "order": 4,
       "posterUrl": "",
-      "caption": "Contando os dias para o sim",
       "createdAt": "2026-01-01T00:00:04.000Z",
-      "url": "/album-defaults/img_0507.jpeg",
       "focusX": 50,
+      "order": 4,
+      "caption": "Contando os dias para o sim",
+      "url": "/album-defaults/img_0507.jpeg",
       "focusY": 25
     }
   ],
