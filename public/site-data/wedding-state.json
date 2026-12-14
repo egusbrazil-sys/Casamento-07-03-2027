@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13T14:43:17.277Z",
-  "reason": "album_delete",
+  "updatedAt": "2026-12-14T10:54:03.670Z",
+  "reason": "settings_update",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -27,8 +27,8 @@
     "coverLetterTitle": "Uma carta para você",
     "coverLetterContent": "",
     "coverLetterMode": "image",
-    "useWhitelist": false,
-    "whitelistEnabled": false,
+    "useWhitelist": true,
+    "whitelistEnabled": true,
     "visualStyles": {},
     "thankYouImage": "",
     "thankYouDesktopFocusY": 35,
@@ -38,20 +38,20 @@
     "dressCodeColorsImage": "",
     "restrictedColors": [
       {
-        "color": "#FFFFFF",
-        "name": "Branco"
+        "name": "Branco",
+        "color": "#FFFFFF"
       },
       {
         "name": "Off White",
         "color": "#fff9e0"
       },
       {
-        "color": "#E5DBC7",
-        "name": "Bege"
+        "name": "Bege",
+        "color": "#E5DBC7"
       },
       {
-        "name": "Rosa Apagado",
-        "color": "#E8D0D4"
+        "color": "#E8D0D4",
+        "name": "Rosa Apagado"
       }
     ],
     "eventLocationTitle": "Local e Informações",
@@ -141,6 +141,9 @@
       "sug-paciencia",
       "g6"
     ],
+    "loungeTitle": "Lounge",
+    "loungeSubtitle": "Inspirações, destaques e detalhes especiais do nosso grande dia.",
+    "loungeDescription": "Um cantinho com referências, itens especiais e memórias preparadas com carinho.",
     "rsvpSectionTitle": "Sua Presença",
     "rsvpSectionSubtitle": "Por favor, confirme até 07 de fevereiro de 2027.",
     "rsvpDeadline": "07 de fevereiro de 2027"
@@ -148,64 +151,64 @@
   "gifts": [
     {
       "id": "f14",
-      "link": "",
-      "description": "",
-      "order": 0,
-      "coverUrl": "/uploads/gifts-1797124008413-2f8cf785-f669-4ec3-8a23-2ca8db209403.webp",
-      "quantity": 1,
-      "qrCode": "",
-      "totalShares": 0,
-      "pixLink": "",
-      "title": "Primeira ida ao supermercado juntos",
       "paymentMessage": "",
-      "availableShares": 0,
-      "value": 624.28
+      "qrCode": "",
+      "title": "Primeira ida ao supermercado juntos",
+      "pixLink": "",
+      "coverUrl": "/uploads/gifts-1797124008413-2f8cf785-f669-4ec3-8a23-2ca8db209403.webp",
+      "order": 0,
+      "totalShares": 0,
+      "value": 624.28,
+      "description": "",
+      "quantity": 1,
+      "link": "",
+      "availableShares": 0
     }
   ],
   "songs": [],
   "albumItems": [
     {
       "id": "album-init-1",
-      "order": 0,
-      "focusY": 45,
-      "createdAt": "2026-01-01T00:00:00.000Z",
-      "caption": "Nossa corrida e alegria juntos",
       "url": "/assets/aistudio/lv_0_20241118145403_1b28b27f.mp4",
       "posterUrl": "/album-defaults/hero-couple.jpeg",
-      "focusX": 50,
-      "mediaType": "video"
+      "mediaType": "video",
+      "focusY": 45,
+      "order": 0,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "caption": "Nossa corrida e alegria juntos",
+      "focusX": 50
     },
     {
       "id": "album-init-2",
       "order": 1,
-      "url": "/album-defaults/hero-couple.jpeg",
-      "createdAt": "2026-01-01T00:00:01.000Z",
-      "focusY": 25,
-      "caption": "Nosso ensaio ao entardecer",
-      "focusX": 50,
+      "mediaType": "image",
       "posterUrl": "",
-      "mediaType": "image"
+      "focusX": 50,
+      "createdAt": "2026-01-01T00:00:01.000Z",
+      "url": "/album-defaults/hero-couple.jpeg",
+      "focusY": 25,
+      "caption": "Nosso ensaio ao entardecer"
     },
     {
       "id": "album-init-3",
-      "order": 2,
-      "focusY": 25,
-      "createdAt": "2026-01-01T00:00:02.000Z",
-      "caption": "Momentos que guardamos no coração",
-      "focusX": 50,
-      "url": "/album-defaults/couple-favorite.jpeg",
       "posterUrl": "",
-      "mediaType": "image"
+      "mediaType": "image",
+      "order": 2,
+      "focusX": 50,
+      "focusY": 25,
+      "caption": "Momentos que guardamos no coração",
+      "createdAt": "2026-01-01T00:00:02.000Z",
+      "url": "/album-defaults/couple-favorite.jpeg"
     },
     {
       "id": "album-init-5",
-      "url": "/album-defaults/img_0507.jpeg",
-      "posterUrl": "",
-      "focusX": 50,
-      "order": 4,
       "mediaType": "image",
+      "order": 4,
+      "posterUrl": "",
       "caption": "Contando os dias para o sim",
       "createdAt": "2026-01-01T00:00:04.000Z",
+      "url": "/album-defaults/img_0507.jpeg",
+      "focusX": 50,
       "focusY": 25
     }
   ],
