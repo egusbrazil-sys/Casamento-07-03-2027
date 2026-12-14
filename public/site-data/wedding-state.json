@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-14T15:34:33.703Z",
-  "reason": "manual_save",
+  "updatedAt": "2026-12-14T15:36:04.006Z",
+  "reason": "album_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -216,6 +216,17 @@
       "posterUrl": "",
       "order": 5,
       "createdAt": "2026-12-14T15:34:03.706Z",
+      "focusX": 50,
+      "focusY": 25
+    },
+    {
+      "id": "album-1797262558949-0-4pd9",
+      "url": "/uploads/images/couple_album-1797262560323-83949a60-c024-4ecd-b80d-05b58b9b0ea1.jpg",
+      "posterUrl": "",
+      "mediaType": "image",
+      "caption": "",
+      "order": 6,
+      "createdAt": "2026-12-14T15:35:58.949Z",
       "focusX": 50,
       "focusY": 25
     }
