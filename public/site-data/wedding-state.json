@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-15T18:52:44.886Z",
-  "reason": "gift_delete",
+  "updatedAt": "2026-12-15T19:03:33.541Z",
+  "reason": "gift_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -665,18 +665,18 @@
     },
     {
       "id": "f1",
-      "quantity": 1,
-      "order": 33,
-      "description": "",
-      "qrCode": "",
-      "pixLink": "",
-      "totalShares": 0,
-      "link": "",
-      "coverUrl": "/gifts/parente-favorito.jpg",
-      "availableShares": 0,
-      "value": 832.38,
       "title": "Cota para ser o parente favorito",
-      "paymentMessage": ""
+      "description": "",
+      "value": 832.38,
+      "coverUrl": "https://i.pinimg.com/originals/79/3d/30/793d3023d1168340e38075689e365adc.jpg",
+      "link": "",
+      "qrCode": "",
+      "paymentMessage": "",
+      "totalShares": 0,
+      "availableShares": 0,
+      "quantity": 1,
+      "pixLink": "",
+      "order": 33
     },
     {
       "id": "g26",
