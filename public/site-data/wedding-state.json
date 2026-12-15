@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-15T18:14:29.288Z",
-  "reason": "gift_save",
+  "updatedAt": "2026-12-15T18:52:07.849Z",
+  "reason": "gift_delete",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -79,7 +79,10 @@
     "giftListTitle": "Lista de Presentes",
     "giftListSubtitle": "",
     "giftListDescription": "Caso queira nos presentear (sendo totalmente opcional) criamos essa lista para evitar trocas e facilitar nossa mudança. Você pode contribuir avista ou parcelar em mais vezes. Cada gesto, grande ou pequeno, será guardado com carinho. Sua presença, no fim, continuará sendo o maior presente.",
-    "hiddenDefaultGiftIds": [],
+    "hiddenDefaultGiftIds": [
+      "gift-1796496138574",
+      "rec-poltrona"
+    ],
     "giftOrderIds": [
       "f14",
       "gift-1796494684618",
@@ -131,7 +134,6 @@
       "g21",
       "g42",
       "gift-1796495981330",
-      "gift-1796496138574",
       "gift-1796496180954",
       "gift-1796496243954",
       "gift-1796496313855",
@@ -914,21 +916,6 @@
       "description": "",
       "totalShares": 0,
       "paymentMessage": ""
-    },
-    {
-      "id": "gift-1796496138574",
-      "description": "",
-      "totalShares": 0,
-      "availableShares": 0,
-      "coverUrl": "/gifts/poltrona.jpg",
-      "order": 50,
-      "qrCode": "",
-      "title": "Poltrona",
-      "link": "",
-      "paymentMessage": "",
-      "value": 280,
-      "pixLink": "",
-      "quantity": 1
     },
     {
       "id": "gift-1796496180954",
