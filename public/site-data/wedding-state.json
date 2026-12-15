@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-15T12:44:34.908Z",
+  "updatedAt": "2026-12-15T12:44:37.665Z",
   "reason": "settings_update",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -19,7 +19,7 @@
     "heroImage": "/assets/aistudio/hero-sol-capa.jpeg",
     "heroTitle": "Laianny & João",
     "heroSubtitle": "07 de Março de 2027",
-    "heroDesktopFocusY": 57,
+    "heroDesktopFocusY": 55,
     "countdownTitle": "Contagem Regressiva",
     "countdownSubtitle": "Contando os dias",
     "countdownPhrase": "“Cada batida do relógio é um passo a mais para o momento em que nossos caminhos se tornarão um só.”",
