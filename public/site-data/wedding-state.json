@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-15T18:52:21.229Z",
+  "updatedAt": "2026-12-15T18:52:44.886Z",
   "reason": "gift_delete",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -46,12 +46,12 @@
         "color": "#fff9e0"
       },
       {
-        "color": "#E5DBC7",
-        "name": "Bege"
+        "name": "Bege",
+        "color": "#E5DBC7"
       },
       {
-        "color": "#E8D0D4",
-        "name": "Rosa Apagado"
+        "name": "Rosa Apagado",
+        "color": "#E8D0D4"
       }
     ],
     "eventLocationTitle": "Local e Informações",
@@ -83,7 +83,8 @@
       "gift-1796496138574",
       "rec-poltrona",
       "gift-1796496313855",
-      "rec-raque-tv"
+      "rec-raque-tv",
+      "rec-aluguel"
     ],
     "giftOrderIds": [
       "f14",
@@ -148,7 +149,6 @@
       "g8",
       "g17",
       "g22",
-      "rec-aluguel",
       "g7",
       "g9",
       "g19",
@@ -1097,21 +1097,6 @@
       "availableShares": 0,
       "description": "",
       "qrCode": ""
-    },
-    {
-      "id": "rec-aluguel",
-      "coverUrl": "/gifts/aluguel.webp",
-      "order": 64,
-      "totalShares": 0,
-      "description": "",
-      "paymentMessage": "",
-      "qrCode": "",
-      "link": "",
-      "quantity": 1,
-      "value": 100,
-      "pixLink": "",
-      "availableShares": 0,
-      "title": "Ajuda no aluguel"
     },
     {
       "id": "g7",
