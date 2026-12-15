@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-15T15:47:53.589Z",
-  "reason": "gift_save",
+  "updatedAt": "2026-12-15T16:29:26.069Z",
+  "reason": "album_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -258,17 +258,17 @@
     {
       "id": "gift-1796496563396",
       "title": "Curso de não deixar toalha na cama pro noivo",
-      "description": "",
       "value": 100,
+      "order": 6,
+      "availableShares": 0,
+      "pixLink": "",
+      "description": "",
+      "qrCode": "",
       "coverUrl": "/uploads/images/gifts-1797349668163-7e90d2e4-ebd8-4782-9198-87349fe1a1ad.jpeg",
       "link": "",
-      "qrCode": "",
-      "paymentMessage": "",
       "totalShares": 0,
-      "availableShares": 0,
-      "quantity": 5,
-      "pixLink": "",
-      "order": 6
+      "paymentMessage": "",
+      "quantity": 5
     },
     {
       "id": "g-mesa-jantar",
