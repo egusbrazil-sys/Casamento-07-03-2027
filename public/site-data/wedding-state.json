@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-15T12:42:04.737Z",
+  "updatedAt": "2026-12-15T12:42:33.002Z",
   "reason": "album_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -1352,13 +1352,13 @@
     {
       "id": "album-init-2",
       "url": "/uploads/images/couple_album-1797338521670-a83ab3f3-41d8-4b58-9fee-1bcd198f2413.jpg",
+      "mediaType": "image",
       "caption": "Nosso ensaio ao entardecer",
       "posterUrl": "",
-      "focusY": 25,
+      "order": 1,
       "createdAt": "2026-01-01T00:00:01.000Z",
       "focusX": 50,
-      "order": 1,
-      "mediaType": "image"
+      "focusY": 25
     },
     {
       "id": "album-init-3",
