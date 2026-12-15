@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-15T12:31:35.012Z",
-  "reason": "gift_save",
+  "updatedAt": "2026-12-15T12:42:04.737Z",
+  "reason": "album_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -38,8 +38,8 @@
     "dressCodeColorsImage": "",
     "restrictedColors": [
       {
-        "color": "#FFFFFF",
-        "name": "Branco"
+        "name": "Branco",
+        "color": "#FFFFFF"
       },
       {
         "color": "#fff9e0",
@@ -50,8 +50,8 @@
         "name": "Bege"
       },
       {
-        "name": "Rosa Apagado",
-        "color": "#E8D0D4"
+        "color": "#E8D0D4",
+        "name": "Rosa Apagado"
       }
     ],
     "eventLocationTitle": "Local e Informações",
@@ -377,18 +377,18 @@
     },
     {
       "id": "g-cama-bege",
-      "coverUrl": "/uploads/images/gifts-1797337891828-2cb7cd61-2c8f-411d-9666-6257fd28e8eb.jpg",
-      "title": "Ar condicionado para João não morrer voltando pra Barreiras",
       "totalShares": 8,
-      "pixLink": "",
-      "quantity": 1,
-      "availableShares": 8,
-      "value": 3000,
+      "coverUrl": "/uploads/images/gifts-1797337891828-2cb7cd61-2c8f-411d-9666-6257fd28e8eb.jpg",
       "description": "",
-      "link": "",
-      "qrCode": "",
+      "availableShares": 8,
+      "paymentMessage": "",
+      "pixLink": "",
       "order": 14,
-      "paymentMessage": ""
+      "link": "",
+      "value": 3000,
+      "quantity": 1,
+      "title": "Ar condicionado para João não morrer voltando pra Barreiras",
+      "qrCode": ""
     },
     {
       "id": "gift-1796495532528",
@@ -1351,7 +1351,7 @@
     },
     {
       "id": "album-init-2",
-      "url": "/album-defaults/hero-couple.jpeg",
+      "url": "/uploads/images/couple_album-1797338521670-a83ab3f3-41d8-4b58-9fee-1bcd198f2413.jpg",
       "caption": "Nosso ensaio ao entardecer",
       "posterUrl": "",
       "focusY": 25,
