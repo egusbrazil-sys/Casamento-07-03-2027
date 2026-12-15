@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-15T12:43:17.627Z",
-  "reason": "manual_save",
+  "updatedAt": "2026-12-15T12:44:34.908Z",
+  "reason": "settings_update",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -19,7 +19,7 @@
     "heroImage": "/assets/aistudio/hero-sol-capa.jpeg",
     "heroTitle": "Laianny & João",
     "heroSubtitle": "07 de Março de 2027",
-    "heroDesktopFocusY": 50,
+    "heroDesktopFocusY": 57,
     "countdownTitle": "Contagem Regressiva",
     "countdownSubtitle": "Contando os dias",
     "countdownPhrase": "“Cada batida do relógio é um passo a mais para o momento em que nossos caminhos se tornarão um só.”",
@@ -1373,36 +1373,36 @@
     },
     {
       "id": "album-init-5",
-      "posterUrl": "",
-      "url": "/album-defaults/img_0507.jpeg",
-      "focusY": 25,
-      "createdAt": "2026-01-01T00:00:04.000Z",
       "focusX": 50,
+      "url": "/album-defaults/img_0507.jpeg",
+      "mediaType": "image",
+      "createdAt": "2026-01-01T00:00:04.000Z",
+      "posterUrl": "",
       "caption": "Contando os dias para o sim",
       "order": 3,
-      "mediaType": "image"
+      "focusY": 25
     },
     {
       "id": "album-1797262443704-2-gbbv",
+      "posterUrl": "",
+      "url": "/uploads/images/couple_album-1797262445149-7bdcc427-2492-445b-b151-0f5987ed648d.jpg",
       "focusX": 50,
       "focusY": 25,
       "mediaType": "image",
-      "caption": "",
       "createdAt": "2026-12-14T15:34:03.706Z",
-      "order": 4,
-      "posterUrl": "",
-      "url": "/uploads/images/couple_album-1797262445149-7bdcc427-2492-445b-b151-0f5987ed648d.jpg"
+      "caption": "",
+      "order": 4
     },
     {
       "id": "album-1797262558949-0-4pd9",
+      "posterUrl": "",
       "url": "/uploads/images/couple_album-1797262560323-83949a60-c024-4ecd-b80d-05b58b9b0ea1.jpg",
+      "focusY": 25,
+      "order": 5,
+      "caption": "",
       "mediaType": "image",
       "createdAt": "2026-12-14T15:35:58.949Z",
-      "focusY": 25,
-      "focusX": 50,
-      "order": 5,
-      "posterUrl": "",
-      "caption": ""
+      "focusX": 50
     }
   ],
   "whitelist": [
