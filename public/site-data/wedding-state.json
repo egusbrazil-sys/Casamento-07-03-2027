@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-15T12:42:52.503Z",
+  "updatedAt": "2026-12-15T12:42:55.779Z",
   "reason": "album_reorder",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -1351,14 +1351,14 @@
     },
     {
       "id": "album-init-2",
-      "url": "/uploads/images/couple_album-1797338521670-a83ab3f3-41d8-4b58-9fee-1bcd198f2413.jpg",
-      "mediaType": "image",
-      "caption": "Nosso ensaio ao entardecer",
-      "posterUrl": "",
-      "order": 1,
-      "createdAt": "2026-01-01T00:00:01.000Z",
       "focusX": 50,
-      "focusY": 25
+      "posterUrl": "",
+      "url": "/uploads/images/couple_album-1797338521670-a83ab3f3-41d8-4b58-9fee-1bcd198f2413.jpg",
+      "caption": "Nosso ensaio ao entardecer",
+      "focusY": 25,
+      "order": 1,
+      "mediaType": "image",
+      "createdAt": "2026-01-01T00:00:01.000Z"
     },
     {
       "id": "album-init-3",
@@ -1384,14 +1384,14 @@
     },
     {
       "id": "album-1797262443704-2-gbbv",
-      "url": "/uploads/images/couple_album-1797262445149-7bdcc427-2492-445b-b151-0f5987ed648d.jpg",
-      "posterUrl": "",
+      "focusX": 50,
+      "focusY": 25,
       "mediaType": "image",
       "caption": "",
-      "order": 4,
       "createdAt": "2026-12-14T15:34:03.706Z",
-      "focusX": 50,
-      "focusY": 25
+      "order": 4,
+      "posterUrl": "",
+      "url": "/uploads/images/couple_album-1797262445149-7bdcc427-2492-445b-b151-0f5987ed648d.jpg"
     },
     {
       "id": "album-1797262558949-0-4pd9",
