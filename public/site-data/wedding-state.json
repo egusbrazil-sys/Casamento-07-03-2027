@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-16T00:41:03.781Z",
+  "updatedAt": "2026-12-16T00:42:20.399Z",
   "reason": "gift_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -365,18 +365,18 @@
     },
     {
       "id": "f7",
-      "coverUrl": "/gifts/so-nao-dei-nada.jpg",
-      "quantity": 1,
-      "order": 13,
-      "link": "",
-      "pixLink": "",
-      "paymentMessage": "",
-      "description": "",
       "title": "Só para não dizer que não dei nada",
-      "availableShares": 100,
-      "qrCode": "",
+      "description": "",
       "value": 8300,
-      "totalShares": 100
+      "coverUrl": "https://i.pinimg.com/736x/a8/dc/4a/a8dc4ac10504101b17e365d123d29c29.jpg",
+      "link": "",
+      "qrCode": "",
+      "paymentMessage": "",
+      "totalShares": 100,
+      "availableShares": 100,
+      "quantity": 1,
+      "pixLink": "",
+      "order": 13
     },
     {
       "id": "gift-1796495592203",
@@ -1160,18 +1160,18 @@
     },
     {
       "id": "g5",
-      "title": "Porta tempero",
       "description": "",
-      "value": 40,
-      "coverUrl": "https://http2.mlstatic.com/D_NQ_NP_856066-MLB82750119256_032025-O.webp",
-      "link": "",
-      "qrCode": "",
-      "paymentMessage": "",
       "totalShares": 0,
-      "availableShares": 0,
       "quantity": 1,
+      "qrCode": "",
+      "title": "Porta tempero",
+      "availableShares": 0,
+      "value": 40,
       "pixLink": "",
-      "order": 69
+      "coverUrl": "https://http2.mlstatic.com/D_NQ_NP_856066-MLB82750119256_032025-O.webp",
+      "paymentMessage": "",
+      "order": 69,
+      "link": ""
     },
     {
       "id": "g23",
