@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-16T00:35:47.480Z",
+  "updatedAt": "2026-12-16T00:38:20.736Z",
   "reason": "gift_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -545,18 +545,18 @@
     },
     {
       "id": "f16",
-      "title": "Cota para João tirar foto",
-      "description": "",
       "value": 104.05,
-      "coverUrl": "https://i.pinimg.com/originals/c5/94/ad/c594ad6f0ae7a49bd54404a164842955.jpg",
       "link": "",
-      "qrCode": "",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "availableShares": 0,
       "quantity": 100,
+      "availableShares": 0,
+      "description": "",
+      "totalShares": 0,
+      "title": "Cota para João tirar foto",
+      "paymentMessage": "",
+      "order": 25,
+      "qrCode": "",
       "pixLink": "",
-      "order": 25
+      "coverUrl": "https://i.pinimg.com/originals/c5/94/ad/c594ad6f0ae7a49bd54404a164842955.jpg"
     },
     {
       "id": "gift-1796495856673",
@@ -665,18 +665,18 @@
     },
     {
       "id": "f1",
-      "quantity": 1,
-      "order": 33,
+      "title": "Cota para ser o parente favorito",
+      "description": "",
+      "value": 832.38,
+      "coverUrl": "/uploads/images/gifts-1797381496515-572be162-a8b3-4d7c-a379-6387e866a589.webp",
+      "link": "",
+      "qrCode": "",
+      "paymentMessage": "",
       "totalShares": 0,
       "availableShares": 0,
-      "paymentMessage": "",
-      "coverUrl": "https://i.pinimg.com/originals/79/3d/30/793d3023d1168340e38075689e365adc.jpg",
-      "description": "",
+      "quantity": 1,
       "pixLink": "",
-      "qrCode": "",
-      "link": "",
-      "title": "Cota para ser o parente favorito",
-      "value": 832.38
+      "order": 33
     },
     {
       "id": "g26",
