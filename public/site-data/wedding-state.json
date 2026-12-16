@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-16T00:42:20.399Z",
+  "updatedAt": "2026-12-16T00:43:37.723Z",
   "reason": "gift_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -485,18 +485,18 @@
     },
     {
       "id": "gift-1796496974604",
-      "coverUrl": "/gifts/filhos.jpg",
-      "quantity": 10,
-      "pixLink": "",
-      "paymentMessage": "",
+      "title": "Cota para perguntar quando vem os filhos",
+      "description": "",
+      "value": 450,
+      "coverUrl": "/uploads/images/gifts-1797381812708-5977bce4-fe2b-4601-8905-ce4152ce2c05.webp",
       "link": "",
       "qrCode": "",
-      "value": 450,
+      "paymentMessage": "",
       "totalShares": 0,
-      "order": 21,
       "availableShares": 0,
-      "description": "",
-      "title": "Cota para perguntar quando vem os filhos"
+      "quantity": 10,
+      "pixLink": "",
+      "order": 21
     },
     {
       "id": "gift-1796495658091",
@@ -845,18 +845,18 @@
     },
     {
       "id": "f15",
-      "title": "Vale 1 mês de streamings",
-      "description": "",
-      "value": 249.71,
       "coverUrl": "https://i.pinimg.com/originals/1f/db/23/1fdb2380667ad4a0588a1e951aca29cb.jpg",
-      "link": "",
-      "qrCode": "",
       "paymentMessage": "",
       "totalShares": 0,
-      "availableShares": 0,
-      "quantity": 1,
+      "description": "",
       "pixLink": "",
-      "order": 45
+      "order": 45,
+      "qrCode": "",
+      "title": "Vale 1 mês de streamings",
+      "link": "",
+      "quantity": 1,
+      "availableShares": 0,
+      "value": 249.71
     },
     {
       "id": "rec-penteadeira",
