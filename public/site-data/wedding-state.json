@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-16T00:32:55.545Z",
+  "updatedAt": "2026-12-16T00:35:47.480Z",
   "reason": "gift_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -635,18 +635,18 @@
     },
     {
       "id": "gift-1796495903021",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "value": 50,
-      "availableShares": 0,
-      "qrCode": "",
       "title": "Travesseiro",
       "description": "",
-      "pixLink": "",
-      "coverUrl": "/gifts/travesseiro.jpg",
+      "value": 50,
+      "coverUrl": "https://images.tcdn.com.br/img/img_prod/1219515/travesseiro_ombraccio_651_14_8c0c03ba4bab7e35489d6179e47a76a1.jpg",
+      "link": "",
+      "qrCode": "",
+      "paymentMessage": "",
+      "totalShares": 0,
+      "availableShares": 0,
       "quantity": 1,
-      "order": 31,
-      "link": ""
+      "pixLink": "",
+      "order": 31
     },
     {
       "id": "gift-1796496050811",
