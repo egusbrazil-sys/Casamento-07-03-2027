@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-16T00:38:20.736Z",
+  "updatedAt": "2026-12-16T00:39:13.415Z",
   "reason": "gift_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -635,18 +635,18 @@
     },
     {
       "id": "gift-1796495903021",
-      "title": "Travesseiro",
-      "description": "",
-      "value": 50,
-      "coverUrl": "https://images.tcdn.com.br/img/img_prod/1219515/travesseiro_ombraccio_651_14_8c0c03ba4bab7e35489d6179e47a76a1.jpg",
-      "link": "",
-      "qrCode": "",
-      "paymentMessage": "",
-      "totalShares": 0,
-      "availableShares": 0,
+      "order": 31,
       "quantity": 1,
+      "qrCode": "",
       "pixLink": "",
-      "order": 31
+      "description": "",
+      "totalShares": 0,
+      "link": "",
+      "coverUrl": "https://images.tcdn.com.br/img/img_prod/1219515/travesseiro_ombraccio_651_14_8c0c03ba4bab7e35489d6179e47a76a1.jpg",
+      "availableShares": 0,
+      "value": 50,
+      "paymentMessage": "",
+      "title": "Travesseiro"
     },
     {
       "id": "gift-1796496050811",
@@ -1160,18 +1160,18 @@
     },
     {
       "id": "g5",
-      "availableShares": 0,
       "title": "Porta tempero",
-      "order": 69,
-      "pixLink": "",
       "description": "",
-      "coverUrl": "/IMG_0496.jpeg",
-      "quantity": 1,
       "value": 40,
-      "qrCode": "",
+      "coverUrl": "https://http2.mlstatic.com/D_NQ_NP_856066-MLB82750119256_032025-O.webp",
       "link": "",
+      "qrCode": "",
+      "paymentMessage": "",
       "totalShares": 0,
-      "paymentMessage": ""
+      "availableShares": 0,
+      "quantity": 1,
+      "pixLink": "",
+      "order": 69
     },
     {
       "id": "g23",
