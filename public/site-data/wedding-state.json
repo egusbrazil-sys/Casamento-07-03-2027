@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-16T11:57:58.611Z",
-  "reason": "album_reorder",
+  "updatedAt": "2026-12-16T12:01:46.555Z",
+  "reason": "settings_update",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -71,7 +71,7 @@
     "invitationImageUrl": "",
     "invitationPhotoUrl": "",
     "invitationHeadline": "",
-    "invitationDay": "07",
+    "invitationDay": "08",
     "invitationMonth": "MAR",
     "invitationYear": "27",
     "invitationLocationText": "Cachoeira Acaba Vida",
