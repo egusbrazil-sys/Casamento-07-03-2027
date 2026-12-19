@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-19T00:35:16.063Z",
-  "reason": "settings_update",
+  "updatedAt": "2026-12-19T01:15:44.217Z",
+  "reason": "album_save",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
     "eventTime": "09:30",
@@ -42,12 +42,12 @@
         "name": "Branco"
       },
       {
-        "name": "Off White",
-        "color": "#fff9e0"
+        "color": "#fff9e0",
+        "name": "Off White"
       },
       {
-        "color": "#E5DBC7",
-        "name": "Bege"
+        "name": "Bege",
+        "color": "#E5DBC7"
       },
       {
         "color": "#E8D0D4",
@@ -1419,6 +1419,17 @@
       "posterUrl": "",
       "mediaType": "image",
       "focusX": 50
+    },
+    {
+      "id": "album-1797642939043-0-hnvc",
+      "url": "/uploads/images/couple_album-1797642940590-5c174a3c-32c9-4d80-a748-58195f6e1b6c.jpg",
+      "posterUrl": "",
+      "mediaType": "image",
+      "caption": "",
+      "order": 6,
+      "createdAt": "2026-12-19T01:15:39.043Z",
+      "focusX": 50,
+      "focusY": 25
     }
   ],
   "whitelist": [
