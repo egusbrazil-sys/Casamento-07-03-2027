@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-19T13:54:31.730Z",
+  "updatedAt": "2026-12-19T13:54:33.520Z",
   "reason": "settings_update",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -59,7 +59,7 @@
     "eventDescription": "Escolhemos uma comemoração intimista, ao ar livre. Venha celebrar conosco uma manhã inesquecível de comemoração na Cachoeira Acaba Vida.",
     "scheduleCouplePhotoUrl": "/uploads/images/inline_schedulecouplephotourl-1797608804798-a374ffab-4b55-498b-816f-d9d4cd9bfb69.jpg",
     "scheduleCouplePhotoFocusX": 50,
-    "scheduleCouplePhotoFocusY": 50,
+    "scheduleCouplePhotoFocusY": 28,
     "playlistTitle": "Nossa Música",
     "playlistSubtitle": "Clique no play para ouvir a trilha sonora enquanto navega pelo nosso convite e pela carta que fizemos para você.",
     "playlistVideoUrl": "/assets/aistudio/lv_0_20241118145403_1b28b27f.mp4",
