@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-19T13:54:26.519Z",
+  "updatedAt": "2026-12-19T13:54:31.730Z",
   "reason": "settings_update",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -42,23 +42,23 @@
         "name": "Branco"
       },
       {
-        "name": "Off White",
-        "color": "#fff9e0"
+        "color": "#fff9e0",
+        "name": "Off White"
       },
       {
         "name": "Bege",
         "color": "#E5DBC7"
       },
       {
-        "name": "Rosa Apagado",
-        "color": "#E8D0D4"
+        "color": "#E8D0D4",
+        "name": "Rosa Apagado"
       }
     ],
     "eventLocationTitle": "Local e Informações",
     "eventIllustrationUrl": "",
     "eventDescription": "Escolhemos uma comemoração intimista, ao ar livre. Venha celebrar conosco uma manhã inesquecível de comemoração na Cachoeira Acaba Vida.",
     "scheduleCouplePhotoUrl": "/uploads/images/inline_schedulecouplephotourl-1797608804798-a374ffab-4b55-498b-816f-d9d4cd9bfb69.jpg",
-    "scheduleCouplePhotoFocusX": 24,
+    "scheduleCouplePhotoFocusX": 50,
     "scheduleCouplePhotoFocusY": 50,
     "playlistTitle": "Nossa Música",
     "playlistSubtitle": "Clique no play para ouvir a trilha sonora enquanto navega pelo nosso convite e pela carta que fizemos para você.",
