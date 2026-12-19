@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-19T13:54:33.520Z",
+  "updatedAt": "2026-12-19T15:33:56.241Z",
   "reason": "settings_update",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -38,8 +38,8 @@
     "dressCodeColorsImage": "",
     "restrictedColors": [
       {
-        "color": "#FFFFFF",
-        "name": "Branco"
+        "name": "Branco",
+        "color": "#FFFFFF"
       },
       {
         "color": "#fff9e0",
@@ -57,7 +57,7 @@
     "eventLocationTitle": "Local e Informações",
     "eventIllustrationUrl": "",
     "eventDescription": "Escolhemos uma comemoração intimista, ao ar livre. Venha celebrar conosco uma manhã inesquecível de comemoração na Cachoeira Acaba Vida.",
-    "scheduleCouplePhotoUrl": "/uploads/images/inline_schedulecouplephotourl-1797608804798-a374ffab-4b55-498b-816f-d9d4cd9bfb69.jpg",
+    "scheduleCouplePhotoUrl": "",
     "scheduleCouplePhotoFocusX": 50,
     "scheduleCouplePhotoFocusY": 28,
     "playlistTitle": "Nossa Música",
