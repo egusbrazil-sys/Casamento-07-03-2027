@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-19T00:34:16.184Z",
+  "updatedAt": "2026-12-19T00:35:16.063Z",
   "reason": "settings_update",
   "settings": {
     "eventDate": "Domingo, 07 de Março de 2027",
@@ -198,7 +198,7 @@
     "chaLingerieLocationUrl": "https://maps.google.com/maps?q=Rua+Jos%C3%A9+do+Patroc%C3%ADnio,+515,+Novo+Horizonte,+Barreiras,+Bahia",
     "chaLingerieDressCodeTitle": "Lilás & Roxo",
     "chaLingerieDressCodeDesc": "Para deixarmos a tarde em perfeita sintonia, sugerimos vestir qualquer tom de lilás ou roxo — dos mais suaves e lavanda aos mais profundos e elegantes.",
-    "chaLingerieBraSize": "42 / M",
+    "chaLingerieBraSize": "P",
     "chaLingeriePantySize": "P",
     "chaLingeriePajamaSize": "P",
     "chaLingerieSug1Title": "Renda & Tule",
