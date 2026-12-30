@@ -5,33 +5,174 @@
       "description": "General settings and dynamic configurations of the wedding app.",
       "type": "object",
       "properties": {
-        "eventDate": { "type": "string", "description": "Date description of the event" },
-        "eventTime": { "type": "string", "description": "Exact hour of the celebration" },
-        "eventLocation": { "type": "string", "description": "Name of the venue" },
-        "eventAddress": { "type": "string", "description": "Full street address of the venue" },
-        "eventMapsLink": { "type": "string", "description": "Google Maps embedded iframe link" },
-        "infinitePayLink": { "type": "string", "description": "Infinity Pay link to pay pix/credit" },
-        "pixKey": { "type": "string", "description": "Pix key for manual copias/pastes" },
-        "pixName": { "type": "string", "description": "Name of the receiver of the Pix key" },
-        "heroImage": { "type": "string", "description": "URL to a custom hero background photography" },
-        "coverLetterTitle": { "type": "string", "description": "Custom title for the open letter" },
-        "coverLetterContent": { "type": "string", "description": "Custom text block of the open letter" },
-        "coverLetterMediaUrl": { "type": "string", "description": "URL to a video or photo for the open letter" },
-        "useWhitelist": { "type": "boolean", "description": "Whether to restrict RSVP to whitelisted guests" }
+        "eventDate": { "type": "string", "maxLength": 200, "description": "Date description of the event" },
+        "eventTime": { "type": "string", "maxLength": 64, "description": "Exact hour of the celebration" },
+        "eventLocation": { "type": "string", "maxLength": 240, "description": "Name of the venue" },
+        "eventAddress": { "type": "string", "maxLength": 400, "description": "Full street address of the venue" },
+        "eventMapsLink": { "type": "string", "maxLength": 2048, "description": "Google Maps embedded iframe link" },
+        "infinitePayLink": { "type": "string", "maxLength": 2048, "description": "Infinity Pay link to pay pix/credit" },
+        "infinitePayApiUrl": { "type": "string", "maxLength": 2048, "description": "Configurable checkout API URL" },
+        "infinitePayHandle": { "type": "string", "maxLength": 160, "description": "InfinitePay merchant handle" },
+        "maxInstallments": { "type": "number", "description": "Maximum credit card installments" },
+        "interestFreeInstallments": { "type": "number", "description": "Interest-free installments count" },
+        "installmentMonthlyRate": { "type": "number", "description": "Monthly installment rate percentage" },
+        "pixKey": { "type": "string", "maxLength": 200, "description": "Pix key for manual copy/paste" },
+        "pixName": { "type": "string", "maxLength": 200, "description": "Name of the receiver of the Pix key" },
+        "heroImage": { "type": "string", "maxLength": 2048, "description": "URL to custom hero background media" },
+        "heroTitle": { "type": "string", "maxLength": 200, "description": "Hero display title" },
+        "heroSubtitle": { "type": "string", "maxLength": 240, "description": "Hero subtitle date line" },
+        "heroDesktopFocusY": { "type": "number", "description": "Desktop vertical focal point percentage (0-100) for hero cover media" },
+        "countdownTitle": { "type": "string", "maxLength": 200, "description": "Countdown section heading" },
+        "countdownSubtitle": { "type": "string", "maxLength": 240, "description": "Countdown section subtitle" },
+        "countdownPhrase": { "type": "string", "maxLength": 600, "description": "Countdown romantic phrase" },
+        "countdownImage": { "type": "string", "maxLength": 2048, "description": "Countdown center couple photo" },
+        "coverLetterTitle": { "type": "string", "maxLength": 240, "description": "Custom title for the open letter" },
+        "coverLetterContent": { "type": "string", "maxLength": 8000, "description": "Custom text block of the open letter" },
+        "coverLetterMediaUrl": { "type": "string", "maxLength": 2048, "description": "URL to a video or photo for the open letter" },
+        "coverLetterMode": { "type": "string", "enum": ["image", "text", "video_text"], "description": "Display mode of the open letter modal" },
+        "openLetterSectionTitle": { "type": "string", "maxLength": 200, "description": "Open letter section title" },
+        "openLetterSectionSubtitle": { "type": "string", "maxLength": 400, "description": "Open letter section subtitle" },
+        "albumTitle": { "type": "string", "maxLength": 200, "description": "Section title for Couple Album" },
+        "albumSubtitle": { "type": "string", "maxLength": 400, "description": "Section subtitle for Couple Album" },
+        "albumLayout": { "type": "string", "enum": ["editorial-mosaic", "video-horizontal", "cinema-horizontal", "video-vertical", "classic-grid"], "description": "Selected visual layout preset for desktop couple album gallery" },
+        "albumLayoutMobile": { "type": "string", "enum": ["editorial-mosaic", "video-horizontal", "cinema-horizontal", "video-vertical", "classic-grid"], "description": "Selected visual layout preset for mobile couple album gallery" },
+        "invitationImageUrl": { "type": "string", "maxLength": 2048, "description": "Optional custom full invitation card media URL" },
+        "invitationPhotoUrl": { "type": "string", "maxLength": 2048, "description": "Editable center photo or video inside the formal invitation frame" },
+        "invitationHeadline": { "type": "string", "maxLength": 400, "description": "Editable invitation top headline text" },
+        "invitationDay": { "type": "string", "maxLength": 32, "description": "Editable invitation day text" },
+        "invitationMonth": { "type": "string", "maxLength": 32, "description": "Editable invitation month text" },
+        "invitationYear": { "type": "string", "maxLength": 32, "description": "Editable invitation year text" },
+        "invitationLocationText": { "type": "string", "maxLength": 240, "description": "Editable invitation location line" },
+        "invitationBottomText": { "type": "string", "maxLength": 400, "description": "Editable invitation bottom crest phrase" },
+        "playlistTitle": { "type": "string", "maxLength": 200, "description": "Playlist section title" },
+        "playlistSubtitle": { "type": "string", "maxLength": 500, "description": "Playlist section subtitle" },
+        "playlistVideoUrl": { "type": "string", "maxLength": 2048, "description": "Background video URL for the playlist section" },
+        "playlistCover1": { "type": "string", "maxLength": 2048, "description": "Custom cover media for track 1" },
+        "playlistCover2": { "type": "string", "maxLength": 2048, "description": "Custom cover media for track 2" },
+        "playlistCover3": { "type": "string", "maxLength": 2048, "description": "Custom cover media for track 3" },
+        "playlistCover4": { "type": "string", "maxLength": 2048, "description": "Custom cover media for track 4" },
+        "playlistCover5": { "type": "string", "maxLength": 2048, "description": "Custom cover media for track 5" },
+        "giftListTitle": { "type": "string", "maxLength": 200, "description": "Gift list section title" },
+        "giftListSubtitle": { "type": "string", "maxLength": 300, "description": "Gift list section subtitle" },
+        "giftListDescription": { "type": "string", "maxLength": 1500, "description": "Gift list intro text" },
+        "hiddenDefaultGiftIds": { "type": "array", "description": "IDs of default catalog gifts dismissed by admin" },
+        "giftOrderIds": { "type": "array", "description": "Ordered list of gift IDs persisted in a single settings write" },
+        "rsvpSectionTitle": { "type": "string", "maxLength": 200, "description": "RSVP section heading" },
+        "rsvpSectionSubtitle": { "type": "string", "maxLength": 400, "description": "RSVP deadline subtitle" },
+        "rsvpDeadline": { "type": "string", "maxLength": 160, "description": "Configurable confirmation deadline date string" },
+        "chaPanelaRsvpDeadline": { "type": "string", "maxLength": 160, "description": "Configurable confirmation deadline for Cha de Panela" },
+        "chaLingerieRsvpDeadline": { "type": "string", "maxLength": 160, "description": "Configurable confirmation deadline for Cha de Lingerie" },
+        "chaPanelaArtworkUrl": { "type": "string", "maxLength": 2048, "description": "Watercolor artwork image URL for Cha de Panela invite" },
+        "chaPanelaCouplePhotoUrl": { "type": "string", "maxLength": 2048, "description": "Couple landscape photo URL for Cha de Panela cover" },
+        "chaLingerieBridePhotoUrl": { "type": "string", "maxLength": 2048, "description": "Bride portrait photo URL for Cha de Lingerie invite" },
+        "chaPanelaTitle": { "type": "string", "maxLength": 200, "description": "Cha de Panela cover title" },
+        "chaPanelaSubtitle": { "type": "string", "maxLength": 240, "description": "Cha de Panela subtitle" },
+        "chaPanelaDateText": { "type": "string", "maxLength": 160, "description": "Cha de Panela display date" },
+        "chaPanelaTimeText": { "type": "string", "maxLength": 80, "description": "Cha de Panela display time" },
+        "chaPanelaLocationText": { "type": "string", "maxLength": 300, "description": "Cha de Panela venue text" },
+        "chaPanelaLocationUrl": { "type": "string", "maxLength": 2048, "description": "Cha de Panela Google Maps link" },
+        "chaPanelaDescription": { "type": "string", "maxLength": 1500, "description": "Cha de Panela editorial invite description" },
+        "sharedAlbumTitle": { "type": "string", "maxLength": 200, "description": "Shared album hero title" },
+        "sharedAlbumSubtitle": { "type": "string", "maxLength": 500, "description": "Shared album hero subtitle" },
+        "sharedAlbumCoverMode": { "type": "string", "enum": ["photo", "video", "hybrid"], "description": "Cover display mode for Shared Album" },
+        "sharedAlbumCoverPhotoUrl": { "type": "string", "maxLength": 2048, "description": "Cover photo URL for Shared Album" },
+        "sharedAlbumCoverVideoUrl": { "type": "string", "maxLength": 2048, "description": "Cover video URL for Shared Album" },
+        "sharedAlbumCoverDurationSec": { "type": "number", "description": "Seconds before crossfading from photo to video in hybrid mode" },
+        "sharedAlbumCoverFocusX": { "type": "number", "description": "Horizontal focal point percentage (0-100) for Shared Album cover" },
+        "sharedAlbumCoverFocusY": { "type": "number", "description": "Vertical focal point percentage (0-100) for Shared Album cover" },
+        "chaLingerieTitle": { "type": "string", "maxLength": 200, "description": "Cha de Lingerie cover title" },
+        "chaLingerieSubtitle": { "type": "string", "maxLength": 240, "description": "Cha de Lingerie subtitle" },
+        "chaLingeriePhrase": { "type": "string", "maxLength": 600, "description": "Cha de Lingerie editorial phrase" },
+        "chaLingerieDateText": { "type": "string", "maxLength": 160, "description": "Cha de Lingerie display date" },
+        "chaLingerieTimeText": { "type": "string", "maxLength": 80, "description": "Cha de Lingerie display time" },
+        "chaLingerieLocationText": { "type": "string", "maxLength": 360, "description": "Cha de Lingerie street address" },
+        "chaLingerieLocationUrl": { "type": "string", "maxLength": 2048, "description": "Cha de Lingerie Google Maps link" },
+        "chaLingerieDressCodeTitle": { "type": "string", "maxLength": 200, "description": "Cha de Lingerie dress code title" },
+        "chaLingerieDressCodeDesc": { "type": "string", "maxLength": 1000, "description": "Cha de Lingerie dress code description" },
+        "chaLingerieBraSize": { "type": "string", "maxLength": 80, "description": "Bride bra size for Cha de Lingerie" },
+        "chaLingeriePantySize": { "type": "string", "maxLength": 80, "description": "Bride panty size for Cha de Lingerie" },
+        "chaLingeriePajamaSize": { "type": "string", "maxLength": 80, "description": "Bride pajama size for Cha de Lingerie" },
+        "chaLingerieSug1Title": { "type": "string", "maxLength": 160, "description": "Suggestion 1 title" },
+        "chaLingerieSug1Desc": { "type": "string", "maxLength": 600, "description": "Suggestion 1 description" },
+        "chaLingerieSug2Title": { "type": "string", "maxLength": 160, "description": "Suggestion 2 title" },
+        "chaLingerieSug2Desc": { "type": "string", "maxLength": 600, "description": "Suggestion 2 description" },
+        "chaLingerieSug3Title": { "type": "string", "maxLength": 160, "description": "Suggestion 3 title" },
+        "chaLingerieSug3Desc": { "type": "string", "maxLength": 600, "description": "Suggestion 3 description" },
+        "chaLingerieSug4Title": { "type": "string", "maxLength": 160, "description": "Suggestion 4 title" },
+        "chaLingerieSug4Desc": { "type": "string", "maxLength": 600, "description": "Suggestion 4 description" },
+        "eventLocationTitle": { "type": "string", "maxLength": 200, "description": "Location section heading" },
+        "eventIllustrationUrl": { "type": "string", "maxLength": 2048, "description": "Location watercolor or custom illustration URL" },
+        "eventDescription": { "type": "string", "maxLength": 1500, "description": "Location description paragraph" },
+        "scheduleCouplePhotoUrl": { "type": "string", "maxLength": 2048, "description": "Editable couple photo above Events Schedule" },
+        "scheduleCouplePhotoFocusX": { "type": "number", "description": "Horizontal focal point percentage (0-100) for couple photo above Events Schedule" },
+        "scheduleCouplePhotoFocusY": { "type": "number", "description": "Vertical focal point percentage (0-100) for couple photo above Events Schedule" },
+        "dressCodeText": { "type": "string", "maxLength": 1500, "description": "Dress code guidance copy" },
+        "dressCodeLooksImage": { "type": "string", "maxLength": 2048, "description": "Dress code looks image" },
+        "dressCodeColorsImage": { "type": "string", "maxLength": 2048, "description": "Dress code colors palette image" },
+        "restrictedColors": { "type": "array", "description": "Colors reserved for bride/bridesmaids" },
+        "thankYouImage": { "type": "string", "maxLength": 2048, "description": "Thank you closing media" },
+        "thankYouText": { "type": "string", "maxLength": 2000, "description": "Thank you closing copy" },
+        "thankYouDesktopFocusY": { "type": "number", "description": "Desktop vertical focal point percentage (0-100) for thank you closing media" },
+        "visualStyles": { "type": "object", "description": "Typography and visual edits map" },
+        "useWhitelist": { "type": "boolean", "description": "Whether to restrict RSVP to whitelisted guests" },
+        "whitelistEnabled": { "type": "boolean", "description": "Whether RSVP guest whitelist validation is active" },
+        "whitelistChaPanelaEnabled": { "type": "boolean", "description": "Whether Cha de Panela RSVP guest whitelist validation is active" },
+        "whitelistChaLingerieEnabled": { "type": "boolean", "description": "Whether Cha de Lingerie RSVP guest whitelist validation is active" }
       },
       "required": ["eventDate", "eventTime", "eventLocation"]
+    },
+    "whitelist_names": {
+      "title": "WhitelistNames",
+      "description": "Approved guest names for RSVP verification",
+      "type": "object",
+      "properties": {
+        "names": { "type": "array", "description": "List of invited guest names" }
+      },
+      "required": ["names"]
+    },
+    "whitelist_profiles": {
+      "title": "WhitelistProfiles",
+      "description": "Admin-only whitelist guest metadata (category, contact phone, seed status)",
+      "type": "object",
+      "properties": {
+        "profiles": { "type": "array", "description": "Guest metadata entries (name, category adult/child, phone)" },
+        "seededPresetGuestsV1": { "type": "boolean", "description": "Sentinel flag ensuring preset guest seed runs once" },
+        "updatedAt": { "type": "string", "maxLength": 64, "description": "Last update ISO timestamp" }
+      },
+      "required": ["profiles"]
+    },
+    "suppliers": {
+      "title": "Suppliers",
+      "description": "Manual wedding suppliers/vendors registered by Admin",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "description": "Supplier record ID" },
+        "nome": { "type": "string", "maxLength": 160, "description": "Supplier name" },
+        "profissao": { "type": "string", "maxLength": 160, "description": "Supplier profession or service role" },
+        "telefone": { "type": "string", "maxLength": 40, "description": "Optional supplier phone" },
+        "createdAt": { "type": "string", "maxLength": 64, "description": "Creation timestamp ISO" }
+      },
+      "required": ["nome", "profissao", "createdAt"]
     },
     "gifts": {
       "title": "Gifts",
       "description": "Digital gifts list item representation",
       "type": "object",
       "properties": {
-        "title": { "type": "string", "description": "Title of the gift" },
+        "title": { "type": "string", "maxLength": 240, "description": "Title of the gift" },
+        "description": { "type": "string", "maxLength": 1000, "description": "Optional detailed gift description shown in up to 4 lines" },
         "value": { "type": "number", "description": "Monetary value tag" },
-        "coverUrl": { "type": "string", "description": "Cover illustration image URL" },
-        "link": { "type": "string", "description": "Direct payment link for this gift" },
-        "qrCode": { "type": "string", "description": "URL to a custom QR Code for this gift" },
-        "paymentMessage": { "type": "string", "description": "Custom instruction or gratitude message for this gift" }
+        "coverUrl": { "type": "string", "maxLength": 4096, "description": "Cover illustration or external search image URL" },
+        "link": { "type": "string", "maxLength": 4096, "description": "Direct payment link for this gift" },
+        "qrCode": { "type": "string", "maxLength": 4096, "description": "URL to a custom QR Code for this gift" },
+        "paymentMessage": { "type": "string", "maxLength": 1000, "description": "Custom instruction or gratitude message for this gift" },
+        "totalShares": { "type": "number", "description": "Total shares count for split gifts" },
+        "availableShares": { "type": "number", "description": "Remaining available shares" },
+        "quantity": { "type": "number", "description": "Available quantity" },
+        "pixLink": { "type": "string", "maxLength": 4096, "description": "Optional gift-specific Pix URL" },
+        "order": { "type": "number", "description": "Manual display order index persisted in Firestore" },
+        "event": { "type": "string", "enum": ["casamento", "panela", "cha_panela", "lingerie", "cha_lingerie"], "description": "Explicit event isolation tag" },
+        "scope": { "type": "string", "enum": ["casamento", "panela", "cha_panela", "lingerie", "cha_lingerie"], "description": "Explicit scope isolation tag" }
       },
       "required": ["title", "value", "coverUrl"]
     },
@@ -40,25 +181,44 @@
       "description": "Suggested collaborative playlist entries",
       "type": "object",
       "properties": {
-        "title": { "type": "string", "description": "Track title name" },
-        "artist": { "type": "string", "description": "Artist of the track" },
-        "spotifyUri": { "type": "string", "description": "Spotify track identifier string" },
-        "coverUrl": { "type": "string", "description": "Track cover image artwork URL" }
+        "title": { "type": "string", "maxLength": 200, "description": "Track title name" },
+        "artist": { "type": "string", "maxLength": 200, "description": "Artist of the track" },
+        "spotifyUri": { "type": "string", "maxLength": 512, "description": "Spotify track identifier string" },
+        "coverUrl": { "type": "string", "maxLength": 2048, "description": "Track cover image or video artwork URL" },
+        "audioUrl": { "type": "string", "maxLength": 2048, "description": "Optional direct audio playback URL" },
+        "chorusStart": { "type": "number", "description": "Chorus start timestamp in seconds" }
       },
       "required": ["title", "artist", "spotifyUri"]
+    },
+    "album": {
+      "title": "CoupleAlbumItem",
+      "description": "Photos and videos featured in the couple album slideshow and fullscreen gallery",
+      "type": "object",
+      "properties": {
+        "url": { "type": "string", "maxLength": 2048, "description": "Media photo or video URL" },
+        "mediaType": { "type": "string", "enum": ["image", "video"], "description": "Media type" },
+        "caption": { "type": "string", "maxLength": 600, "description": "Optional caption or moment description" },
+        "posterUrl": { "type": "string", "maxLength": 2048, "description": "Optional poster image URL for videos" },
+        "order": { "type": "number", "description": "Display sort order" },
+        "createdAt": { "type": "string", "maxLength": 64, "description": "Creation timestamp ISO" },
+        "focusX": { "type": "number", "description": "Horizontal focal point percentage (0-100) for crop framing" },
+        "focusY": { "type": "number", "description": "Vertical focal point percentage (0-100) for face-safe framing" }
+      },
+      "required": ["url", "mediaType", "order", "createdAt"]
     },
     "rsvps": {
       "title": "RSVPs",
       "description": "RSVP responses submitted by invited guests",
       "type": "object",
       "properties": {
-        "nome": { "type": "string", "description": "Guest name" },
+        "id": { "type": "string", "maxLength": 128, "description": "RSVP record ID" },
+        "nome": { "type": "string", "maxLength": 160, "description": "Guest name" },
         "ira": { "type": "string", "enum": ["SIM", "NÃO"], "description": "Attendance choice" },
         "adultos": { "type": "number", "description": "Count of adult guests attending" },
         "criancas": { "type": "number", "description": "Count of kids attending" },
-        "telefone": { "type": "string", "description": "WhatsApp contact number" },
-        "observacoes": { "type": "string", "description": "Message note to the couple" },
-        "submittedAt": { "type": "string", "description": "Timestamp ISO" }
+        "telefone": { "type": "string", "maxLength": 40, "description": "WhatsApp contact number" },
+        "observacoes": { "type": "string", "maxLength": 1000, "description": "Message note to the couple" },
+        "submittedAt": { "type": "string", "maxLength": 64, "description": "Timestamp ISO" }
       },
       "required": ["nome", "ira", "telefone"]
     },
@@ -67,23 +227,83 @@
       "description": "Sent guestbook cards",
       "type": "object",
       "properties": {
-        "name": { "type": "string", "description": "Sender name" },
-        "content": { "type": "string", "description": "Message block" },
-        "adminReply": { "type": "string", "description": "Response from the host/admin" },
-        "createdAt": { "type": "string", "description": "Creation timestamp ISO" },
+        "id": { "type": "string", "maxLength": 128, "description": "Message record ID" },
+        "name": { "type": "string", "maxLength": 140, "description": "Sender name" },
+        "content": { "type": "string", "maxLength": 2000, "description": "Message block" },
+        "adminReply": { "type": "string", "maxLength": 2000, "description": "Response from the host/admin" },
+        "createdAt": { "type": "string", "maxLength": 64, "description": "Creation timestamp ISO" },
         "approved": { "type": "boolean", "description": "Has been reviewed/approved by host" }
       },
-      "required": ["name", "content", "createdAt"]
+      "required": ["name", "content", "createdAt", "approved"]
+    },
+    "shared_album": {
+      "title": "SharedAlbumItem",
+      "description": "Guest and couple shared album media items across wedding events",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "description": "Shared album record ID" },
+        "url": { "type": "string", "maxLength": 2048, "description": "Public URL of the uploaded photo or video" },
+        "posterUrl": { "type": "string", "maxLength": 2048, "description": "Optional poster image URL for videos" },
+        "mediaType": { "type": "string", "enum": ["image", "video"], "description": "Media type" },
+        "category": { "type": "string", "enum": ["casamento", "cha_panela", "lingerie"], "description": "Event category filter" },
+        "guestName": { "type": "string", "maxLength": 120, "description": "Name of the guest or couple sharing the media" },
+        "caption": { "type": "string", "maxLength": 500, "description": "Optional caption" },
+        "order": { "type": "number", "description": "Optional manual display order configured by admin" },
+        "aspectRatio": { "type": "string", "enum": ["original", "1/1", "4/5", "16/9"], "description": "Selected display aspect ratio preset" },
+        "objectPosition": { "type": "string", "maxLength": 40, "description": "CSS object-position value for focal framing" },
+        "focusX": { "type": "number", "description": "Horizontal focal point percentage (0-100)" },
+        "focusY": { "type": "number", "description": "Vertical focal point percentage (0-100)" },
+        "createdAt": { "type": "string", "maxLength": 64, "description": "Creation timestamp ISO" }
+      },
+      "required": ["url", "mediaType", "category", "createdAt"]
+    },
+    "migration_config": {
+      "title": "MigrationConfig",
+      "description": "One-time migration flags ensuring default catalogs never overwrite user edits",
+      "type": "object",
+      "properties": {
+        "giftsInitialized": { "type": "boolean", "description": "Whether gifts catalog has been initialized once in Firestore" },
+        "albumInitialized": { "type": "boolean", "description": "Whether couple album has been initialized once in Firestore" },
+        "initializedAt": { "type": "string", "maxLength": 64, "description": "Initialization timestamp ISO" },
+        "migratedAt": { "type": "string", "maxLength": 64, "description": "Migration timestamp ISO" },
+        "source": { "type": "string", "maxLength": 120, "description": "Origin of migrated data (localStorage, site-data, default)" },
+        "giftCount": { "type": "number", "description": "Number of migrated gifts" }
+      },
+      "required": ["giftsInitialized"]
     }
   },
   "firestore": {
+    "/config/{docId}": {
+      "schema": "migration_config",
+      "description": "One-time initialization and migration flags (migration doc)"
+    },
     "/settings/general": {
       "schema": "settings",
       "description": "Main static application settings"
     },
     "/settings/whitelist_names": {
-      "schema": { "$ref": "#/definitions/whitelist_names_fallback" },
+      "schema": "whitelist_names",
       "description": "Names subset of whitelisted entries"
+    },
+    "/settings/whitelist_profiles": {
+      "schema": "whitelist_profiles",
+      "description": "Admin-only whitelist guest category and phone profiles"
+    },
+    "/settings/whitelist_cha_panela_names": {
+      "schema": "whitelist_names",
+      "description": "Approved guest names specifically for Cha de Panela RSVP verification"
+    },
+    "/settings/whitelist_cha_panela_profiles": {
+      "schema": "whitelist_profiles",
+      "description": "Admin-only Cha de Panela whitelist guest metadata"
+    },
+    "/settings/whitelist_lingerie_names": {
+      "schema": "whitelist_names",
+      "description": "Approved guest names specifically for Cha de Lingerie RSVP verification"
+    },
+    "/settings/whitelist_lingerie_profiles": {
+      "schema": "whitelist_profiles",
+      "description": "Admin-only Cha de Lingerie whitelist guest metadata"
     },
     "/gifts/{giftId}": {
       "schema": "gifts",
@@ -93,9 +313,29 @@
       "schema": "songs",
       "description": "Suggested tracks playlist"
     },
+    "/album/{albumId}": {
+      "schema": "album",
+      "description": "Couple photo and video album items"
+    },
     "/rsvps/{rsvpId}": {
       "schema": "rsvps",
       "description": "RSVP list collection"
+    },
+    "/rsvps_cha_panela/{rsvpId}": {
+      "schema": "rsvps",
+      "description": "RSVP confirmations specifically for Cha de Panela"
+    },
+    "/rsvps_cha_lingerie/{rsvpId}": {
+      "schema": "rsvps",
+      "description": "RSVP confirmations specifically for Cha de Lingerie"
+    },
+    "/shared_album/{itemId}": {
+      "schema": "shared_album",
+      "description": "Real-time shared album uploads from guests and the couple"
+    },
+    "/suppliers/{supplierId}": {
+      "schema": "suppliers",
+      "description": "Wedding suppliers list collection (Admin-only)"
     },
     "/messages/{messageId}": {
       "schema": "messages",

@@ -1,9 +1,10 @@
 {
-  "apiKey": "",
-  "authDomain": "",
-  "projectId": "",
-  "storageBucket": "",
-  "messagingSenderId": "",
-  "appId": "",
-  "firestoreDatabaseId": ""
+  "apiKey": "AIzaSyAvwSnh5FwjDE17AhAVwTqa7y_S7u_8F_A",
+  "authDomain": "casamento-lj-e92c0.firebaseapp.com",
+  "projectId": "casamento-lj-e92c0",
+  "storageBucket": "casamento-lj-e92c0.firebasestorage.app",
+  "messagingSenderId": "345946965726",
+  "appId": "1:345946965726:web:2214c6b2dce2585d64244f",
+  "measurementId": "G-0HHWBVEP3M",
+  "firestoreDatabaseId": "(default)"
 }

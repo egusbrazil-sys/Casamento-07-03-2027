@@ -1,10 +1,12 @@
 {
-  "projectId": "genuine-nuance-zcf5x",
-  "appId": "1:450950365125:web:799ac54ef1c3ddf32a55ac",
-  "apiKey": "AIzaSyDwC9pBM0mQjYtsqUp1sljhfN_oyw5BvXY",
-  "authDomain": "genuine-nuance-zcf5x.firebaseapp.com",
-  "firestoreDatabaseId": "ai-studio-572b9c80-6280-4340-bc49-b141051fec41",
-  "storageBucket": "genuine-nuance-zcf5x.firebasestorage.app",
-  "messagingSenderId": "450950365125",
-  "measurementId": ""
+  "projectId": "casamento-lj-e92c0",
+  "appId": "1:345946965726:web:2214c6b2dce2585d64244f",
+  "apiKey": "AIzaSyAvwSnh5FwjDE17AhAVwTqa7y_S7u_8F_A",
+  "authDomain": "casamento-lj-e92c0.firebaseapp.com",
+  "firestoreDatabaseId": "ai-studio-casamento-057bb63d-6428-4d75-bfb4-43e78daa8624",
+  "storageBucket": "casamento-lj-e92c0.firebasestorage.app",
+  "messagingSenderId": "345946965726",
+  "measurementId": "G-0HHWBVEP3M",
+  "oAuthClientId": "345946965726-2tug13ss1a0spkdghoekh0jgh114oav9.apps.googleusercontent.com",
+  "recaptchaSiteKey": ""
 }

@@ -1,66 +1,383 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    
+
     // Catch-all safety net: deny everything by default
     match /{document=**} {
       allow read, write: if false;
     }
 
-    // Helper functions
+    // Core Helpers
     function isSignedIn() {
       return request.auth != null;
     }
 
     function isAdmin() {
-      return isSignedIn() && 
-             request.auth.token.email == 'laiannylealmelo@gmail.com' && 
-             request.auth.token.email_verified == true;
+      return isSignedIn() && (
+        request.auth.uid == 'OPy0EcqEcwgP49pDivshfptzNpt1' ||
+        request.auth.uid == 'JXk2GPDbgOZzJjXhtkzvCjdQlxf2' ||
+        ((request.auth.token.email == 'laiannylealmelo@gmail.com' ||
+          request.auth.token.email == 'leallaianny071@gmail.com') &&
+         request.auth.token.email_verified == true)
+      );
     }
 
     function isValidId(id) {
-      return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
     }
 
     // Settings Collection Rules
     match /settings/{docId} {
-      // Allow reading general settings and whitelist config to standard users
-      allow read: if docId == 'general' || docId == 'whitelist_names';
-      // Only admins can write settings
-      allow write: if isAdmin();
+      function isValidSettings(data) {
+        return data.keys().hasAll(['eventDate', 'eventTime', 'eventLocation']) &&
+          data.keys().hasOnly([
+            'eventDate', 'eventTime', 'eventLocation', 'eventAddress', 'eventMapsLink',
+            'infinitePayLink', 'infinitePayApiUrl', 'infinitePayHandle',
+            'maxInstallments', 'interestFreeInstallments', 'installmentMonthlyRate',
+            'pixKey', 'pixName', 'heroImage', 'heroTitle', 'heroSubtitle', 'heroDesktopFocusY',
+            'countdownTitle', 'countdownSubtitle', 'countdownPhrase', 'countdownImage',
+            'coverLetterTitle', 'coverLetterContent', 'coverLetterMediaUrl', 'coverLetterMode',
+            'openLetterSectionTitle', 'openLetterSectionSubtitle', 'albumTitle', 'albumSubtitle', 'albumLayout', 'albumLayoutMobile',
+            'invitationImageUrl', 'invitationPhotoUrl', 'invitationHeadline',
+            'invitationDay', 'invitationMonth', 'invitationYear',
+            'invitationLocationText', 'invitationBottomText',
+            'useWhitelist', 'whitelistEnabled', 'visualStyles', 'thankYouImage', 'thankYouText', 'thankYouDesktopFocusY',
+            'dressCodeText', 'dressCodeLooksImage', 'dressCodeColorsImage', 'restrictedColors',
+            'eventLocationTitle', 'eventIllustrationUrl', 'eventDescription', 'scheduleCouplePhotoUrl', 'scheduleCouplePhotoFocusX', 'scheduleCouplePhotoFocusY',
+            'playlistTitle', 'playlistSubtitle', 'playlistVideoUrl',
+            'giftListTitle', 'giftListSubtitle', 'giftListDescription', 'hiddenDefaultGiftIds', 'giftOrderIds',
+            'playlistCover1', 'playlistCover2', 'playlistCover3', 'playlistCover4', 'playlistCover5',
+            'rsvpSectionTitle', 'rsvpSectionSubtitle', 'rsvpDeadline',
+            'chaPanelaRsvpDeadline', 'chaLingerieRsvpDeadline',
+            'chaPanelaArtworkUrl', 'chaPanelaCouplePhotoUrl', 'chaLingerieBridePhotoUrl',
+            'whitelistChaPanelaEnabled', 'whitelistChaLingerieEnabled',
+            'chaPanelaTitle', 'chaPanelaSubtitle', 'chaPanelaDateText', 'chaPanelaTimeText',
+            'chaPanelaLocationText', 'chaPanelaLocationUrl', 'chaPanelaDescription',
+            'sharedAlbumTitle', 'sharedAlbumSubtitle', 'sharedAlbumCoverMode',
+            'sharedAlbumCoverPhotoUrl', 'sharedAlbumCoverVideoUrl', 'sharedAlbumCoverDurationSec',
+            'sharedAlbumCoverFocusX', 'sharedAlbumCoverFocusY',
+            'chaLingerieTitle', 'chaLingerieSubtitle', 'chaLingeriePhrase',
+            'chaLingerieDateText', 'chaLingerieTimeText', 'chaLingerieLocationText', 'chaLingerieLocationUrl',
+            'chaLingerieDressCodeTitle', 'chaLingerieDressCodeDesc',
+            'chaLingerieBraSize', 'chaLingeriePantySize', 'chaLingeriePajamaSize',
+            'chaLingerieSug1Title', 'chaLingerieSug1Desc', 'chaLingerieSug2Title', 'chaLingerieSug2Desc',
+            'chaLingerieSug3Title', 'chaLingerieSug3Desc', 'chaLingerieSug4Title', 'chaLingerieSug4Desc'
+          ]) &&
+          data.eventDate is string && data.eventDate.size() <= 200 &&
+          data.eventTime is string && data.eventTime.size() <= 64 &&
+          data.eventLocation is string && data.eventLocation.size() <= 240 &&
+          (!('useWhitelist' in data) || data.useWhitelist is bool) &&
+          (!('whitelistEnabled' in data) || data.whitelistEnabled is bool) &&
+          (!('whitelistChaPanelaEnabled' in data) || data.whitelistChaPanelaEnabled is bool) &&
+          (!('whitelistChaLingerieEnabled' in data) || data.whitelistChaLingerieEnabled is bool) &&
+          (!('rsvpDeadline' in data) || (data.rsvpDeadline is string && data.rsvpDeadline.size() <= 160)) &&
+          (!('chaPanelaRsvpDeadline' in data) || (data.chaPanelaRsvpDeadline is string && data.chaPanelaRsvpDeadline.size() <= 160)) &&
+          (!('chaLingerieRsvpDeadline' in data) || (data.chaLingerieRsvpDeadline is string && data.chaLingerieRsvpDeadline.size() <= 160)) &&
+          (!('scheduleCouplePhotoUrl' in data) || (data.scheduleCouplePhotoUrl is string && data.scheduleCouplePhotoUrl.size() <= 2048)) &&
+          (!('chaPanelaArtworkUrl' in data) || (data.chaPanelaArtworkUrl is string && data.chaPanelaArtworkUrl.size() <= 2048)) &&
+          (!('chaPanelaCouplePhotoUrl' in data) || (data.chaPanelaCouplePhotoUrl is string && data.chaPanelaCouplePhotoUrl.size() <= 2048)) &&
+          (!('chaPanelaLocationUrl' in data) || (data.chaPanelaLocationUrl is string && data.chaPanelaLocationUrl.size() <= 2048)) &&
+          (!('chaLingerieBridePhotoUrl' in data) || (data.chaLingerieBridePhotoUrl is string && data.chaLingerieBridePhotoUrl.size() <= 2048)) &&
+          (!('sharedAlbumTitle' in data) || (data.sharedAlbumTitle is string && data.sharedAlbumTitle.size() <= 200)) &&
+          (!('sharedAlbumSubtitle' in data) || (data.sharedAlbumSubtitle is string && data.sharedAlbumSubtitle.size() <= 500)) &&
+          (!('sharedAlbumCoverMode' in data) || data.sharedAlbumCoverMode in ['photo', 'video', 'hybrid']) &&
+          (!('sharedAlbumCoverPhotoUrl' in data) || (data.sharedAlbumCoverPhotoUrl is string && data.sharedAlbumCoverPhotoUrl.size() <= 2048)) &&
+          (!('sharedAlbumCoverVideoUrl' in data) || (data.sharedAlbumCoverVideoUrl is string && data.sharedAlbumCoverVideoUrl.size() <= 2048)) &&
+          (!('sharedAlbumCoverDurationSec' in data) || (data.sharedAlbumCoverDurationSec is number && data.sharedAlbumCoverDurationSec >= 1 && data.sharedAlbumCoverDurationSec <= 60)) &&
+          (!('albumLayout' in data) || data.albumLayout in ['editorial-mosaic', 'video-horizontal', 'cinema-horizontal', 'video-vertical', 'classic-grid']) &&
+          (!('albumLayoutMobile' in data) || data.albumLayoutMobile in ['editorial-mosaic', 'video-horizontal', 'cinema-horizontal', 'video-vertical', 'classic-grid']) &&
+          (!('hiddenDefaultGiftIds' in data) || (data.hiddenDefaultGiftIds is list && data.hiddenDefaultGiftIds.size() <= 500 && (data.hiddenDefaultGiftIds.size() == 0 || data.hiddenDefaultGiftIds[0] is string))) &&
+          (!('giftOrderIds' in data) || (data.giftOrderIds is list && data.giftOrderIds.size() <= 500 && (data.giftOrderIds.size() == 0 || data.giftOrderIds[0] is string))) &&
+          (!('heroDesktopFocusY' in data) || (data.heroDesktopFocusY is number && data.heroDesktopFocusY >= 0 && data.heroDesktopFocusY <= 100)) &&
+          (!('thankYouDesktopFocusY' in data) || (data.thankYouDesktopFocusY is number && data.thankYouDesktopFocusY >= 0 && data.thankYouDesktopFocusY <= 100)) &&
+          (!('scheduleCouplePhotoFocusX' in data) || (data.scheduleCouplePhotoFocusX is number && data.scheduleCouplePhotoFocusX >= 0 && data.scheduleCouplePhotoFocusX <= 100)) &&
+          (!('scheduleCouplePhotoFocusY' in data) || (data.scheduleCouplePhotoFocusY is number && data.scheduleCouplePhotoFocusY >= 0 && data.scheduleCouplePhotoFocusY <= 100)) &&
+          (!('sharedAlbumCoverFocusX' in data) || (data.sharedAlbumCoverFocusX is number && data.sharedAlbumCoverFocusX >= 0 && data.sharedAlbumCoverFocusX <= 100)) &&
+          (!('sharedAlbumCoverFocusY' in data) || (data.sharedAlbumCoverFocusY is number && data.sharedAlbumCoverFocusY >= 0 && data.sharedAlbumCoverFocusY <= 100));
+      }
+
+      function isValidWhitelistNames(data) {
+        return data.keys().hasAll(['names']) &&
+          data.keys().hasOnly(['names']) &&
+          data.names is list &&
+          data.names.size() <= 1000 &&
+          (data.names.size() == 0 || data.names[0] is string);
+      }
+
+      function isValidWhitelistProfiles(data) {
+        return data.keys().hasAll(['profiles']) &&
+          data.keys().hasOnly(['profiles', 'seededPresetGuestsV1', 'updatedAt']) &&
+          data.profiles is list &&
+          data.profiles.size() <= 1000 &&
+          (data.profiles.size() == 0 || (
+            data.profiles[0] is map &&
+            data.profiles[0].name is string &&
+            data.profiles[0].name.size() <= 160 &&
+            data.profiles[0].category in ['adult', 'child'] &&
+            (!('phone' in data.profiles[0]) || (data.profiles[0].phone is string && data.profiles[0].phone.size() <= 40))
+          )) &&
+          (!('seededPresetGuestsV1' in data) || data.seededPresetGuestsV1 is bool) &&
+          (!('updatedAt' in data) || (data.updatedAt is string && data.updatedAt.size() <= 64));
+      }
+
+      allow get: if isValidId(docId) && (
+        docId == 'general' ||
+        docId == 'whitelist_names' ||
+        docId == 'whitelist_cha_panela_names' ||
+        docId == 'whitelist_lingerie_names' ||
+        ((docId == 'whitelist_profiles' || docId == 'whitelist_cha_panela_profiles' || docId == 'whitelist_lingerie_profiles') && isAdmin())
+      );
+      allow list: if isAdmin();
+      allow create, update: if isAdmin() && isValidId(docId) && (
+        (docId == 'general' && isValidSettings(incoming())) ||
+        ((docId == 'whitelist_names' || docId == 'whitelist_cha_panela_names' || docId == 'whitelist_lingerie_names') && isValidWhitelistNames(incoming())) ||
+        ((docId == 'whitelist_profiles' || docId == 'whitelist_cha_panela_profiles' || docId == 'whitelist_lingerie_profiles') && isValidWhitelistProfiles(incoming()))
+      );
+      allow delete: if isAdmin() && isValidId(docId);
     }
 
-    // Gifts Collection Rules
+    // Gifts Collection Rules (Public Storefront)
     match /gifts/{giftId} {
-      allow read: if true;
-      allow write: if isAdmin();
+      function isValidGift(data) {
+        return data.keys().hasAll(['title', 'value', 'coverUrl']) &&
+          data.keys().hasOnly([
+            'id', 'title', 'description', 'value', 'coverUrl', 'link', 'qrCode',
+            'paymentMessage', 'totalShares', 'availableShares', 'quantity', 'pixLink', 'order',
+            'event', 'scope'
+          ]) &&
+          (!('id' in data) || (data.id is string && data.id.size() <= 128)) &&
+          data.title is string && data.title.size() >= 1 && data.title.size() <= 240 &&
+          data.value is number && data.value >= 0 && data.value <= 1000000 &&
+          data.coverUrl is string && data.coverUrl.size() <= 4096 &&
+          (!('description' in data) || (data.description is string && data.description.size() <= 1000)) &&
+          (!('link' in data) || (data.link is string && data.link.size() <= 4096)) &&
+          (!('qrCode' in data) || (data.qrCode is string && data.qrCode.size() <= 4096)) &&
+          (!('paymentMessage' in data) || (data.paymentMessage is string && data.paymentMessage.size() <= 1000)) &&
+          (!('pixLink' in data) || (data.pixLink is string && data.pixLink.size() <= 4096)) &&
+          (!('totalShares' in data) || (data.totalShares is number && data.totalShares >= 0 && data.totalShares <= 10000)) &&
+          (!('availableShares' in data) || (data.availableShares is number && data.availableShares >= 0 && data.availableShares <= 10000)) &&
+          (!('quantity' in data) || (data.quantity is number && data.quantity >= 0 && data.quantity <= 10000)) &&
+          (!('order' in data) || (data.order is number && data.order >= -1000 && data.order <= 100000)) &&
+          (!('event' in data) || data.event in ['casamento', 'panela', 'cha_panela', 'lingerie', 'cha_lingerie']) &&
+          (!('scope' in data) || data.scope in ['casamento', 'panela', 'cha_panela', 'lingerie', 'cha_lingerie']);
+      }
+
+      allow get: if isValidId(giftId);
+      allow list: if true;
+      allow create, update: if isAdmin() && isValidId(giftId) && isValidGift(incoming());
+      allow delete: if isAdmin() && isValidId(giftId);
     }
 
-    // Songs Collection Rules
+    // Songs Collection Rules (Public Playlist + Collaborative Song Suggestions)
     match /songs/{songId} {
-      allow read: if true;
-      // Allow guests to submit songs, allow admins full writes
-      allow create: if true;
-      allow update, delete: if isAdmin();
+      function isValidSong(data) {
+        return data.keys().hasAll(['title', 'artist', 'spotifyUri']) &&
+          data.keys().hasOnly(['id', 'title', 'artist', 'spotifyUri', 'coverUrl', 'audioUrl', 'chorusStart']) &&
+          (!('id' in data) || (data.id is string && data.id.size() <= 128)) &&
+          data.title is string && data.title.size() >= 1 && data.title.size() <= 200 &&
+          data.artist is string && data.artist.size() >= 1 && data.artist.size() <= 200 &&
+          data.spotifyUri is string && data.spotifyUri.size() <= 512 &&
+          (!('coverUrl' in data) || (data.coverUrl is string && data.coverUrl.size() <= 2048)) &&
+          (!('audioUrl' in data) || (data.audioUrl is string && data.audioUrl.size() <= 2048)) &&
+          (!('chorusStart' in data) || (data.chorusStart is number && data.chorusStart >= 0 && data.chorusStart <= 36000));
+      }
+
+      allow get: if isValidId(songId);
+      allow list: if true;
+      allow create: if isValidId(songId) && isValidSong(incoming());
+      allow update: if isAdmin() && isValidId(songId) && isValidSong(incoming());
+      allow delete: if isAdmin() && isValidId(songId);
+    }
+
+    // Couple Album Collection Rules (Public Gallery)
+    match /album/{albumId} {
+      function isValidAlbumItem(data) {
+        return data.keys().hasAll(['url', 'mediaType', 'order', 'createdAt']) &&
+          data.keys().hasOnly(['id', 'url', 'mediaType', 'caption', 'posterUrl', 'order', 'createdAt', 'focusX', 'focusY']) &&
+          (!('id' in data) || (data.id is string && data.id.size() <= 128)) &&
+          data.url is string && data.url.size() >= 1 && data.url.size() <= 2048 &&
+          data.mediaType in ['image', 'video'] &&
+          data.order is number && data.order >= -1000 && data.order <= 100000 &&
+          data.createdAt is string && data.createdAt.size() <= 64 &&
+          (!('caption' in data) || (data.caption is string && data.caption.size() <= 600)) &&
+          (!('posterUrl' in data) || (data.posterUrl is string && data.posterUrl.size() <= 2048)) &&
+          (!('focusX' in data) || (data.focusX is number && data.focusX >= 0 && data.focusX <= 100)) &&
+          (!('focusY' in data) || (data.focusY is number && data.focusY >= 0 && data.focusY <= 100));
+      }
+
+      allow get: if isValidId(albumId);
+      allow list: if true;
+      allow create, update: if isAdmin() && isValidId(albumId) && isValidAlbumItem(incoming());
+      allow delete: if isAdmin() && isValidId(albumId);
     }
 
     // Messages (Guestbook) Collection Rules
     match /messages/{msgId} {
-      // Anyone can see messages
-      allow read: if true;
-      // Anyone can submit a message
-      allow create: if true; 
-      // Only admin can update approvals or delete messages
-      allow update, delete: if isAdmin();
+      function isValidMessageCreate(data) {
+        return data.keys().hasAll(['name', 'content', 'createdAt', 'approved']) &&
+          data.keys().hasOnly(['id', 'name', 'content', 'adminReply', 'createdAt', 'approved']) &&
+          data.name is string && data.name.size() >= 1 && data.name.size() <= 140 &&
+          data.content is string && data.content.size() >= 1 && data.content.size() <= 2000 &&
+          data.createdAt is string && data.createdAt.size() <= 64 &&
+          data.approved == false &&
+          (!('id' in data) || (data.id is string && data.id.size() <= 128)) &&
+          (!('adminReply' in data) || (data.adminReply is string && data.adminReply.size() == 0));
+      }
+
+      function isValidMessageUpdate(data) {
+        return data.keys().hasAll(['name', 'content', 'createdAt', 'approved']) &&
+          data.keys().hasOnly(['id', 'name', 'content', 'adminReply', 'createdAt', 'approved']) &&
+          data.name is string && data.name.size() >= 1 && data.name.size() <= 140 &&
+          data.content is string && data.content.size() >= 1 && data.content.size() <= 2000 &&
+          data.createdAt is string && data.createdAt.size() <= 64 &&
+          data.approved is bool &&
+          (!('id' in data) || (data.id is string && data.id.size() <= 128)) &&
+          (!('adminReply' in data) || (data.adminReply is string && data.adminReply.size() <= 2000));
+      }
+
+      allow get: if isValidId(msgId);
+      allow list: if true;
+      allow create: if isValidId(msgId) && isValidMessageCreate(incoming());
+      allow update: if isAdmin() && isValidId(msgId) && isValidMessageUpdate(incoming());
+      allow delete: if isAdmin() && isValidId(msgId);
     }
 
-    // Direct RSVPs collection - contains PII
+    // Direct RSVPs Collection - Contains PII (Strictly Admin Read/Update/Delete)
     match /rsvps/{rsvpId} {
-      // Anyone can submit RSVP
-      allow create: if true;
-      // ONLY Admin can list or get detailed RSVP logs to safeguard PII!
-      allow read: if isAdmin();
-      allow update, delete: if isAdmin();
+      function isValidRsvp(data) {
+        return data.keys().hasAll(['nome', 'ira', 'telefone']) &&
+          data.keys().hasOnly(['id', 'nome', 'ira', 'adultos', 'criancas', 'telefone', 'observacoes', 'submittedAt']) &&
+          data.nome is string && data.nome.size() >= 1 && data.nome.size() <= 160 &&
+          data.ira in ['SIM', 'NÃO'] &&
+          data.telefone is string && data.telefone.size() <= 40 &&
+          (!('id' in data) || (data.id is string && data.id.size() <= 128)) &&
+          (!('adultos' in data) || (data.adultos is number && data.adultos >= 0 && data.adultos <= 30)) &&
+          (!('criancas' in data) || (data.criancas is number && data.criancas >= 0 && data.criancas <= 30)) &&
+          (!('observacoes' in data) || (data.observacoes is string && data.observacoes.size() <= 1000)) &&
+          (!('submittedAt' in data) || (data.submittedAt is string && data.submittedAt.size() <= 64));
+      }
+
+      allow create: if isValidId(rsvpId) && isValidRsvp(incoming());
+      allow get: if isAdmin() && isValidId(rsvpId);
+      allow list: if isAdmin();
+      allow update: if isAdmin() && isValidId(rsvpId) && isValidRsvp(incoming());
+      allow delete: if isAdmin() && isValidId(rsvpId);
+    }
+
+    // Cha de Panela RSVPs Collection - Contains PII (Strictly Admin Read/Update/Delete)
+    match /rsvps_cha_panela/{rsvpId} {
+      function isValidChaPanelaRsvp(data) {
+        return data.keys().hasAll(['nome', 'ira', 'telefone']) &&
+          data.keys().hasOnly(['id', 'nome', 'ira', 'adultos', 'criancas', 'telefone', 'observacoes', 'submittedAt']) &&
+          data.nome is string && data.nome.size() >= 1 && data.nome.size() <= 160 &&
+          data.ira in ['SIM', 'NÃO'] &&
+          data.telefone is string && data.telefone.size() <= 40 &&
+          (!('id' in data) || (data.id is string && data.id.size() <= 128)) &&
+          (!('adultos' in data) || (data.adultos is number && data.adultos >= 0 && data.adultos <= 30)) &&
+          (!('criancas' in data) || (data.criancas is number && data.criancas >= 0 && data.criancas <= 30)) &&
+          (!('observacoes' in data) || (data.observacoes is string && data.observacoes.size() <= 1000)) &&
+          (!('submittedAt' in data) || (data.submittedAt is string && data.submittedAt.size() <= 64));
+      }
+
+      allow create: if isValidId(rsvpId) && isValidChaPanelaRsvp(incoming());
+      allow get: if isAdmin() && isValidId(rsvpId);
+      allow list: if isAdmin();
+      allow update: if isAdmin() && isValidId(rsvpId) && isValidChaPanelaRsvp(incoming());
+      allow delete: if isAdmin() && isValidId(rsvpId);
+    }
+
+    // Cha de Lingerie RSVPs Collection - Contains PII (Strictly Admin Read/Update/Delete)
+    match /rsvps_cha_lingerie/{rsvpId} {
+      function isValidChaLingerieRsvp(data) {
+        return data.keys().hasAll(['nome', 'ira', 'telefone']) &&
+          data.keys().hasOnly(['id', 'nome', 'ira', 'adultos', 'criancas', 'telefone', 'observacoes', 'submittedAt']) &&
+          data.nome is string && data.nome.size() >= 1 && data.nome.size() <= 160 &&
+          data.ira in ['SIM', 'NÃO'] &&
+          data.telefone is string && data.telefone.size() <= 40 &&
+          (!('id' in data) || (data.id is string && data.id.size() <= 128)) &&
+          (!('adultos' in data) || (data.adultos is number && data.adultos >= 0 && data.adultos <= 30)) &&
+          (!('criancas' in data) || (data.criancas is number && data.criancas >= 0 && data.criancas <= 30)) &&
+          (!('observacoes' in data) || (data.observacoes is string && data.observacoes.size() <= 1000)) &&
+          (!('submittedAt' in data) || (data.submittedAt is string && data.submittedAt.size() <= 64));
+      }
+
+      allow create: if isValidId(rsvpId) && isValidChaLingerieRsvp(incoming());
+      allow get: if isAdmin() && isValidId(rsvpId);
+      allow list: if isAdmin();
+      allow update: if isAdmin() && isValidId(rsvpId) && isValidChaLingerieRsvp(incoming());
+      allow delete: if isAdmin() && isValidId(rsvpId);
+    }
+
+    // Shared Album Collection (Public Collaborative Gallery)
+    match /shared_album/{itemId} {
+      function isValidSharedAlbumItem(data) {
+        return data.keys().hasAll(['url', 'mediaType', 'category', 'createdAt']) &&
+          data.keys().hasOnly([
+            'id', 'url', 'posterUrl', 'mediaType', 'category', 'guestName', 'caption',
+            'order', 'aspectRatio', 'objectPosition', 'focusX', 'focusY', 'createdAt'
+          ]) &&
+          (!('id' in data) || (data.id is string && data.id.size() >= 1 && data.id.size() <= 128)) &&
+          data.url is string && data.url.size() >= 1 && data.url.size() <= 2048 &&
+          !data.url.matches('^data:.*') && !data.url.matches('^blob:.*') &&
+          (!('posterUrl' in data) || (data.posterUrl is string && data.posterUrl.size() <= 2048 && !data.posterUrl.matches('^data:.*') && !data.posterUrl.matches('^blob:.*'))) &&
+          data.mediaType in ['image', 'video'] &&
+          data.category in ['casamento', 'cha_panela', 'lingerie'] &&
+          (!('guestName' in data) || (data.guestName is string && data.guestName.size() <= 120)) &&
+          (!('caption' in data) || (data.caption is string && data.caption.size() <= 500)) &&
+          (!('order' in data) || (data.order is number && data.order >= -100000 && data.order <= 1000000)) &&
+          (!('aspectRatio' in data) || data.aspectRatio in ['original', '1/1', '4/5', '16/9']) &&
+          (!('objectPosition' in data) || (data.objectPosition is string && data.objectPosition.size() <= 40)) &&
+          (!('focusX' in data) || (data.focusX is number && data.focusX >= 0 && data.focusX <= 100)) &&
+          (!('focusY' in data) || (data.focusY is number && data.focusY >= 0 && data.focusY <= 100)) &&
+          data.createdAt is string && data.createdAt.size() >= 1 && data.createdAt.size() <= 64;
+      }
+
+      allow get: if isValidId(itemId);
+      allow list: if true;
+      allow create: if isValidId(itemId) && isValidSharedAlbumItem(incoming());
+      allow update: if isAdmin() && isValidId(itemId) && isValidSharedAlbumItem(incoming());
+      allow delete: if isAdmin() && isValidId(itemId);
+    }
+
+    // Wedding Suppliers Collection - Contains PII (Strictly Admin Read/Write)
+    match /suppliers/{supplierId} {
+      function isValidSupplier(data) {
+        return data.keys().hasAll(['nome', 'profissao', 'createdAt']) &&
+          data.keys().hasOnly(['id', 'nome', 'profissao', 'telefone', 'createdAt']) &&
+          (!('id' in data) || (data.id is string && data.id.size() >= 1 && data.id.size() <= 128)) &&
+          data.nome is string && data.nome.size() >= 1 && data.nome.size() <= 160 &&
+          data.profissao is string && data.profissao.size() >= 1 && data.profissao.size() <= 160 &&
+          (!('telefone' in data) || (data.telefone is string && data.telefone.size() <= 40)) &&
+          data.createdAt is string && data.createdAt.size() >= 1 && data.createdAt.size() <= 64;
+      }
+
+      allow get: if isAdmin() && isValidId(supplierId);
+      allow list: if isAdmin();
+      allow create, update: if isAdmin() && isValidId(supplierId) && isValidSupplier(incoming());
+      allow delete: if isAdmin() && isValidId(supplierId);
+    }
+
+    // One-time Migration & Initialization Flags
+    match /config/{docId} {
+      function isValidMigrationConfig(data) {
+        return data.keys().hasAll(['giftsInitialized']) &&
+          data.keys().hasOnly(['giftsInitialized', 'albumInitialized', 'initializedAt', 'migratedAt', 'source', 'giftCount']) &&
+          data.giftsInitialized is bool &&
+          (!('albumInitialized' in data) || data.albumInitialized is bool) &&
+          (!('initializedAt' in data) || (data.initializedAt is string && data.initializedAt.size() <= 64)) &&
+          (!('migratedAt' in data) || (data.migratedAt is string && data.migratedAt.size() <= 64)) &&
+          (!('source' in data) || (data.source is string && data.source.size() <= 120)) &&
+          (!('giftCount' in data) || (data.giftCount is number && data.giftCount >= 0 && data.giftCount <= 5000));
+      }
+
+      allow get: if isValidId(docId) && docId == 'migration';
+      allow list: if isAdmin();
+      allow create, update: if isAdmin() && isValidId(docId) && docId == 'migration' && isValidMigrationConfig(incoming());
+      allow delete: if isAdmin() && isValidId(docId);
     }
   }
 }
